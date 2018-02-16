@@ -1,4 +1,27 @@
-## Direnv
+## DevNet
+In order to make it easy to develop locally with Ethereum, we have packaged up an Ethereum development network in a docker node, and pre-funded an account for your development ChainLink node.
+
+In order to use [DevNet](https://github.com/smartcontractkit/devnet):
+1. [Install Docker](https://docs.docker.com/install/)
+2. Open a new window and start the network:
+```bash
+$ ./devnet/devnet
+```
+3. Deploy the related contracts:
+```bash
+$ cd solidity && truffle migrate --network devnet
+```
+4. Run your local version of ChainLink against devnet:
+```bash
+./cldevnet
+```
+5. Open a new window and explore DevNet via a truffle console:
+```bash
+$ cd solidity && truffle console --network devnet
+```
+
+
+## direnv
 
 We use [direnv](https://github.com/direnv/direnv/) to set up PATH and aliases 
 for a friendlier developer experience. Here is an example `.envrc` that we use:
@@ -8,7 +31,6 @@ $ cat .envrc
 export ROOT=tmp/.chainlink
 PATH_add tmp
 PATH_add solidity/node_modules/.bin
-PATH_add devnet
 ```
 
 Direnv can be installed by running
@@ -32,5 +54,7 @@ Environment variables that can be set in .envrc, along with default values that 
     ETH_GAS_BUMP_WEI         Default: 5000000000  (5 gwei)
     ETH_GAS_PRICE_DEFAULT    Default: 20000000000 (20 gwei)
 
+
 ## Colorized Test Output
+
 Use grc to [colorize your test output](https://stackoverflow.com/a/40160711/2615087) and make it more readable.
