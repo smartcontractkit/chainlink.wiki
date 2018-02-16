@@ -1,21 +1,22 @@
-## DevNet
+## devnet/cldev
 In order to make it easy to develop locally with Ethereum, we have packaged up an Ethereum development network in a docker node, and pre-funded an account for your development ChainLink node.
 
-In order to use [DevNet](https://github.com/smartcontractkit/devnet):
+In order to use [devnet](https://github.com/smartcontractkit/devnet):
 1. [Install Docker](https://docs.docker.com/install/)
-2. Open a new window and start the network:
+2. Add `internal/bin` to your path [via direnv](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) (Optional, alternatively prefix all `{devnet,cldev}` commands with `./internal/bin`)
+3. Open a new window and start the network:
 ```bash
-$ ./devnet/devnet
+$ ./devnet
 ```
-3. Deploy the related contracts:
+4. Deploy the related contracts:
 ```bash
 $ cd solidity && truffle migrate --network devnet
 ```
-4. Run your local version of ChainLink against devnet:
+5. Run your local version of ChainLink against devnet:
 ```bash
-./cldevnet
+./cldev node
 ```
-5. Open a new window and explore DevNet via a truffle console:
+6. Open a new window and explore devnet via a truffle console:
 ```bash
 $ cd solidity && truffle console --network devnet
 ```
@@ -29,8 +30,9 @@ for a friendlier developer experience. Here is an example `.envrc` that we use:
 ```bash
 $ cat .envrc
 export ROOT=tmp/.chainlink
-PATH_add tmp
+PATH_add internal/bin
 PATH_add solidity/node_modules/.bin
+PATH_add tmp
 ```
 
 Direnv can be installed by running
