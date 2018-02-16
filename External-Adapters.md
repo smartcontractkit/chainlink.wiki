@@ -1,15 +1,15 @@
-# External Adapters
+External adapters are how ChainLink allows for easy integration of custom computations and specialized APIs. External adapters are adapters that run as services which the core of the ChainLink node communicates with via a simple API.
+
+## Defining External Adapters
 
 External adapters are added to the Chainlink node first by creating a bridge type. Bridges define the task type's name and URL of the external adapter which will run that task type. When a task type is received that is not one of the core adapters, the node will search for a bridge type with that name, creating a bridge to your external adapter. Task type names are case insensitive.
 
-bridge_type.json
-
+[Example JSON for creating a bridge type](https://github.com/smartcontractkit/chainlink/blob/master/internal/fixtures/web/create_random_number_bridge_type.json):
 ```JSON
 { "name": "randomNumber", "url": "http://localhost:3000/randomNumber" }
 ```
 
-job.json
-
+[Example JSON for running a bridge type](https://github.com/smartcontractkit/chainlink/blob/master/internal/fixtures/web/runlog_random_number_job.json):
 ```JSON
 {
   "initiators": [{"type": "runLog"}],
@@ -17,7 +17,7 @@ job.json
 }
 ```
 
-## Adding an External Adapter
+## Adding an External Adapter via API
 
 POST to `/v2/bridge_types`:
 
