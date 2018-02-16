@@ -1,4 +1,3 @@
-# Development Tips
 ## Direnv
 
 We use [direnv](https://github.com/direnv/direnv/) to set up PATH and aliases 
@@ -32,3 +31,6 @@ Environment variables that can be set in .envrc, along with default values that 
     ETH_GAS_BUMP_THRESHOLD   Default: 12
     ETH_GAS_BUMP_WEI         Default: 5000000000  (5 gwei)
     ETH_GAS_PRICE_DEFAULT    Default: 20000000000 (20 gwei)
+
+## Colorized Test Output
+Use grc to [colorize your test output](https://stackoverflow.com/a/40160711/2615087) and make it more readable.
