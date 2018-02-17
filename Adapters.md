@@ -1,0 +1,1 @@
+Initial Adapters Page
