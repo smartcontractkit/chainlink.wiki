@@ -1,1 +1,1 @@
-Initial Adapters Page
+Please see https://godoc.org/github.com/smartcontractkit/chainlink/adapters
