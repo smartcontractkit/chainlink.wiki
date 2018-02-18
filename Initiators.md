@@ -14,6 +14,14 @@ The `Cron` initiator takes one parameter, `schedule` which is a cron like schedu
 To translate any traditional cron schedule to this cron schedule, simply prepend a `0` as the first parameter: `* * * * *` to `0 * * * * *`.
 
 
+## EthLog
+
+The `EthLog` creates an Ethereum log filter, and when any log comes in it is passed on as the input to the a new job run.
+
+### EthLog Parameters
+
+`EthLog` takes the same parameters as an [Ethereum log filter](https://github.com/ethereum/wiki/wiki/JSON-RPC#parameters-38).
+
 ## RunLog
 
 RunLog is the easiest initiator to use when integrating ChainLink with on-chain contracts. It works similarly to EthLog, but adds some helpful glue in to stitch together the off-chain job with the on-chain contracts.
