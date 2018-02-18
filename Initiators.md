@@ -1,6 +1,6 @@
-Initiators are the entry points for ChainLink’s job pipeline. When a job is created its initiators are explicitly declared. ChainLink initially supports five initiator types: RunLog, Web, Cron, EthLog, and RunAt. When specifying an initiator, the `type` value is case insensitive.
+Initiators are the entry points for ChainLink’s job pipeline. When a job is created its initiators are explicitly declared. ChainLink initially supports five initiator types: [RunLog](https://github.com/smartcontractkit/chainlink/wiki/Initiators#runlog), [Web](https://github.com/smartcontractkit/chainlink/wiki/Initiators#web), [Cron](https://github.com/smartcontractkit/chainlink/wiki/Initiators#cron), [EthLog](https://github.com/smartcontractkit/chainlink/wiki/Initiators#ethlog), and [RunAt](https://github.com/smartcontractkit/chainlink/wiki/Initiators#cron). When specifying an initiator, the `type` value is case insensitive.
 
-All initiators can be bounded in time by specifying the optional top level `startAt` and `endAt` fields. No new job runs will be created before the `startAt`, or after the `endAt` if they are specified.
+All initiators can be bounded in time by specifying the optional top level `startAt` and `endAt` fields. No new job runs will be created before the `startAt`, or after the `endAt` if they are specified.  The `startAt` and `endAt` fields accept ISO8601 strings or Unix timestamps.
 
 
 ## Cron
