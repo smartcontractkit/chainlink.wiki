@@ -17,14 +17,14 @@ The adapter formats its input into a string and then converts it into Solidity's
 
 ### Parameters
 
-None taken.
+_None taken._
 
 
 ## EthTx
 
 The adapter takes the input given as places it into the data field of the transaction. It then signs an Ethereum transaction and broadcasts it to the network. The task is only completed once the transaction's confirmations equal the [ETH_MIN_CONFIRMATIONS](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) amount.
 
-If the transaction does not confirm by the time [ETH_GAS_BUMP_THRESHOLD](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) number of blocks have passed since initially broadcasting, then it bumps the gas price of the transaction by[ETH_GAS_BUMP_WEI](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv).
+If the transaction does not confirm by the time [ETH_GAS_BUMP_THRESHOLD](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) number of blocks have passed since initially broadcasting, then it bumps the gas price of the transaction by [ETH_GAS_BUMP_WEI](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv).
 
 ### Parameters
 
@@ -39,7 +39,7 @@ If the transaction does not confirm by the time [ETH_GAS_BUMP_THRESHOLD](https:/
 
 ### Parameters
 
-None taken.
+_None taken._
 
 
 ## HttpGet
@@ -48,4 +48,49 @@ The adapter will report the body of a successful `GET` request to the specified 
 
 ### Parameters
 
-- `url`: takes a string containing the to make a request to.
+- `url`: takes a string containing the URL to make a `GET` request to.
+
+
+## HttpPost
+
+The adapter will report the body of a successful `GET` request to the specified `url`, or return an error if the response status code is greater than or equal to 399.
+
+### Parameters
+
+- `url`: takes a string containing the URL to make a `POST` request to.
+
+
+## JsonParse
+
+The adapter walks the `path` specified and returns the result found at that result.
+
+### Parameters
+
+- `path`: takes an array of strings, each string being the next key to parse out in the JSON object.
+
+
+## Multiply
+
+The adapter parses the input into a float and then multiplies it by the `times` field.
+
+### Parameters
+
+- `times` is the number to multiply the input by.
+
+
+## NoOp
+
+The adapter performs no operations, simply passing the input on as output. Commonly used for testing.
+
+### Parameters
+
+_None taken._
+
+
+## NoOpPend
+
+The adapter performs no operations, and marks its task run pending. Commonly used for testing.
+
+### Parameters
+
+_None taken._
