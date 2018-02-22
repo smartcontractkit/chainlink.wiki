@@ -25,6 +25,14 @@ $ cd solidity && truffle migrate --network devnet
 $ cd solidity && truffle console --network devnet
 ```
 
+## Geth
+
+Geth needs to be invoked with websockets enabled. An example of how to do this is:
+```bash
+geth --light --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
+```
+
+This would make Geth listen on `ws://127.0.0.1:8546` and accept all incoming connections. Alternatively, you could change the `--wsorigins` parameter to `127.0.0.1` as well to only accept local connections.
 
 ## direnv
 
