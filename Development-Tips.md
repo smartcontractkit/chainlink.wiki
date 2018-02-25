@@ -72,3 +72,19 @@ Environment variables that can be set in .envrc, along with default values that 
 ## Colorized Test Output
 
 Use grc to [colorize your test output](https://stackoverflow.com/a/40160711/2615087) and make it more readable.
+
+## Development Dependencies
+
+The following is a list of dependencies that need to be installed on the host machine, categorized by role.
+
+### Chainlink
+- Go
+- gcc (for secp256k1 in go-ethereum)
+
+### Devnet
+- Docker
+
+### Solidity contract development
+- Node.js & npm
+- Yarn
+- Truffle
