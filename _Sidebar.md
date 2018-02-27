@@ -33,3 +33,5 @@
 ## Official Sites
 
 [SmartContract](https://www.smartcontract.com/)
+
+[White Paper](https://link.smartcontract.com/whitepaper)
