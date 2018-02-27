@@ -1,3 +1,23 @@
+# **[Wiki Home](https://github.com/smartcontractkit/chainlink/wiki)**
+
+## Node Information
+
+[Adapters](https://github.com/smartcontractkit/chainlink/wiki/Adapters)
+
+[External Adapters](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters)
+
+[Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators)
+
+[Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline)
+
+## Developer Resources
+
+[Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips)
+
+[REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
+
+## Github Repositories
+
 [Hello Chainlink](https://github.com/smartcontractkit/hello_chainlink)
 
 [Devnet](https://github.com/smartcontractkit/devnet)
@@ -7,3 +27,7 @@
 [LINK Token](https://github.com/smartcontractkit/LinkToken)
 
 [Ruby Implementation](https://github.com/smartcontractkit/chainlink-ruby)
+
+## Official Sites
+
+[SmartContract](https://www.smartcontract.com/)
