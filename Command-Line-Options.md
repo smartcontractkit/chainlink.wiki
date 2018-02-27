@@ -1,0 +1,19 @@
+    NAME:
+       chainlink - CLI for Chainlink
+    
+    USAGE:
+       chainlink [global options] command [command options] [arguments...]
+    
+    VERSION:
+       0.2.0
+    
+    COMMANDS:
+         node, n  Run the chainlink node
+         jobs, j  Get all jobs
+         show, s  Show a specific job
+         help, h  Shows a list of commands or help for one command
+    
+    GLOBAL OPTIONS:
+       --json, -j     json output as opposed to table
+       --help, -h     show help
+       --version, -v  print the version
