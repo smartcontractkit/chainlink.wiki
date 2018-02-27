@@ -30,7 +30,7 @@
 
 [Ruby Implementation](https://github.com/smartcontractkit/chainlink-ruby)
 
-## Official Sites
+## Official Resources
 
 [SmartContract](https://www.smartcontract.com/)
 
