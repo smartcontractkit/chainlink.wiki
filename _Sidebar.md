@@ -12,6 +12,8 @@
 
 ## Developer Resources
 
+[Command Line Options](https://github.com/smartcontractkit/chainlink/wiki/Command-Line-Options)
+
 [Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips)
 
 [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
