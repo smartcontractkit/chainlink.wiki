@@ -34,6 +34,8 @@ geth --light --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
 
 This would make Geth listen on `ws://127.0.0.1:8546` and accept all incoming connections. Alternatively, you could change the `--wsorigins` parameter to `127.0.0.1` as well to only accept local connections.
 
+For details on how to install, configure, and run Geth, please refer to their [documentation](https://github.com/ethereum/go-ethereum/wiki).
+
 ## direnv
 
 We use [direnv](https://github.com/direnv/direnv/) to set up PATH and aliases 
