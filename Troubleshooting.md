@@ -50,3 +50,13 @@ The Chainlink node tried to create or use a file (in this case, db.bolt) that it
 #### Solution
 
 Ensure that the user running the Chainlink node has access to the location set by the `ROOT` environment variable (default `/.chainlink`).
+
+### `use of internal package not allowed`
+
+#### Problem
+
+If you forked the ChainLink project to your own repository, cloned, then ran `dep ensure`, you'll see this message when running tests via `go test ./...`.
+
+#### Solution
+
+In order for tests to correctly run for your local development, you'll need to clone our repository and set up your forked repository as a [remote](https://help.github.com/articles/adding-a-remote/).
