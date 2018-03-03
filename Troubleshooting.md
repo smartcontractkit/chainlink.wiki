@@ -40,7 +40,6 @@ The ChainLink node lost the connection to the Ethereum client.
 #### Solution
 
 Bring the Ethereum client back online and restart the node.
-TODO: Need to test if restarting the node is absolutely necessary.
 
 ### `open /home/user/.chainlink/db.bolt: permission denied`
 
