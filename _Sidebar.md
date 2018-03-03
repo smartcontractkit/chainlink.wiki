@@ -18,6 +18,8 @@
 
 [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
 
+[Troubleshooting](https://github.com/smartcontractkit/chainlink/wiki/Troubleshooting)
+
 ## Github Repositories
 
 [Hello Chainlink](https://github.com/smartcontractkit/hello_chainlink)
