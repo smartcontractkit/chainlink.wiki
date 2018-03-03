@@ -12,3 +12,4 @@ Pages:
 - [Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators)
 - [Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline)
 - [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
+- [Troubleshooting](https://github.com/smartcontractkit/chainlink/wiki/Troubleshooting)
