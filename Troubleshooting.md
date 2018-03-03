@@ -7,15 +7,16 @@ When the node fails to start successfully, you will see a few messages displayed
 The first message typically looks like this:
 
 ```
-{"level":"info","ts":1520107660.567211,"caller":"logger/logger.go:71","msg":"Starting Chainlink Node 
-0.2.0 at commit 2625bd46153d40631bb4140e5fada800064b273d"}
+{"level":"info","ts":1520107660.567211,"caller":"logger/logger.go:71","msg":
+"Starting Chainlink Node 0.2.0 at commit 2625bd46153d40631bb4140e5fada800064b273d"}
 ```
 
 The second message is what contains the error that caused the failure. Look for the value of `"msg"` to see what went wrong. This is what we'll be using to identify issues in this guide.
 
 ```
-{"level":"fatal","ts":1520107489.8099728,"caller":"logger/logger.go:119","msg":"dial tcp [::1]:8546: 
-getsockopt: connection refused","stacktrace":"github.com/smartcontractkit/chainlink/logger.Fatal...
+{"level":"fatal","ts":1520107489.8099728,"caller":"logger/logger.go:119","msg":
+"dial tcp [::1]:8546: getsockopt: connection refused","stacktrace":"github.com/
+smartcontractkit/chainlink/logger.Fatal...
 ```
 
 From the above, we see the error was `"dial tcp [::1]:8546: getsockopt: connection refused"`. 
