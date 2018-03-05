@@ -29,7 +29,7 @@ $ cd solidity && truffle console --network devnet
 
 Geth needs to be invoked with websockets enabled. An example of how to do this is:
 ```bash
-geth --light --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
+$ geth --light --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
 ```
 
 This would make Geth listen on `ws://127.0.0.1:8546` and accept all incoming connections. Alternatively, you could change the `--wsorigins` parameter to `127.0.0.1` as well to only accept local connections.
@@ -90,3 +90,27 @@ The following is a list of dependencies that need to be installed on the host ma
 - Node.js & npm
 - Yarn
 - Truffle
+
+## Setting up Paths
+
+Setting up paths for Golang development involves using a GOPATH environment variable, and adding two paths to your Go binaries to your PATH environment variable.
+
+First, create a workspace for Go development:
+
+```shell
+$ mkdir ~/go
+```
+
+This will serve as your GOPATH environment variable. You'll want this to be persisted every time you run a terminal, so add this to the appropriate file that is ran when you log in. You can determine which one that is [here](https://unix.stackexchange.com/a/117470), we'll be using `~/.bashrc` for these examples.
+
+```shell
+$ echo "export GOPATH=~/go" >> ~/.bashrc
+```
+
+Next, you'll want to add the binaries for the Go installation, and for installed Go programs to your `PATH` environment variable. We're going to assume that your default Go installation is located at `/usr/local/go`, so adjust accordingly if it's different:
+
+```shell
+$ echo "export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin" >> ~/.bashrc
+```
+
+Now when logging out and logging on, your Go binaries will automatically be available for you to run, and the $GOPATH environment variable will persist.
