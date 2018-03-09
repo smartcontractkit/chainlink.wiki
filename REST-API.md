@@ -1,8 +1,8 @@
 Action | Method | Path | CLI command
 --- | --- | --- | ---
-Index Jobs | GET | /v2/jobs | `$ chainlink jobs`
-Create Job | POST | /v2/jobs | 
-Show Job | GET | /v2/jobs/:ID | `$ chainlink show $ID`
-Show Job Run | GET | /v2/jobs/:ID/runs |
-Create Job Run | POST | /v2/jobs/:JobID/runs |
+Index Job Specs | GET | /v2/specs | `$ chainlink jobspecs`
+Create Job Spec | POST | /v2/specs | 
+Show Job Spec | GET | /v2/specs/:ID | `$ chainlink show $ID`
+Show Job Run | GET | /v2/specs/:ID/runs |
+Create Job Run | POST | /v2/specs/:ID/runs |
 Create Bridge Type | POST | /v2/bridge_types |
