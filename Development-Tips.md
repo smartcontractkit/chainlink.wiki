@@ -16,9 +16,9 @@ $ ./devnet
 ```bash
 $ cd solidity && truffle migrate --network devnet
 ```
-5. Run your local version of ChainLink against devnet:
+5. Run your local version of ChainLink against devnet (needs to be invoked from the chainlink directory):
 ```bash
-./cldev node
+./internal/bin/cldev node
 ```
 6. Open a new window and explore devnet via a truffle console:
 ```bash
