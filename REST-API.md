@@ -1,7 +1,7 @@
 Action | Method | Path | CLI command
 --- | --- | --- | ---
 Index Job Specs | GET | /v2/specs | `$ chainlink jobspecs`
-Create Job Spec | POST | /v2/specs | 
+Create Job Spec | POST | /v2/specs | `$ chainlink create {...}`
 Show Job Spec | GET | /v2/specs/:ID | `$ chainlink show $ID`
 Show Job Run | GET | /v2/specs/:ID/runs |
 Create Job Run | POST | /v2/specs/:ID/runs |
