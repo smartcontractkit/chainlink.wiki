@@ -10,7 +10,7 @@ In order to use [devnet](https://github.com/smartcontractkit/devnet):
 2. Add `internal/bin` to your path [via direnv](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) (Optional, alternatively prefix all `{devnet,cldev}` commands with `./internal/bin`)
 3. Open a new window and start the network:
 ```bash
-$ ./devnet
+$ devnet
 ```
 4. Deploy the related contracts:
 ```bash
