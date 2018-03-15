@@ -55,6 +55,8 @@ Direnv can be installed by running
 $ go get -u github.com/direnv/direnv
 ```
 
+Then [hooking direnv into your shell](https://github.com/direnv/direnv/#setup). 
+
 Environment variables that can be set in .envrc, along with default values that get used if no corresponding enviornment variable is found:
 
     LOG_LEVEL                Default: info
