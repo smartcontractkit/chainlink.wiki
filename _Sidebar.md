@@ -18,6 +18,8 @@
 
 [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
 
+[Running the Docker Image](https://github.com/smartcontractkit/chainlink/wiki/Running-the-Docker-Image)
+
 [Troubleshooting](https://github.com/smartcontractkit/chainlink/wiki/Troubleshooting)
 
 ## Github Repositories
