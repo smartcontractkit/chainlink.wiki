@@ -26,3 +26,8 @@ Now you can run the Docker image:
 ```bash
 $ docker run -it --env-file=/home/$USER/.env smartcontract/chainlink n
 ```
+
+In a new window, you can interact with the Docker instance by using the command-line [API](https://github.com/smartcontractkit/chainlink/wiki/REST-API). For example:
+```bash
+$ docker run -it --env-file=/home/$USER/.env smartcontract/chainlink j
+```
