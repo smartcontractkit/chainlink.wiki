@@ -25,7 +25,7 @@ From the above, we see the error was `"dial tcp [::1]:8546: getsockopt: connecti
 
 #### Problem
 
-Seeing the "connection refused" in this error let's us know that the node is trying to establish a connection to another entity. Since the port is `8546`, we can tell that it's trying to make a websocket connection to an Ethereum client, and `::1` tells us it's at an undefined location.
+Seeing the "connection refused" in this error let's us know that the node is trying to establish a connection to another entity. Since the port is `8546`, we can tell that it's trying to make a websocket connection to an Ethereum client, and `::1` just tells us it's listening on IPv6.
 
 #### Solution
 
