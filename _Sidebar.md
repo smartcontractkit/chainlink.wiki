@@ -14,6 +14,8 @@
 
 [Command Line Options](https://github.com/smartcontractkit/chainlink/wiki/Command-Line-Options)
 
+[Database Backups](https://github.com/smartcontractkit/chainlink/wiki/Database-Backups)
+
 [Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips)
 
 [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
