@@ -1,15 +1,15 @@
-Welcome to the ChainLink wiki, thanks for your interest!
+Welcome to the Chainlink Wiki, thanks for your interest!
 
-The [Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline) page is a good place to start if you're new here.
+The [Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline) page is a good place to start if you're new here. The side bar contains links to relevant pages and external resources. 
+
+Here are some additional important resources:
+
+### [Contributing Guidelines](https://github.com/smartcontractkit/chainlink/blob/master/CONTRIBUTING.md)
+
+If you would like to contribute to the project, please use this as a basis for understanding our workflow and requirements.
+
+### [Project Tracker](https://www.pivotaltracker.com/n/projects/2129823)
+
+This is where we keep track of development tasks and plan for future iterations.
 
 If you have questions, feel free to open an issue or reach out to us on [Gitter](https://gitter.im/smartcontractkit-chainlink/Lobby).
-
-Pages:
-
-- [Adapters](https://github.com/smartcontractkit/chainlink/wiki/Adapters)
-- [Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips)
-- [External Adapters](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters)
-- [Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators)
-- [Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline)
-- [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
-- [Troubleshooting](https://github.com/smartcontractkit/chainlink/wiki/Troubleshooting)
