@@ -59,18 +59,20 @@ Then [hooking direnv into your shell](https://github.com/direnv/direnv/#setup).
 
 Environment variables that can be set in .envrc, along with default values that get used if no corresponding enviornment variable is found:
 
-    LOG_LEVEL                Default: info
-    ROOT                     Default: ~/.chainlink
-    PORT                     Default: 6688
-    USERNAME                 Default: chainlink
-    PASSWORD                 Default: twochains
-    ETH_URL                  Default: ws://localhost:8546
-    ETH_CHAIN_ID             Default: 0
-    CLIENT_NODE_URL          Default: http://localhost:6688
-    ETH_MIN_CONFIRMATIONS    Default: 12
-    ETH_GAS_BUMP_THRESHOLD   Default: 12
-    ETH_GAS_BUMP_WEI         Default: 5000000000  (5 gwei)
-    ETH_GAS_PRICE_DEFAULT    Default: 20000000000 (20 gwei)
+    LOG_LEVEL                      Default:"info"
+    ROOT                           Default:"~/.chainlink"
+    PORT                           Default:"6688"
+    USERNAME                       Default:"chainlink"
+    PASSWORD                       Default:"twochains"
+    ETH_URL                        Default:"ws://localhost:8546"
+    ETH_CHAIN_ID                   Default:"0"
+    CLIENT_NODE_URL                Default:"http://localhost:6688"
+    TX_MIN_CONFIRMATIONS           Default:"12"
+    TASK_MIN_CONFIRMATIONS         Default:"0"
+    ETH_GAS_BUMP_THRESHOLD         Default:"12"
+    ETH_GAS_BUMP_WEI               Default:"5000000000" (5 gwei)
+    ETH_GAS_PRICE_DEFAULT          Default:"20000000000" (20 gwei)
+    LINK_CONTRACT_ADDRESS          Default:"0x514910771AF9Ca656af840dff83E8264EcF986CA"
 
 
 ## Colorized Test Output
