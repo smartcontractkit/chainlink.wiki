@@ -18,6 +18,8 @@
 
 [Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips)
 
+[Importing Keys](https://github.com/smartcontractkit/chainlink/wiki/Importing-Keys)
+
 [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
 
 [Running the Docker Image](https://github.com/smartcontractkit/chainlink/wiki/Running-the-Docker-Image)
