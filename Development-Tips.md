@@ -94,6 +94,7 @@ The following is a list of dependencies that need to be installed on the host ma
 - Node.js & npm
 - Yarn
 - Truffle
+- Python 2.7 (for sha3 in node_modules)
 
 ## Setting up Paths
 
