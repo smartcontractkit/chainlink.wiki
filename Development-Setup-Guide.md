@@ -95,9 +95,9 @@ $ truffle console --network devnet
 You can use the Truffle Console to interact with the deployed contracts:
 
 ```bash
-$ GetterSetter.deployed().then(con => con.getUint256())
-$ GetterSetter.deployed().then(con => con.setUint256(45))
-$ GetterSetter.deployed().then(con => con.getUint256())
+truffle(devnet)> GetterSetter.deployed().then(con => con.getUint256())
+truffle(devnet)> GetterSetter.deployed().then(con => con.setUint256(45))
+truffle(devnet)> GetterSetter.deployed().then(con => con.getUint256())
 ```
 
 #### Start the Chainlink node for development (in a new window)
