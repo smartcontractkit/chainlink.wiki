@@ -1,0 +1,125 @@
+# The Complete Setup Guide for a Chainlink Development Environment
+
+#### Install Git, developer tools, Python (2.7), curl
+
+Using the latest Ubuntu release as an example for this first command, adjust as needed.
+
+```bash
+$ sudo apt install -y git build-essential python curl
+```
+
+_After this point, instructions should be general for any *nix flavored operating system._
+
+#### Install [NVM](https://github.com/creationix/nvm#install-script)
+
+#### Install Node.JS 8.11.1 (latest LTS) via `nvm`
+
+```bash
+$ nvm install 8.11.1
+```
+
+#### Install Yarn (1.5.1) & Truffle (4.1.5) with `npm`
+
+```bash
+$ npm install -g truffle
+$ npm install -g yarn
+```
+
+#### Install [Docker CE](https://docs.docker.com/install/#server) (follow instructions on site)
+
+##### Add your `$USER` to the `docker` group
+
+```bash
+$ sudo gpasswd -a $USER docker
+$ su $USER
+```
+
+#### Install the latest [Go](https://golang.org/dl/) (follow instructions on site)
+
+##### Setup paths
+
+```bash
+$ mkdir ~/go
+$ export GOPATH=~/go
+$ export PATH=$PATH:/usr/local/go/bin:~/go/bin
+```
+
+##### Optionally save these paths to your profile
+
+```bash
+$ echo "GOPATH=$GOPATH" >> ~/.bashrc
+$ echo "PATH=$PATH" >> ~/.bashrc
+```
+
+#### Install Dep
+
+```bash
+$ go get -u github/com/golang/dep/cmd/dep
+```
+
+#### Download Chainlink and enter the directory
+
+```bash
+$ go get -d github.com/smartcontractkit/chainlink
+$ cd $GOPATH/src/github.com/smartcontractkit/chainlink
+```
+
+#### Install
+
+```bash
+$ make install
+```
+
+_At this point, you can [import a keystore file](https://github.com/smartcontractkit/chainlink/wiki/Importing-Keys) if you need._
+
+#### Run the DevNet image (in a new window)
+
+```bash
+$ ./internal/bin/devnet
+```
+
+#### Deploy the contracts
+
+```bash
+$ cd solidity
+$ yarn install
+$ truffle migrate --network devnet
+```
+
+#### (_Optional_) Connect to the local Devnet blockchain
+
+```bash
+$ truffle console --network devnet
+```
+
+You can use the Truffle Console to interact with the deployed contracts:
+
+```bash
+$ GetterSetter.deployed().then(con => con.getUint256())
+$ GetterSetter.deployed().then(con => con.setUint256(45))
+$ GetterSetter.deployed().then(con => con.getUint256())
+```
+
+#### Start the Chainlink node for development (in a new window)
+
+```bash
+$ ./internal/bin/cldev
+```
+
+You can now add JobSpecs
+
+```bash
+$ chainlink c internal/fixtures/web/hello_world_job.json
+```
+
+View JobSpecs
+
+```bash
+$ chainlink s $JOBID
+```
+
+Start JobRuns
+
+```bash
+$ chainlink r $JOBID
+```
