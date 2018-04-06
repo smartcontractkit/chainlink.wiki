@@ -81,7 +81,7 @@ Use grc to [colorize your test output](https://stackoverflow.com/a/40160711/2615
 
 ## Development Dependencies
 
-The following is a list of dependencies that need to be installed on the host machine, categorized by role.
+The following is a list of dependencies that need to be installed on the host machine, categorized by role. A guide for installing each of these is located [here](https://github.com/smartcontractkit/chainlink/wiki/Development-Setup-Guide)
 
 ### Chainlink
 - Go
