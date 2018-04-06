@@ -16,6 +16,8 @@
 
 [Database Backups](https://github.com/smartcontractkit/chainlink/wiki/Database-Backups)
 
+[Development Setup Guide](https://github.com/smartcontractkit/chainlink/wiki/Development-Setup-Guide)
+
 [Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips)
 
 [Importing Keys](https://github.com/smartcontractkit/chainlink/wiki/Importing-Keys)
