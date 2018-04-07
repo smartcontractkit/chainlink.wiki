@@ -31,7 +31,7 @@ $ npm install -g yarn
 
 ```bash
 $ sudo gpasswd -a $USER docker
-$ su $USER
+$ su $USER # Or log out and log back in
 ```
 
 #### Install the latest [Go](https://golang.org/dl/) (follow instructions on site)
