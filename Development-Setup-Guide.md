@@ -2,10 +2,17 @@
 
 #### Install Git, developer tools, Python (2.7), curl
 
-Using the latest Ubuntu release as an example for this first command, adjust as needed.
+Debian-based Linux (Ubuntu, Mint, etc.)
 
 ```bash
 $ sudo apt install -y git build-essential python curl
+```
+
+Red Hat-based Linux (CentOS, Fedora, etc.)
+
+```bash
+$ sudo yum groupinstall -y 'C Development Tools and Libraries' 
+$ sudo yum install -y git python curl
 ```
 
 _After this point, instructions should be general for any *nix flavored operating system._
