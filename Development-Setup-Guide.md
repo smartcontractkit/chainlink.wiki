@@ -19,13 +19,13 @@ _After this point, instructions should be general for any *nix flavored operatin
 
 #### Install [NVM](https://github.com/creationix/nvm#install-script)
 
-#### Install Node.JS 8.11.1 (latest LTS) via `nvm`
+#### Install Node.JS via `nvm`
 
 ```bash
-$ nvm install 8.11.1
+$ nvm install --lts
 ```
 
-#### Install Yarn (1.5.1) & Truffle (4.1.5) with `npm`
+#### Install Yarn & Truffle with `npm`
 
 ```bash
 $ npm install -g truffle
