@@ -61,7 +61,7 @@ $ echo "PATH=$PATH" >> ~/.bashrc
 #### Install Dep
 
 ```bash
-$ go get -u github/com/golang/dep/cmd/dep
+$ go get -u github.com/golang/dep/cmd/dep
 ```
 
 #### Download Chainlink and enter the directory
