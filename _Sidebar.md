@@ -28,6 +28,8 @@
 
 [Troubleshooting](https://github.com/smartcontractkit/chainlink/wiki/Troubleshooting)
 
+[Windows Development Setup](https://github.com/smartcontractkit/chainlink/wiki/Windows-Development-Setup)
+
 ## Github Repositories
 
 [Hello Chainlink](https://github.com/smartcontractkit/hello_chainlink)
