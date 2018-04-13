@@ -1,0 +1,87 @@
+### Adapter
+
+Core functionality offered by the node (see also, [external adapter](#External-Adapter)).
+
+- [HTTPGet](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-HTTPGet)
+- [HTTPPost](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-HTTPPost)
+- [JSONParse](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-JSONParse)
+- [EthBytes32](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthBytes32)
+- [EthUint256](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthUint256)
+- [EthTx](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthTx)
+- [Multiply](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-Multiplier)
+- NoOp
+- NoOpPend
+- [Bridge](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-Bridge)
+
+### Assignment
+
+V1 spec of a [JobSpec](#JobSpec) which was used by the [Ruby Node](https://github.com/smartcontractkit/chainlink-ruby).
+
+### Consuming Contract
+
+A Smart Contract which uses the services of an oracle.
+
+### External Adapter
+
+[External adapters](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters) are what make Chainlink easily extensible, providing simple integration of custom computations and specialized APIs.
+A Chainlink node communicates with external adapters via a simple REST API.
+
+### Initiator
+
+Starts the [JobSpec](#JobSpec). 
+
+Available [initiators](https://godoc.org/github.com/smartcontractkit/chainlink/store/models#pkg-constants) are:
+
+- runlog
+- cron
+- ethlog
+- runat
+- web
+
+### Job
+
+This term is usually used as short-hand for a [JobSpec](#JobSpec).
+
+#### JobRun
+
+The [run](#Run) of a job's execution, tracks multiple [TaskRuns](#TaskRun).
+
+#### JobSpec
+
+The JobSpec is the definition for what [initiates](#Initiator) a job and [tasks](#Task) to perform.
+
+### Oracle 
+
+Entity which connects computations on blockchains with off-chain resources. Typically made up of two components: the Oracle Node (off-chain) and the Oracle Contract (on-chain).
+
+#### Oracle Contract
+
+The on-chain component of an Oracle. The Oracle Contract is the interface through which Consuming Contracts pass and receive data with off-chain resources.
+
+#### Oracle Node
+
+The off-chain component of an Oracle.
+
+### Run
+
+The node executing on some specification is referred to as a run. A run can mean a [JobRun](#JobRun) or a [TaskRun](#TaskRun).
+
+### Task
+
+This term is usually used as short-hand for a [TaskSpec](#TaskSpec)
+
+#### TaskSpec
+
+The TaskSpec is the definition for the individual task to be performed within the [job pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline).
+
+#### TaskRun
+
+The result of the individual task's execution.
+
+A TaskRun may have the following [statuses](https://godoc.org/github.com/smartcontractkit/chainlink/store/models#pkg-constants):
+
+- in_progress
+- pending_confirmations
+- pending_bridge
+- errored
+- completed
