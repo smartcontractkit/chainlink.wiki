@@ -14,6 +14,8 @@ _After this point, Windows commands should be ran from a normal (non-administrat
 
 _Setting up Docker on Windows is out of scope for this guide. Docker requires Windows 10 Pro or Enterprise to install._
 
+_Alternatively, you can run [Parity](https://www.parity.io/) directly in an elevated PowerShell prompt, but you will need to invoke it as `parity.exe --config miner.toml`, and you will need the required [DevNet](https://github.com/smartcontractkit/devnet) files._
+
 #### Setup Paths
 
 ```powershell
