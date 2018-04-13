@@ -1,6 +1,6 @@
 ### Adapter
 
-Core functionality offered by the node (see also, [external adapter](#External-Adapter)).
+Core functionality offered by the node (see also, [external adapter](#external-adapter)).
 
 - [HTTPGet](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-HTTPGet)
 - [HTTPPost](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-HTTPPost)
