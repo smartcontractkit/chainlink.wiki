@@ -12,7 +12,7 @@ _After this point, Windows commands should be ran from a normal (non-administrat
 
 #### Install and Configure [Docker](https://docs.docker.com/install/#desktop)
 
-_Setting up Docker on Windows is out of scope for this guide._
+_Setting up Docker on Windows is out of scope for this guide. Docker requires Windows 10 Pro or Enterprise to install._
 
 #### Setup Paths
 
