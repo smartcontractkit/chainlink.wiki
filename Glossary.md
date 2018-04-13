@@ -17,6 +17,10 @@ Core functionality offered by the node (see also, [external adapter](#External-A
 
 V1 spec of a [JobSpec](#JobSpec) which was used by the [Ruby Node](https://github.com/smartcontractkit/chainlink-ruby).
 
+### Bridge
+
+Bridge is the technical term for an [external adapter](#External-Adapter) used within the node's API. When you add a "Bridge Type" to the node, you are adding a link to the external adapter.
+
 ### Consuming Contract
 
 A Smart Contract which uses the services of an oracle.
