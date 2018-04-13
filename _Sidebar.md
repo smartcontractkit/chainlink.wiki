@@ -6,6 +6,8 @@
 
 [External Adapters](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters)
 
+[Glossary](https://github.com/smartcontractkit/chainlink/wiki/Glossary)
+
 [Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators)
 
 [Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline)
