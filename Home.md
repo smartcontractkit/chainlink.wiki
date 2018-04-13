@@ -8,6 +8,10 @@ Here are some additional important resources:
 
 If you would like to contribute to the project, please use this as a basis for understanding our workflow and requirements.
 
+### [Glossary](https://github.com/smartcontractkit/chainlink/wiki/Glossary)
+
+We use a lot of new terms when referring to the Chainlink node. You can look up what those terms mean here.
+
 ### [Project Tracker](https://www.pivotaltracker.com/n/projects/2129823)
 
 This is where we keep track of development tasks and plan for future iterations.
