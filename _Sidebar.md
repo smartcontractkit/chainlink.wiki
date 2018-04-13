@@ -4,6 +4,8 @@
 
 [Adapters](https://github.com/smartcontractkit/chainlink/wiki/Adapters)
 
+[Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
+
 [External Adapters](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters)
 
 [Glossary](https://github.com/smartcontractkit/chainlink/wiki/Glossary)
