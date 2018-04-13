@@ -4,8 +4,6 @@
 
 [Adapters](https://github.com/smartcontractkit/chainlink/wiki/Adapters)
 
-[Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
-
 [External Adapters](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters)
 
 [Glossary](https://github.com/smartcontractkit/chainlink/wiki/Glossary)
@@ -17,6 +15,8 @@
 ## Developer Resources
 
 [Command Line Options](https://github.com/smartcontractkit/chainlink/wiki/Command-Line-Options)
+
+[Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
 
 [Database Backups](https://github.com/smartcontractkit/chainlink/wiki/Database-Backups)
 
