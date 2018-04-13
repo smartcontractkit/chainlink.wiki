@@ -88,10 +88,12 @@ C:\> $ROOT = "$env:GOPATH\src\github.com\smartcontractkit\chainlink\internal\dev
 C:\> $ETH_URL = "ws://localhost:18546"
 C:\> $ETH_CHAIN_ID = 17
 C:\> $TX_MIN_CONFIRMATIONS = 2
+C:\> $USERNAME = "chainlink"
+C:\> $PASSWORD = "twochains"
 C:\> chainlink node -d -p "T.tLHkcmwePT/p,]sYuntjwHKAsrhm#4eRs4LuKHwvHejWYAC2JP4M8HimwgmbaZ"
 ```
 
-You can now add JobSpecs
+You can now add JobSpecs (after setting the $USERNAME and $PASSWORD variables in the other window)
 
 ```powershell
 C:\> chainlink c internal/fixtures/web/hello_world_job.json
