@@ -15,11 +15,11 @@ Core functionality offered by the node (see also, [external adapter](#external-a
 
 ### Assignment
 
-V1 spec of a [JobSpec](#JobSpec) which was used by the [Ruby Node](https://github.com/smartcontractkit/chainlink-ruby).
+V1 spec of a [JobSpec](#jobspec) which was used by the [Ruby Node](https://github.com/smartcontractkit/chainlink-ruby).
 
 ### Bridge
 
-Bridge is the technical term for an [external adapter](#External-Adapter) used within the node's API. When you add a "Bridge Type" to the node, you are adding a link to the external adapter.
+Bridge is the technical term for an [external adapter](#external-adapter) used within the node's API. When you add a "Bridge Type" to the node, you are adding a link to the external adapter.
 
 ### Consuming Contract
 
@@ -36,7 +36,7 @@ A [function selector](https://solidity.readthedocs.io/en/develop/abi-spec.html#f
 
 ### Initiator
 
-Starts the [JobSpec](#JobSpec). 
+Starts the [JobSpec](#jobspec). 
 
 Available [initiators](https://godoc.org/github.com/smartcontractkit/chainlink/store/models#pkg-constants) are:
 
@@ -48,15 +48,15 @@ Available [initiators](https://godoc.org/github.com/smartcontractkit/chainlink/s
 
 ### Job
 
-This term is usually used as short-hand for a [JobSpec](#JobSpec).
+This term is usually used as short-hand for a [JobSpec](#jobspec).
 
 #### JobRun
 
-The [run](#Run) of a job's execution, tracks multiple [TaskRuns](#TaskRun).
+The [run](#run) of a job's execution, tracks multiple [TaskRuns](#taskrun).
 
 #### JobSpec
 
-The JobSpec is the definition for what [initiates](#Initiator) a job and [tasks](#Task) to perform.
+The JobSpec is the definition for what [initiates](#initiator) a job and [tasks](#task) to perform.
 
 ### Oracle 
 
@@ -72,11 +72,11 @@ The off-chain component of an Oracle.
 
 ### Run
 
-The node executing on some specification is referred to as a run. A run can mean a [JobRun](#JobRun) or a [TaskRun](#TaskRun).
+The node executing on some specification is referred to as a run. A run can mean a [JobRun](#jobrun) or a [TaskRun](#taskrun).
 
 ### Task
 
-This term is usually used as short-hand for a [TaskSpec](#TaskSpec)
+This term is usually used as short-hand for a [TaskSpec](#taskspec)
 
 #### TaskSpec
 
