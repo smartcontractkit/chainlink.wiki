@@ -26,6 +26,10 @@ A Smart Contract which uses the services of an oracle.
 [External adapters](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters) are what make Chainlink easily extensible, providing simple integration of custom computations and specialized APIs.
 A Chainlink node communicates with external adapters via a simple REST API.
 
+### Function Selector
+
+A [function selector](https://solidity.readthedocs.io/en/develop/abi-spec.html#function-selector) is the first four bytes of the call data for a function call and specifies the function to be called.
+
 ### Initiator
 
 Starts the [JobSpec](#JobSpec). 
