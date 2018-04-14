@@ -15,6 +15,8 @@ $ sudo yum groupinstall -y 'C Development Tools and Libraries'
 $ sudo yum install -y git python curl
 ```
 
+Windows-based environments can follow the instructions [here](https://github.com/smartcontractkit/chainlink/wiki/Windows-Development-Setup).
+
 _After this point, instructions should be general for any *nix flavored operating system._
 
 #### Install [NVM](https://github.com/creationix/nvm#install-script)
