@@ -1,18 +1,24 @@
 # The Complete Setup Guide for a Chainlink Development Environment
 
-#### Install Git, developer tools, Python (2.7), curl
+#### Install Go, Git, developer tools, Python (2.7), curl
 
 Debian-based Linux (Ubuntu, Mint, etc.)
 
 ```bash
-$ sudo apt install -y git build-essential python curl
+$ sudo apt install -y git build-essential python curl golang-go
 ```
 
 Red Hat-based Linux (CentOS, Fedora, etc.)
 
 ```bash
 $ sudo yum groupinstall -y 'C Development Tools and Libraries' 
-$ sudo yum install -y git python curl
+$ sudo yum install -y git python curl golang-go
+```
+
+Mac OSX
+
+```bash
+brew install git curl golang
 ```
 
 Windows-based environments can follow the instructions [here](https://github.com/smartcontractkit/chainlink/wiki/Windows-Development-Setup).
@@ -34,16 +40,16 @@ $ npm install -g truffle
 $ npm install -g yarn
 ```
 
-#### Install [Docker CE](https://docs.docker.com/install/#server) (follow instructions on site)
+#### Install [Docker for Mac](https://www.docker.com/docker-mac) or [Docker CE](https://docs.docker.com/install/#server) (follow instructions on site)
 
-##### Add your `$USER` to the `docker` group
+##### Linux: Add your `$USER` to the `docker` group
 
 ```bash
 $ sudo gpasswd -a $USER docker
 $ su $USER # Or log out and log back in
 ```
 
-#### Install the latest [Go](https://golang.org/dl/) (follow instructions on site)
+#### Ensure you have the latest [Go](https://golang.org/dl/)
 
 ##### Setup paths
 
