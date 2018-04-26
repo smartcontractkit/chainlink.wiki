@@ -98,13 +98,13 @@ $ ./internal/bin/devnet
 ```bash
 $ cd solidity
 $ yarn install
-$ truffle migrate --network devnet
+$ truffle migrate
 ```
 
 #### (_Optional_) Connect to the local Devnet blockchain
 
 ```bash
-$ truffle console --network devnet
+$ truffle console
 ```
 
 You can use the Truffle Console to interact with the deployed contracts:
