@@ -96,9 +96,9 @@ $ ./internal/bin/devnet
 #### Deploy the contracts
 
 ```bash
-$ cd solidity
 $ yarn install
-$ truffle migrate
+$ cd solidity
+$ truffle migrate --network development
 ```
 
 #### (_Optional_) Connect to the local Devnet blockchain
