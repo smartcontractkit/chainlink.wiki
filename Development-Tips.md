@@ -45,7 +45,7 @@ for a friendlier developer experience. Here is an example `.envrc` that we use:
 $ cat .envrc
 export ROOT=tmp/.chainlink
 PATH_add internal/bin
-PATH_add solidity/node_modules/.bin
+PATH_add node_modules/.bin
 PATH_add tmp
 ```
 
