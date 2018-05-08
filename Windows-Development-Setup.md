@@ -82,16 +82,25 @@ truffle(devnet)> GetterSetter.deployed().then(con => con.setUint256(45))
 truffle(devnet)> GetterSetter.deployed().then(con => con.getUint256())
 ```
 
+#### Save environment variables
+
+Go to System > Advanced system settings > Environment Variables
+
+Add the following variables under System Variables
+
+| Variable name | Variable value |
+| --- | --- |
+| LOG_LEVEL | debug |
+| ROOT | $env:GOPATH\src\github.com\smartcontractkit\chainlink\internal\devnet |
+| ETH_URL | ws://localhost:18546 |
+| ETH_CHAIN_ID | 17 |
+| TX_MIN_CONFIRMATIONS | 2 |
+| USERNAME | chainlink |
+| PASSWORD | twochains |
+
 #### Start the Chainlink node for development (in a new window)
 
 ```powershell
-C:\> $LOG_LEVEL = "debug"
-C:\> $ROOT = "$env:GOPATH\src\github.com\smartcontractkit\chainlink\internal\devnet"
-C:\> $ETH_URL = "ws://localhost:18546"
-C:\> $ETH_CHAIN_ID = 17
-C:\> $TX_MIN_CONFIRMATIONS = 2
-C:\> $USERNAME = "chainlink"
-C:\> $PASSWORD = "twochains"
 C:\> chainlink node -d -p "T.tLHkcmwePT/p,]sYuntjwHKAsrhm#4eRs4LuKHwvHejWYAC2JP4M8HimwgmbaZ"
 ```
 
