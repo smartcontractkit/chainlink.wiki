@@ -1,5 +1,7 @@
 # Creating Chainlinked Contracts
 
+Making your contract "Chainlinked" allows the contract to request data from the Chainlink network. Feel free to ask us on [Gitter](https://gitter.im/smartcontractkit-chainlink/Lobby) if you have any questions!
+
 ### Adding Chainlink to your project
 
 In your `package.json` add the following line under `"dependencies"`:
