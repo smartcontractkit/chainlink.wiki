@@ -1,6 +1,6 @@
-# WIP - Creating Chainlinked Contracts
+# Creating Chainlinked Contracts
 
-### Adding Chainlink contracts to your project
+### Adding Chainlink to your project
 
 In your `package.json` add the following line under `"dependencies"`:
 
@@ -48,7 +48,7 @@ function requestEthereumPrice(string _currency, bytes32 jobId) public onlyOwner 
   ...
 ```
 
-Additionally, you may want the functionality to cancel a request:
+Additionally, you may want the functionality to cancel a request, this is implemented through the deployed oracle contract:
 
 ```
   function cancelRequest(uint256 _internalId) public onlyOwner {
@@ -75,6 +75,8 @@ In the example above, `fulfill` is the callback method supplied in `requestEther
     _;
   }
 ```
+
+You can view additional examples of how to create Chainlinked contracts [here](https://github.com/smartcontractkit/chainlink/tree/master/examples/ropsten).
 
 ### Deploying to Ropsten
 
