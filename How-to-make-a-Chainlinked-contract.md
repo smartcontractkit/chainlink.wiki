@@ -91,3 +91,22 @@ You will also need the `JobID` as bytes when invoking a new run. We have pre-mad
 | Bytes32 | 2660763707434f35bb58a9db33ee1803 | 0x3236363037363337303734333466333562623538613964623333656531383033 |
 | Int256 | ? | ? |
 | Int256x100 | ? | ? |
+
+An example of what the JobSpec of the `Bytes32` job looks like:
+
+```json
+{
+    "initiators": [
+        {
+            "type": "runlog",
+            "address": "0x5be84B6381d45579Ed04A887B8473F76699E0389"
+        }
+    ],
+    "tasks": [
+        { "type": "httpGet" },
+        { "type": "jsonParse" },
+        { "type": "ethbytes32" },
+        { "type": "ethtx" }
+    ]
+}
+```
