@@ -1,8 +1,16 @@
 # WIP - Creating Chainlinked Contracts
 
-## Requesting contract
+### Adding Chainlink contracts to your project
 
-### Imports
+In your `package.json` add the following line under `"dependencies"`:
+
+```
+"chainlink": "github:smartcontractkit/chainlink"
+```
+
+You can then install the Chainlink contracts by running `npm install`.
+
+### Importing Chainlinked
 
 In order to make your contract `Chainlinked`, you'll want to import the Chainlinked.sol contract:
 
@@ -10,24 +18,19 @@ In order to make your contract `Chainlinked`, you'll want to import the Chainlin
 import "chainlink/solidity/contracts/Chainlinked.sol";
 ```
 
-You can get the `Chainlinked.sol` contract [here](https://github.com/smartcontractkit/chainlink/tree/master/solidity/contracts).
-
-Then you can add the inheritance to your contract:
+Then you can add inheritance to your contract:
 
 ```
-MyContract is Chainlinked {
+MyContract is Chainlinked, Ownable {
 ...
 ```
 
-### Usage
+### Requesting data
 
 Here is an example of a Chainlink request, called a `run`:
 
 ```
-  function requestEthereumPrice(string _currency)
-    public
-    onlyOwner
-  {
+  function requestEthereumPrice(string _currency) public onlyOwner {
     ChainlinkLib.Run memory run = newRun(jobId, this, "fulfill(bytes32,uint256)");
     run.add("url", "https://min-api.cryptocompare.com/data/price?fsym=ETH&tsyms=USD,EUR,JPY");
     string[] memory path = new string[](1);
@@ -37,18 +40,25 @@ Here is an example of a Chainlink request, called a `run`:
   }
 ```
 
+You give the JobID in the constructor of your contract or you can supply it as a parameter for your requesting function.
+
+```
+function requestEthereumPrice(string _currency, bytes32 jobId) public onlyOwner {
+  ChainlinkLib.Run memory run = newRun(jobId, this, "fulfill(bytes32,bytes32)");
+  ...
+```
+
 Additionally, you may want the functionality to cancel a request:
 
 ```
-  function cancelRequest(uint256 _internalId) 
-    public 
-    onlyOwner
-  {
+  function cancelRequest(uint256 _internalId) public onlyOwner {
     oracle.cancel(_internalId);
   }
 ```
 
-## Consuming contract
+### Receiving data
+
+In the example above, `fulfill` is the callback method supplied in `requestEthereumPrice`. 
 
 ```
   function fulfill(bytes32 _requestId, uint256 _price)
@@ -65,3 +75,17 @@ Additionally, you may want the functionality to cancel a request:
     _;
   }
 ```
+
+### Deploying to Ropsten
+
+In order for a contract to make use of the Ropsten network, you'll need to have the address of the deployed Ropsten LINK token, and our oracle contract. The Ropsten LINK token's address is `"0x20fE562d797A42Dcb3399062AE9546cd06f63280"` and the oracle contract's address is `"0x5be84B6381d45579Ed04A887B8473F76699E0389"`.
+
+You will also need the `JobID` as bytes when invoking a new run. They are:
+
+| Type | String | Bytes |
+| --- | --- | --- |
+| Uint256 | 5eadba6f077e4ca8ac88cc370eb66a5f | 0x3565616462613666303737653463613861633838636333373065623636613566 |
+| Uint256x100 | d41a0bdf968a43aca8822cf81a2c1fa7 | 0x6434316130626466393638613433616361383832326366383161326331666137 |
+| Bytes32 | 2660763707434f35bb58a9db33ee1803 | 0x3236363037363337303734333466333562623538613964623333656531383033 |
+| Int256 | ? | ? |
+| Int256x100 | ? | ? |
