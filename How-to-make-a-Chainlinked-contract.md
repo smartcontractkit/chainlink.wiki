@@ -51,8 +51,8 @@ function requestEthereumPrice(string _currency, bytes32 jobId) public onlyOwner 
 Additionally, you may want the functionality to cancel a request, this is implemented through the deployed oracle contract:
 
 ```
-  function cancelRequest(uint256 _internalId) public onlyOwner {
-    oracle.cancel(_internalId);
+  function cancelRequest(uint256 _requestId) public onlyOwner {
+    oracle.cancel(_requestId);
   }
 ```
 
