@@ -44,7 +44,7 @@ You give the JobID in the constructor of your contract or you can supply it as a
 
 ```
 function requestEthereumPrice(string _currency, bytes32 jobId) public onlyOwner {
-  ChainlinkLib.Run memory run = newRun(jobId, this, "fulfill(bytes32,bytes32)");
+  ChainlinkLib.Run memory run = newRun(jobId, this, "requestedDataCallback(bytes32,bytes32)");
   ...
 ```
 
@@ -58,10 +58,10 @@ Additionally, you may want the functionality to cancel a request, this is implem
 
 ### Receiving data
 
-In the example above, `fulfill` is the callback method supplied in `requestEthereumPrice`. 
+In the example above, `requestedDataCallback` is the callback method supplied in `requestEthereumPrice`. 
 
 ```
-  function fulfill(bytes32 _requestId, uint256 _price)
+  function requestedDataCallback(bytes32 _requestId, uint256 _price)
     public
     onlyOracle
     checkRequestId(_requestId)
