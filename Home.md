@@ -17,3 +17,7 @@ We use a lot of new terms when referring to the Chainlink node. You can look up 
 This is where we keep track of development tasks and plan for future iterations.
 
 If you have questions, feel free to open an issue or reach out to us on [Gitter](https://gitter.im/smartcontractkit-chainlink/Lobby).
+
+### [Creating Chainlinked Contracts](https://github.com/smartcontractkit/chainlink/wiki/How-to-make-a-Chainlinked-contract)
+
+Look here for instructions on how to give your contract the ability to obtain external data using Chainlink.
