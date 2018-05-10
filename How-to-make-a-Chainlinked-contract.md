@@ -31,7 +31,7 @@ Here is an example of a Chainlink request, called a `run`:
 
 ```
   function requestEthereumPrice(string _currency) public onlyOwner {
-    ChainlinkLib.Run memory run = newRun(jobId, this, "fulfill(bytes32,uint256)");
+    ChainlinkLib.Run memory run = newRun(jobId, this, "requestedDataCallback(bytes32,uint256)");
     run.add("url", "https://min-api.cryptocompare.com/data/price?fsym=ETH&tsyms=USD,EUR,JPY");
     string[] memory path = new string[](1);
     path[0] = _currency;
