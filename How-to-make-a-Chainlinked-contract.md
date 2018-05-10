@@ -4,13 +4,11 @@ Making your contract "Chainlinked" allows the contract to request data from the 
 
 ### Adding Chainlink to your project
 
-In your `package.json` add the following line under `"dependencies"`:
+The required contracts can be added to your project by using the following command:
 
 ```
-"chainlink": "github:smartcontractkit/chainlink"
+$ yarn add github:smartcontractkit/chainlink
 ```
-
-You can then install the Chainlink contracts by running `npm install`.
 
 ### Importing Chainlinked
 
@@ -23,7 +21,7 @@ import "chainlink/solidity/contracts/Chainlinked.sol";
 Then you can add inheritance to your contract:
 
 ```
-MyContract is Chainlinked, Ownable {
+MyContract is Chainlinked {
 ...
 ```
 
@@ -53,9 +51,9 @@ function requestEthereumPrice(string _currency, bytes32 jobId) public onlyOwner 
 Additionally, you may want the functionality to cancel a request, this is implemented through the deployed oracle contract:
 
 ```
-  function cancelRequest(uint256 _requestId) public onlyOwner {
+  function cancelRequest(uint256 _requestId) external {
     oracle.cancel(_requestId);
-  }
+    ...
 ```
 
 ### Receiving data
