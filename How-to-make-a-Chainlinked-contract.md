@@ -51,7 +51,10 @@ function requestEthereumPrice(string _currency, bytes32 jobId) public onlyOwner 
 Additionally, you may want the functionality to cancel a request, this is implemented through the deployed oracle contract:
 
 ```
-  function cancelRequest(uint256 _requestId) external {
+  function cancelRequest(uint256 _requestId) 
+  external
+  ifAgreed(_requestId)
+  {
     oracle.cancel(_requestId);
     ...
 ```
@@ -86,27 +89,10 @@ You will also need the `JobID` as bytes when invoking a new run. We have pre-mad
 
 | Type | String | Bytes |
 | --- | --- | --- |
-| Uint256 | 5eadba6f077e4ca8ac88cc370eb66a5f | 0x3565616462613666303737653463613861633838636333373065623636613566 |
-| Uint256x100 | d41a0bdf968a43aca8822cf81a2c1fa7 | 0x6434316130626466393638613433616361383832326366383161326331666137 |
-| Bytes32 | 2660763707434f35bb58a9db33ee1803 | 0x3236363037363337303734333466333562623538613964623333656531383033 |
-| Int256 | cdda8f68cb3e4108a83977c9c600d3a7 | 0x6364646138663638636233653431303861383339373763396336303064336137 |
-| Int256x100 | 9a888d17f766458d99dfea62588c8280 | 0x3961383838643137663736363435386439396466656136323538386338323830 |
+| Uint256 | 5eadba6f077e4ca8ac88cc370eb66a5f |
+| Uint256x100 | d41a0bdf968a43aca8822cf81a2c1fa7 |
+| Bytes32 | 2660763707434f35bb58a9db33ee1803 |
+| Int256 | cdda8f68cb3e4108a83977c9c600d3a7 |
+| Int256x100 | 9a888d17f766458d99dfea62588c8280 |
 
-An example of what the JobSpec of the `Bytes32` job looks like:
 
-```json
-{
-    "initiators": [
-        {
-            "type": "runlog",
-            "address": "0x5be84B6381d45579Ed04A887B8473F76699E0389"
-        }
-    ],
-    "tasks": [
-        { "type": "httpGet" },
-        { "type": "jsonParse" },
-        { "type": "ethbytes32" },
-        { "type": "ethtx" }
-    ]
-}
-```
