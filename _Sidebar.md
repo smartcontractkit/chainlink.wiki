@@ -18,6 +18,8 @@
 
 [Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
 
+[Creating Chainlinked Contracts](https://github.com/smartcontractkit/chainlink/wiki/How-to-make-a-Chainlinked-contract)
+
 [Database Backups](https://github.com/smartcontractkit/chainlink/wiki/Database-Backups)
 
 [Development Setup Guide](https://github.com/smartcontractkit/chainlink/wiki/Development-Setup-Guide)
