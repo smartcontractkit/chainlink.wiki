@@ -87,7 +87,7 @@ In order for a contract to make use of the Ropsten network, you'll need to have 
 
 You will also need the `JobID` as bytes when invoking a new run. We have pre-made jobs available for you. Types with "x100" indicate that the value received from the given endpoint will be multiplied by 100 before being written to the blockchain. The string value of the JobIDs will need to be given to the Run as bytes.
 
-| Type | String |
+| Type | Job ID |
 | --- | --- |
 | [Uint256](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256) | 5eadba6f077e4ca8ac88cc370eb66a5f |
 | [Uint256x100](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256x100) | d41a0bdf968a43aca8822cf81a2c1fa7 |
