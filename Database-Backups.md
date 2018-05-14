@@ -3,7 +3,7 @@
 The Chainlink node now supports backing up of the database. To back up, run the following command while the node is running:
 
 ```bash
-$ chainlink b /path/to/backup.dat
+$ chainlink backup /path/to/backup.dat
 ```
 
 This will create a file `backup.dat` at the specified `/path/to` directory.
