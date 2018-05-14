@@ -9,3 +9,7 @@ Create Bridge Type | POST | /v2/bridge_types | `$ chainlink bridge {...}`
 Show Bridge Types | GET | /v2/bridge_types | `$ chainlink getbridges`
 Show Bridge Spec | GET | /v2/bridge_types/:BridgeName | `$ chainlink showbridge $BridgeName`
 Backup | GET | /v2/backup | `$ chainlink backup`
+Show Assignment | GET | /v1/assignments/:ID |
+Create Assignment | POST | /v1/assignments |
+Show Snapshot | GET | /v1/snapshots/:ID |
+Create Snapshot | POST | /v1/assignments/:AID/snapshots |
