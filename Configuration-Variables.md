@@ -83,4 +83,9 @@ The default gas price to use when submitting transactions to the blockchain.
 ## LINK_CONTRACT_ADDRESS
 - Default:"0x514910771AF9Ca656af840dff83E8264EcF986CA"
 
-The address of the LINK token contract.
+The address of the LINK token contract. Used for displaying the node account's LINK balance.
+
+## MINIMUM_CONTRACT_PAYMENT
+- Default:"1000000000000000000"
+
+For jobs that require payment, this is the minimum payment amount in order for the node to accept and process the job. Since there are no decimals on the EVM, the value is represented like wei. This makes the default value 1 LINK.
