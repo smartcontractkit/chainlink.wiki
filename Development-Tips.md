@@ -29,7 +29,7 @@ $ cd solidity && yarn truffle console --network devnet
 
 Geth needs to be invoked with websockets enabled. An example of how to do this is:
 ```bash
-$ geth --light --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
+$ geth --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
 ```
 
 This would make Geth listen on `ws://127.0.0.1:8546` and accept all incoming connections. Alternatively, you could change the `--wsorigins` parameter to `127.0.0.1` as well to only accept local connections.
@@ -73,6 +73,7 @@ Environment variables that can be set in .envrc, along with default values that 
     ETH_GAS_BUMP_WEI               Default:"5000000000" (5 gwei)
     ETH_GAS_PRICE_DEFAULT          Default:"20000000000" (20 gwei)
     LINK_CONTRACT_ADDRESS          Default:"0x514910771AF9Ca656af840dff83E8264EcF986CA"
+    MINIMUM_CONTRACT_PAYMENT       Default:"1000000000000000000"
 
 
 ## Colorized Test Output
