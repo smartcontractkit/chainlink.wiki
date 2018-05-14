@@ -19,7 +19,13 @@ External adapters are added to the Chainlink node first by creating a bridge typ
 
 ## Adding an External Adapter via API
 
-POST to `/v2/bridge_types`:
+Run the following command:
+
+```shell
+chainlink bridge '{"name":"randomNumber","url":"http://localhost:3000/randomNumber"}'
+```
+
+Or POST to `/v2/bridge_types`:
 
 ```shell
 curl -u chainlink:twochains -X POST -H 'Content-Type: application/json' -d '{"name":"randomNumber","url":"http://localhost:3000/randomNumber"}' http://localhost:6688/v2/bridge_types
