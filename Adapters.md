@@ -29,9 +29,9 @@ _None taken._
 
 ## EthTx
 
-The adapter takes the input given as places it into the data field of the transaction. It then signs an Ethereum transaction and broadcasts it to the network. The task is only completed once the transaction's confirmations equal the [ETH_MIN_CONFIRMATIONS](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) amount.
+The adapter takes the input given as places it into the data field of the transaction. It then signs an Ethereum transaction and broadcasts it to the network. The task is only completed once the transaction's confirmations equal the [TX_MIN_CONFIRMATIONS](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables#tx_min_confirmations) amount.
 
-If the transaction does not confirm by the time [ETH_GAS_BUMP_THRESHOLD](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) number of blocks have passed since initially broadcasting, then it bumps the gas price of the transaction by [ETH_GAS_BUMP_WEI](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv).
+If the transaction does not confirm by the time [ETH_GAS_BUMP_THRESHOLD](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables#eth_gas_bump_threshold) number of blocks have passed since initially broadcasting, then it bumps the gas price of the transaction by [ETH_GAS_BUMP_WEI](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables#eth_gas_bump_wei).
 
 ### Parameters
 
