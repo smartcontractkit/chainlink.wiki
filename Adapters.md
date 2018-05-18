@@ -19,6 +19,13 @@ The adapter formats its input into a string and then converts it into Solidity's
 
 _None taken._
 
+## EthInt256
+
+- The adapter formats its input into an integer and then converts it into Solidity's `int256` format.
+
+### Parameters
+
+_None taken._
 
 ## EthTx
 
