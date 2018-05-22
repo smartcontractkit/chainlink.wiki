@@ -17,7 +17,7 @@ Once you've imported the `Chainlinked.sol` contract, your contract can inherit t
 ```
 import "chainlink/solidity/contracts/Chainlinked.sol";
 
-MyContract is Chainlinked {
+contract MyContract is Chainlinked {
 ...
 ```
 
