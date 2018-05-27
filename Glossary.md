@@ -6,6 +6,7 @@ Core functionality offered by the node (see also, [external adapter](#external-a
 - [HTTPPost](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-HTTPPost)
 - [JSONParse](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-JSONParse)
 - [EthBytes32](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthBytes32)
+- EthInt256
 - [EthUint256](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthUint256)
 - [EthTx](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthTx)
 - [Multiply](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-Multiplier)
@@ -41,6 +42,7 @@ Starts the [JobSpec](#jobspec).
 Available [initiators](https://godoc.org/github.com/smartcontractkit/chainlink/store/models#pkg-constants) are:
 
 - runlog
+- specandrun
 - cron
 - ethlog
 - runat
@@ -69,6 +71,10 @@ The on-chain component of an Oracle. The Oracle Contract is the interface throug
 #### Oracle Node
 
 The off-chain component of an Oracle.
+
+### Requesting Contract
+
+A Smart Contract which initiates the request for external data.
 
 ### Run
 
