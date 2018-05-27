@@ -4,6 +4,8 @@
 
 [Adapters](https://github.com/smartcontractkit/chainlink/wiki/Adapters)
 
+[Architecture Overview](https://github.com/smartcontractkit/chainlink/wiki/Architecture-Overview)
+
 [External Adapters](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters)
 
 [Glossary](https://github.com/smartcontractkit/chainlink/wiki/Glossary)
