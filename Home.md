@@ -1,6 +1,6 @@
 Welcome to the Chainlink Wiki, thanks for your interest!
 
-The [Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline) page is a good place to start if you're new here. The side bar contains links to relevant pages and external resources. 
+The [Architecture Overview](https://github.com/smartcontractkit/chainlink/wiki/Architecture-Overview) and the [Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline) pages are good places to start if you're new here. The side bar contains links to relevant pages and external resources. 
 
 Here are some additional important resources:
 
