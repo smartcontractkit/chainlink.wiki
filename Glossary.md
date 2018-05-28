@@ -2,17 +2,18 @@
 
 Core functionality offered by the node (see also, [external adapter](#external-adapter)).
 
+- [Bridge](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-Bridge)
+- [Copy](https://github.com/smartcontractkit/chainlink/wiki/Adapters#copy)
 - [HTTPGet](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-HTTPGet)
 - [HTTPPost](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-HTTPPost)
 - [JSONParse](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-JSONParse)
 - [EthBytes32](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthBytes32)
-- EthInt256
+- [EthInt256](https://github.com/smartcontractkit/chainlink/wiki/Adapters#ethint256)
 - [EthUint256](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthUint256)
 - [EthTx](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-EthTx)
 - [Multiply](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-Multiplier)
 - NoOp
 - NoOpPend
-- [Bridge](https://godoc.org/github.com/smartcontractkit/chainlink/adapters#hdr-Bridge)
 
 ### Assignment
 
