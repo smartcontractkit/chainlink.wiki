@@ -10,6 +10,14 @@ The adapter is in charge of speaking with [External Adapters](https://github.com
 
 - `url`: takes a string containing the location of the external adapter. Bridge can create pending task runs, and resume them via `PUT` requests to `/runs/:RUN_ID`.
 
+## Copy
+
+The adapter walks the `copyPath` specified and returns the value found at that result.
+
+### Parameters
+
+- `copyPath`: takes an array of strings, each string being the next key to parse out in the JSON object.
+
 
 ## EthBytes32
 
@@ -69,7 +77,7 @@ The adapter will report the body of a successful `GET` request to the specified 
 
 ## JsonParse
 
-The adapter walks the `path` specified and returns the result found at that result.
+The adapter walks the `path` specified and returns the value found at that result.
 
 ### Parameters
 
