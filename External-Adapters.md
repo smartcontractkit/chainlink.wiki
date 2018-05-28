@@ -19,7 +19,7 @@ External adapters are added to the Chainlink node first by creating a bridge typ
 
 ## Using the Copy adapter with an External Adapter
 
-The Copy adapter allows for the same functionality of the [JSONParse](https://github.com/smartcontractkit/chainlink/wiki/Adapters#jsonparse) adapter but for getting data from the external adapter's response.
+The [Copy](https://github.com/smartcontractkit/chainlink/wiki/Adapters#copy) adapter allows for the same functionality of the [JSONParse](https://github.com/smartcontractkit/chainlink/wiki/Adapters#jsonparse) adapter but for getting data from the external adapter's response.
 
 For example, if an adapter returns JSON data like what is below:
 
