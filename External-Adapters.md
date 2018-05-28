@@ -17,6 +17,41 @@ External adapters are added to the Chainlink node first by creating a bridge typ
 }
 ```
 
+## Using the Copy adapter with an External Adapter
+
+The Copy adapter allows for the same functionality of the [JSONParse](https://github.com/smartcontractkit/chainlink/wiki/Adapters#jsonparse) adapter but for getting data from the external adapter's response.
+
+For example, if an adapter returns JSON data like what is below:
+
+```JSON
+{
+    "firstValue": "SomeValue",
+    "details": {
+        "close": "100",
+        "open": "110",
+        "current": "111"
+    },
+    "other": "GetData"
+}
+```
+
+And you wanted the value in the field "open", you could have a spec like the one below, and the value at "open" will be passed on to the next adapter in the task pipeline.
+
+```JSON
+{
+    "initiators": [
+        { "type": "RunLog" }
+    ],
+    "tasks": [
+        { "type": "MyExternalAdapter" },
+        { "type": "copy",
+          "copyPath": ["details", "open"] },
+        { "type": "EthInt256" },
+        { "type": "EthTx" }
+    ]
+}
+```
+
 ## Adding an External Adapter via API
 
 Run the following command:
