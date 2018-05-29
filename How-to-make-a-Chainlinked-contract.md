@@ -40,16 +40,37 @@ You give the JobID in the constructor of your contract or you can supply it as a
 
 ```
 function requestEthereumPrice(string _currency, bytes32 jobId) public onlyOwner {
-  ChainlinkLib.Run memory run = newRun(jobId, this, "requestedDataCallback(bytes32,bytes32)");
+  ChainlinkLib.Run memory run = newRun(jobId, this, "requestedDataCallback(bytes32,uint256)");
   ...
 ```
 
-Additionally, you may want the functionality to cancel a request, this is implemented through the deployed oracle contract:
+Additionally, you may create a request without a JobID by building the tasks in the contract. Take note of the `newSpec` function used below:
+
+```
+  function requestEthereumPrice(string _currency) public {
+    string[] memory tasks = new string[](4);
+    tasks[0] = "httpget";
+    tasks[1] = "jsonparse";
+    tasks[2] = "ethint256";
+    tasks[3] = "ethtx";
+
+    ChainlinkLib.Spec memory spec = newSpec(tasks, this, "fulfill(bytes32,uint256)");
+    spec.add("url", "https://min-api.cryptocompare.com/data/price?fsym=ETH&tsyms=USD,EUR,JPY");
+    string[] memory path = new string[](1);
+    path[0] = _currency;
+    spec.addStringArray("path", path);
+    chainlinkRequest(spec, LINK(1));
+  }
+```
+
+### Cancelling an unfilfilled request
+
+You may want the functionality to cancel a request, this is implemented through the deployed oracle contract:
 
 ```
   function cancelRequest(uint256 _requestId) 
-  external
-  ifAgreed(_requestId)
+    public
+    ifAgreed(_requestId)
   {
     oracle.cancel(_requestId);
     ...
