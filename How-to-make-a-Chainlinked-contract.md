@@ -51,7 +51,7 @@ Additionally, you may create a request without a JobID by building the tasks in 
     string[] memory tasks = new string[](4);
     tasks[0] = "httpget";
     tasks[1] = "jsonparse";
-    tasks[2] = "ethint256";
+    tasks[2] = "ethuint256";
     tasks[3] = "ethtx";
 
     ChainlinkLib.Spec memory spec = newSpec(tasks, this, "fulfill(bytes32,uint256)");
