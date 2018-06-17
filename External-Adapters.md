@@ -79,3 +79,56 @@ And the node will log the following:
 ```shell
 {"level":"info","ts":1518531822.179224,"caller":"web/router.go:50","msg":"Web request","method":"POST","status":200,"path":"/v2/bridge_types","query":"","body":"{\"name\":\"randomNumber\",\"url\":\"http://localhost:3000/randomNumber\"}","clientIP":"127.0.0.1","comment":"","servedAt":"2018/02/13 - 14:23:42","latency":"1.623398ms"}
 ```
+
+## Notes on External Adapter Development
+
+### Requesting Data
+
+When an external adapter receives a request from the Chainlink node, the JSON payload will include the JobRunID and a data object.
+
+```JSON
+{"id":"278c97ffadb54a5bbb93cfec5f7b5503","data":{}}
+```
+
+Additional data may be specified in the spec to be utilized by the adapter. This can be useful for requesting data from a REST endpoint where the keys and values can be specified by the requester. For example, if the REST endpoint supports the following:
+
+```
+https://example.com/api/:parent/:child
+```
+
+Then the payload to the external adapter would need:
+
+```JSON
+{"id":"278c97ffadb54a5bbb93cfec5f7b5503","data":{"parent":"myParentValue","child":"myChildValue"}}
+```
+
+The values for `:parent` and `:child` can be used within the adapter to dynamically build the URL for the request. This same concept can also be applied to URLs with query values. For example:
+
+```
+https://example.com/api/?parent=myParentValue&child=myChildValue
+```
+
+### Returning Data
+
+When the external adapter has a response payload, it will need to include it with the given JobRunID back to the node.
+
+An example of the response data can look like:
+
+```json
+{
+  "jobRunID": "278c97ffadb54a5bbb93cfec5f7b5503",
+  "data": {
+    "symbol": "ETH-USD",
+    "last": {
+      "price": 467.85,
+      "size": 0.01816561,
+      "timestamp": 1528926483463
+    }
+  },
+  "status": "completed",
+  "error": null,
+  "pending": false
+}
+```
+
+You'll also notice some additional fields: `status`, `error`, and `pending`. An external adapter may mark the JobRun as pending if the answer needs to be returned at a specified time, or when a desired result is found. The `pending` field should also be set to `true` if this is the case. When the external adapter calls back to the node to update the JobRun, this should be done with an HTTP PATCH request, see the [REST API documentation](https://github.com/smartcontractkit/chainlink/wiki/REST-API) page for details.
