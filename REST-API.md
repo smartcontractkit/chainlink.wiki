@@ -9,6 +9,7 @@ Update Job Run | PATCH | /v2/runs/:RunID |
 Create Bridge Type | POST | /v2/bridge_types | `$ chainlink bridge {...}`
 Show Bridge Types | GET | /v2/bridge_types | `$ chainlink getbridges`
 Show Bridge Spec | GET | /v2/bridge_types/:BridgeName | `$ chainlink showbridge $BridgeName`
+Remove Bridge | DELETE | /v2/bridge_types/:BridgeName | `$ chainlink removebridge $BridgeName`
 Backup | GET | /v2/backup | `$ chainlink backup`
 Account Balance | GET | /v2/account_balance | `$ chainlink account`
 Show Assignment | GET | /v1/assignments/:ID |
