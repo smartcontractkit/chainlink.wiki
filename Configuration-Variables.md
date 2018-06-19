@@ -87,6 +87,16 @@ The default gas price to use when submitting transactions to the blockchain.
 
 The address of the LINK token contract. Used for displaying the node account's LINK balance.
 
+## ORACLE_CONTRACT_ADDRESS
+- Default: _none_
+
+The address of the oracle contract. The Chainlink node will listen to `SpecAndRun` requests from this address.
+
+## DATABASE_POLL_INTERVAL
+- Default:"500ms"
+
+If the BoltDB database file is already in use, the Chainlink node will continuously try to connect to the file based on this configured interval.
+
 ## MINIMUM_CONTRACT_PAYMENT
 - Default:"1000000000000000000"
 
