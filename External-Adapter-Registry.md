@@ -16,6 +16,7 @@ This page exists as a placeholder for what could be a listing of registered exte
 - Sports results
 - Political/Voting results
 - Shipping/Package tracking
+- IoT/RFID/Sensor results
 
 ### Miscellaneous Adapters
 - Data manipulation
