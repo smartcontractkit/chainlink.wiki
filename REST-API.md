@@ -10,6 +10,7 @@ Create Bridge Type | POST | /v2/bridge_types | `$ chainlink bridge {...}`
 Show Bridge Types | GET | /v2/bridge_types | `$ chainlink getbridges`
 Show Bridge Spec | GET | /v2/bridge_types/:BridgeName | `$ chainlink showbridge $BridgeName`
 Remove Bridge | DELETE | /v2/bridge_types/:BridgeName | `$ chainlink removebridge $BridgeName`
+Show Config | GET | /v2/config |
 Backup | GET | /v2/backup | `$ chainlink backup`
 Account Balance | GET | /v2/account_balance | `$ chainlink account`
 Show Assignment | GET | /v1/assignments/:ID |
