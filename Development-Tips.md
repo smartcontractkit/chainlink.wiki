@@ -1,6 +1,6 @@
 ## Hello Chainlink
 
-We have a repo of example apps, [Hello ChainLink](https://github.com/smartcontractkit/hello_chainlink), that you may find useful when developing apps that use Chainlink.
+We have an area of example apps, [Hello Chainlink](https://github.com/smartcontractkit/chainlink/tree/master/examples), that you may find useful when developing apps that use Chainlink.
 
 ## devnet/cldev
 In order to make it easy to develop locally with Ethereum, we have packaged up an Ethereum development network in a docker node, and pre-funded an account for your development Chainlink node.
