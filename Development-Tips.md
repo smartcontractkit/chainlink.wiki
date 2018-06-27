@@ -38,6 +38,15 @@ This would make Geth listen on `ws://127.0.0.1:8546` and accept all incoming con
 
 For details on how to install, configure, and run Geth, please refer to their [documentation](https://github.com/ethereum/go-ethereum/wiki).
 
+## Parity
+
+Parity also needs to be invoked with the websockets API enabled:
+```bash
+$ parity --ws-interface 127.0.0.1 --ws-port 8546 --ws-origins "all"
+```
+
+For details on how to install, configure, and run Parity, please refer to their [documentation](https://wiki.parity.io/Configuring-Parity).
+
 ## direnv
 
 We use [direnv](https://github.com/direnv/direnv/) to set up PATH and aliases 
