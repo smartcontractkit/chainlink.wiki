@@ -67,20 +67,13 @@ source ~/.bashrc
 go get -u github.com/golang/dep/cmd/dep
 ```
 
-#### Download Chainlink and enter the directory
+#### Download Chainlink and install dependencies
 
 ```bash
 go get -d github.com/smartcontractkit/chainlink
 cd $GOPATH/src/github.com/smartcontractkit/chainlink
+make dep
 ```
-
-#### Install
-
-```bash
-make install
-```
-
-_At this point, you can [import a keystore file](https://github.com/smartcontractkit/chainlink/wiki/Importing-Keys) if you need._
 
 #### Run the DevNet image (in a new window)
 
