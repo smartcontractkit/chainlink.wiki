@@ -30,8 +30,8 @@ _After this point, instructions should be general for any *nix flavored operatin
 #### Install Yarn & Truffle with `npm`
 
 ```bash
-npm install -g truffle
-npm install -g yarn
+sudo npm install -g truffle
+sudo npm install -g yarn
 ```
 
 #### Install [Docker for Mac](https://www.docker.com/docker-mac) or [Docker CE](https://docs.docker.com/install/#server) (follow instructions on site)
