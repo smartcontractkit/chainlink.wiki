@@ -118,3 +118,5 @@ GetterSetter.deployed().then(con => con.getUint256())
 cd $GOPATH/src/github.com/smartcontractkit/chainlink
 ./internal/bin/cldev
 ```
+
+Now you can navigate to the [interacting with the Chainlink node](https://github.com/smartcontractkit/chainlink/wiki/Interacting-With-the-Chainlink-Node) page.
