@@ -1,9 +1,9 @@
-## Hello ChainLink
+## Hello Chainlink
 
-We have a repo of example apps, [Hello ChainLink](https://github.com/smartcontractkit/hello_chainlink), that you may find useful when developing apps that use ChainLink.
+We have a repo of example apps, [Hello ChainLink](https://github.com/smartcontractkit/hello_chainlink), that you may find useful when developing apps that use Chainlink.
 
 ## devnet/cldev
-In order to make it easy to develop locally with Ethereum, we have packaged up an Ethereum development network in a docker node, and pre-funded an account for your development ChainLink node.
+In order to make it easy to develop locally with Ethereum, we have packaged up an Ethereum development network in a docker node, and pre-funded an account for your development Chainlink node.
 
 In order to use [devnet](https://github.com/smartcontractkit/devnet):
 1. [Install Docker](https://docs.docker.com/install/)
@@ -17,13 +17,13 @@ $ devnet
 $ cd solidity && yarn install
 $ truffle migrate --network development
 ```
-5. Run your local version of ChainLink against devnet (needs to be invoked from the chainlink directory):
+5. Run your local version of Chainlink against devnet (needs to be invoked from the chainlink directory):
 ```bash
 $ cldev node
 ```
 6. Open a new window and explore devnet via a truffle console:
 ```bash
-$ cd solidity && yarn truffle console --network devnet
+$ cd solidity && truffle console --network development
 ```
 
 ## Geth
