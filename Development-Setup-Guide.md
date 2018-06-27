@@ -25,13 +25,7 @@ Windows-based environments can follow the instructions [here](https://github.com
 
 _After this point, instructions should be general for any *nix flavored operating system._
 
-#### Install [NVM](https://github.com/creationix/nvm#install-script)
-
-#### Install Node.JS via `nvm`
-
-```bash
-$ nvm install --lts
-```
+#### Install [Node.JS](https://nodejs.org/en/download/package-manager/)
 
 #### Install Yarn & Truffle with `npm`
 
