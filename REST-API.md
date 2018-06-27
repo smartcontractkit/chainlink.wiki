@@ -3,7 +3,8 @@ Action | Method | Path | CLI command
 Index Job Specs | GET | /v2/specs | `$ chainlink jobspecs`
 Create Job Spec | POST | /v2/specs | `$ chainlink create {...}`
 Show Job Spec | GET | /v2/specs/:ID | `$ chainlink show $ID`
-Show Job Run | GET | /v2/specs/:ID/runs |
+Show Job Runs | GET | /v2/specs/:ID/runs |
+Show Job Run | GET | /v2/runs/:RunID |
 Create Job Run | POST | /v2/specs/:ID/runs | `$ chainlink run $ID`
 Update Job Run | PATCH | /v2/runs/:RunID |
 Create Bridge Type | POST | /v2/bridge_types | `$ chainlink bridge {...}`
