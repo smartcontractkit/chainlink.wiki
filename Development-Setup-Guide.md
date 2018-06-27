@@ -18,7 +18,7 @@ $ sudo yum install -y git python curl golang-go
 Mac OSX
 
 ```bash
-brew install git curl golang
+$ brew install git curl golang
 ```
 
 Windows-based environments can follow the instructions [here](https://github.com/smartcontractkit/chainlink/wiki/Windows-Development-Setup).
