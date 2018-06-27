@@ -85,12 +85,14 @@ _At this point, you can [import a keystore file](https://github.com/smartcontrac
 #### Run the DevNet image (in a new window)
 
 ```bash
+cd $GOPATH/src/github.com/smartcontractkit/chainlink
 ./internal/bin/devnet
 ```
 
 #### Deploy the contracts
 
 ```bash
+cd $GOPATH/src/github.com/smartcontractkit/chainlink
 yarn install
 cd solidity
 truffle migrate --network development
@@ -113,5 +115,6 @@ GetterSetter.deployed().then(con => con.getUint256())
 #### Start the Chainlink node for development (in a new window)
 
 ```bash
+cd $GOPATH/src/github.com/smartcontractkit/chainlink
 ./internal/bin/cldev
 ```
