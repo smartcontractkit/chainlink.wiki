@@ -11,27 +11,27 @@ In order to use [devnet](https://github.com/smartcontractkit/devnet):
 2. Add `internal/bin` to your path [via direnv](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) (Optional, alternatively prefix all `{devnet,cldev}` commands with `./internal/bin`)
 3. Open a new window and start the network:
 ```bash
-$ devnet
+devnet
 ```
 4. Deploy the related contracts:
 ```bash
-$ cd solidity && yarn install
-$ truffle migrate --network development
+cd solidity && yarn install
+truffle migrate --network development
 ```
 5. Run your local version of Chainlink against devnet (needs to be invoked from the chainlink directory):
 ```bash
-$ cldev node
+cldev node
 ```
 6. Open a new window and explore devnet via a truffle console:
 ```bash
-$ cd solidity && truffle console --network development
+cd solidity && truffle console --network development
 ```
 
 ## Geth
 
 Geth needs to be invoked with websockets enabled. An example of how to do this is:
 ```bash
-$ geth --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
+geth --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
 ```
 
 This would make Geth listen on `ws://127.0.0.1:8546` and accept all incoming connections. Alternatively, you could change the `--wsorigins` parameter to `127.0.0.1` as well to only accept local connections.
@@ -42,7 +42,7 @@ For details on how to install, configure, and run Geth, please refer to their [d
 
 Parity also needs to be invoked with the websockets API enabled:
 ```bash
-$ parity --ws-interface 127.0.0.1 --ws-port 8546 --ws-origins "all"
+parity --ws-interface 127.0.0.1 --ws-port 8546 --ws-origins "all"
 ```
 
 For details on how to install, configure, and run Parity, please refer to their [documentation](https://wiki.parity.io/Configuring-Parity).
@@ -53,7 +53,7 @@ We use [direnv](https://github.com/direnv/direnv/) to set up PATH and aliases
 for a friendlier developer experience. Here is an example `.envrc` that we use:
 
 ```bash
-$ cat .envrc
+cat .envrc
 export ROOT=tmp/.chainlink
 PATH_add internal/bin
 PATH_add node_modules/.bin
@@ -63,28 +63,32 @@ PATH_add tmp
 Direnv can be installed by running
 
 ```bash
-$ go get -u github.com/direnv/direnv
+go get -u github.com/direnv/direnv
 ```
 
 Then [hooking direnv into your shell](https://github.com/direnv/direnv/#setup). 
 
 Environment variables that can be set in .envrc, along with default values that get used if no corresponding enviornment variable is found:
 
-    LOG_LEVEL                      Default:"info"
-    ROOT                           Default:"~/.chainlink"
-    PORT                           Default:"6688"
-    USERNAME                       Default:"chainlink"
-    PASSWORD                       Default:"twochains"
-    ETH_URL                        Default:"ws://localhost:8546"
-    ETH_CHAIN_ID                   Default:"0"
-    CLIENT_NODE_URL                Default:"http://localhost:6688"
-    TX_MIN_CONFIRMATIONS           Default:"12"
-    TASK_MIN_CONFIRMATIONS         Default:"0"
-    ETH_GAS_BUMP_THRESHOLD         Default:"12"
-    ETH_GAS_BUMP_WEI               Default:"5000000000" (5 gwei)
-    ETH_GAS_PRICE_DEFAULT          Default:"20000000000" (20 gwei)
-    LINK_CONTRACT_ADDRESS          Default:"0x514910771AF9Ca656af840dff83E8264EcF986CA"
-    MINIMUM_CONTRACT_PAYMENT       Default:"1000000000000000000"
+    LOG_LEVEL Default:                  "info"
+    LOG_LEVEL Default:                  "info"
+    ROOT Default:                       "~/.chainlink"
+    CHAINLINK_PORT Default:             "6688"
+    GUI_PORT Default:                   "6689"
+    USERNAME Default:                   "chainlink"
+    PASSWORD Default:                   "twochains"
+    ETH_URL Default:                    "ws://localhost:8546"
+    ETH_CHAIN_ID Default:               "0"
+    CLIENT_NODE_URL Default:            "http://localhost:6688"
+    MIN_INCOMING_CONFIRMATIONS Default: "0"
+    MIN_OUTGOING_CONFIRMATIONS Default: "12"
+    ETH_GAS_BUMP_THRESHOLD Default:     "12"
+    ETH_GAS_BUMP_WEI Default:           "5000000000"
+    ETH_GAS_PRICE_DEFAULT Default:      "20000000000"
+    LINK_CONTRACT_ADDRESS Default:      "0x514910771AF9Ca656af840dff83E8264EcF986CA"
+    MINIMUM_CONTRACT_PAYMENT Default:   "1000000000000000000"
+    ORACLE_CONTRACT_ADDRESS Default:    ""
+    DATABASE_POLL_INTERVAL Default:     "500ms"
 
 
 ## Colorized Test Output
