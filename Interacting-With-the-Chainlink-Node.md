@@ -1,3 +1,9 @@
+## Through the GUI
+
+Chainlink has a GUI interface that runs on http://localhost:6689 by default. When connecting, it will ask for authentication. This will be the `USERNAME` and `PASSWORD` values set when running the node. After authenticating, you will be presented with the node's dashboard.
+
+## Through the command line
+
 When interacting with the running node, you will need to have your `USERNAME` and `PASSWORD` environment variables set. We use [direnv](https://github.com/direnv/direnv/) to automatically set these per-directory.
 
 You can manually set them by running
