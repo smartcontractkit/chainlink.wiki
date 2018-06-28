@@ -1,7 +1,7 @@
 # Running the Docker Image
 
 - If using the local Devnet, follow [these](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#devnetcldev) instructions to start that image.
-- If connecting to an Ethereum client, make sure that is running first with websocket enabled.
+- If connecting to an Ethereum client, make sure that is running first with websockets enabled.
 
 Download the latest version:
 ```bash
