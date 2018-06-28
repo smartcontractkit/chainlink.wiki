@@ -119,19 +119,19 @@ Setting up paths for Golang development involves using a GOPATH environment vari
 First, create a workspace for Go development:
 
 ```shell
-$ mkdir ~/go
+mkdir ~/go
 ```
 
 This will serve as your GOPATH environment variable. You'll want this to be persisted every time you run a terminal, so add this to the appropriate file that is ran when you log in. You can determine which one that is [here](https://unix.stackexchange.com/a/117470), we'll be using `~/.bashrc` for these examples.
 
 ```shell
-$ echo "export GOPATH=~/go" >> ~/.bashrc
+echo "export GOPATH=~/go" >> ~/.bashrc
 ```
 
 Next, you'll want to add the binaries for the Go installation, and for installed Go programs to your `PATH` environment variable. We're going to assume that your default Go installation is located at `/usr/local/go`, so adjust accordingly if it's different:
 
 ```shell
-$ echo "export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin" >> ~/.bashrc
+echo "export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin" >> ~/.bashrc
 ```
 
 Now when logging out and logging on, your Go binaries will automatically be available for you to run, and the $GOPATH environment variable will persist.
