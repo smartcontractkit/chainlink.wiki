@@ -82,6 +82,15 @@ cd $GOPATH/src/github.com/smartcontractkit/chainlink
 ./internal/bin/devnet
 ```
 
+#### Start the Chainlink node for development (in a new window)
+
+```bash
+cd $GOPATH/src/github.com/smartcontractkit/chainlink
+./internal/bin/cldev
+```
+
+Now you can navigate to the [interacting with the Chainlink node](https://github.com/smartcontractkit/chainlink/wiki/Interacting-With-the-Chainlink-Node) page.
+
 #### Deploy the contracts
 
 ```bash
@@ -104,12 +113,3 @@ GetterSetter.deployed().then(con => con.getUint256())
 GetterSetter.deployed().then(con => con.setUint256(45))
 GetterSetter.deployed().then(con => con.getUint256())
 ```
-
-#### Start the Chainlink node for development (in a new window)
-
-```bash
-cd $GOPATH/src/github.com/smartcontractkit/chainlink
-./internal/bin/cldev
-```
-
-Now you can navigate to the [interacting with the Chainlink node](https://github.com/smartcontractkit/chainlink/wiki/Interacting-With-the-Chainlink-Node) page.
