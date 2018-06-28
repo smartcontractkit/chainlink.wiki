@@ -20,6 +20,12 @@ This is the directory where the `db.bolt` and `log.jsonl` files and the `keys` d
 
 Port used for the [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API).
 
+
+## GUI_PORT
+- Default:"6689"
+
+Port used for the node's GUI interface.
+
 ## USERNAME
 - Default:"chainlink"
 
@@ -57,15 +63,15 @@ The Chain ID being 0 allows for the node to work on any available network.
 
 This is the URL that you will use to interact with the node itself. For example, tasks like adding JobSpecs, External Adapters, and starting jobs with a web initiator will use this URL.
 
-## TX_MIN_CONFIRMATIONS
-- Default:"12"
-
-The number of block confirmations to wait after a task run has been ran to regard it as "completed" in the node.
-
-## TASK_MIN_CONFIRMATIONS
+## MIN_INCOMING_CONFIRMATIONS
 - Default:"0"
 
 The number of block confirmations to wait before beginning a task run.
+
+## MIN_OUTGOING_CONFIRMATIONS
+- Default:"12"
+
+The number of block confirmations to wait after a task run has been ran to regard it as "completed" in the node.
 
 ## ETH_GAS_BUMP_THRESHOLD
 - Default:"12"
@@ -87,6 +93,11 @@ The default gas price to use when submitting transactions to the blockchain.
 
 The address of the LINK token contract. Used for displaying the node account's LINK balance.
 
+## MINIMUM_CONTRACT_PAYMENT
+- Default:"1000000000000000000"
+
+For jobs that require payment, this is the minimum payment amount in order for the node to accept and process the job. Since there are no decimals on the EVM, the value is represented like wei. This makes the default value 1 LINK.
+
 ## ORACLE_CONTRACT_ADDRESS
 - Default: _none_
 
@@ -96,8 +107,3 @@ The address of the oracle contract. The Chainlink node will listen to `SpecAndRu
 - Default:"500ms"
 
 If the BoltDB database file is already in use, the Chainlink node will continuously try to connect to the file based on this configured interval.
-
-## MINIMUM_CONTRACT_PAYMENT
-- Default:"1000000000000000000"
-
-For jobs that require payment, this is the minimum payment amount in order for the node to accept and process the job. Since there are no decimals on the EVM, the value is represented like wei. This makes the default value 1 LINK.
