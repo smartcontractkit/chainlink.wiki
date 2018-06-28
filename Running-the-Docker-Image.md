@@ -2,6 +2,8 @@
 
 - If using the local Devnet, follow [these](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#devnetcldev) instructions to start that image.
 - If connecting to an Ethereum client, make sure that is running first with websockets enabled.
+  - [Example for running Geth](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#geth)
+  - [Example for running Parity](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#parity)
 
 Download the latest version:
 ```bash
