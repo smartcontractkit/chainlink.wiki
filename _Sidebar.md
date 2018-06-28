@@ -1,6 +1,6 @@
 # **[Wiki Home](https://github.com/smartcontractkit/chainlink/wiki)**
 
-## Node Information
+## Core Information
 
 [Adapters](https://github.com/smartcontractkit/chainlink/wiki/Adapters)
 
@@ -16,27 +16,29 @@
 
 ## Developer Resources
 
-[Command Line Options](https://github.com/smartcontractkit/chainlink/wiki/Command-Line-Options)
-
-[Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
-
 [Creating Chainlinked Contracts](https://github.com/smartcontractkit/chainlink/wiki/How-to-make-a-Chainlinked-contract)
-
-[Database Backups](https://github.com/smartcontractkit/chainlink/wiki/Database-Backups)
 
 [Development Setup Guide](https://github.com/smartcontractkit/chainlink/wiki/Development-Setup-Guide)
 
 [Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips)
 
-[Importing Keys](https://github.com/smartcontractkit/chainlink/wiki/Importing-Keys)
-
 [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API)
-
-[Running the Docker Image](https://github.com/smartcontractkit/chainlink/wiki/Running-the-Docker-Image)
 
 [Troubleshooting](https://github.com/smartcontractkit/chainlink/wiki/Troubleshooting)
 
 [Windows Development Setup](https://github.com/smartcontractkit/chainlink/wiki/Windows-Development-Setup)
+
+## Node Operator Resources
+
+[Command Line Options](https://github.com/smartcontractkit/chainlink/wiki/Command-Line-Options)
+
+[Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
+
+[Importing Keys](https://github.com/smartcontractkit/chainlink/wiki/Importing-Keys)
+
+[Database Backups](https://github.com/smartcontractkit/chainlink/wiki/Database-Backups)
+
+[Running the Docker Image](https://github.com/smartcontractkit/chainlink/wiki/Running-the-Docker-Image)
 
 ## Github Repositories
 
