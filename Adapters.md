@@ -29,7 +29,7 @@ _None taken._
 
 ## EthInt256
 
-- The adapter formats its input into an integer and then converts it into Solidity's `int256` format.
+The adapter formats its input into an integer and then converts it into Solidity's `int256` format.
 
 ### Parameters
 
@@ -43,14 +43,14 @@ If the transaction does not confirm by the time [ETH_GAS_BUMP_THRESHOLD](https:/
 
 ### Parameters
 
-- `address` is the address of the Ethereum account which the transaction will be sent to.
-- `functionSelector`**(optional)** is the [function selector](https://github.com/ethereum/wiki/wiki/Ethereum-Contract-ABI#function-selector) of the contract which the transaction will invoke. `functionSelector` is placed before `dataPrefix` and the adapter's input in the data field of the transaction.
-- `dataPrefix`**(optional)** is data which will be prepended before the adapter's input, but after the `functionSelector` in the transaction's data field.
+- `address`: the address of the Ethereum account which the transaction will be sent to.
+- `functionSelector`: **(optional)** the [function selector](https://github.com/ethereum/wiki/wiki/Ethereum-Contract-ABI#function-selector) of the contract which the transaction will invoke. `functionSelector` is placed before `dataPrefix` and the adapter's input in the data field of the transaction.
+- `dataPrefix`: **(optional)** data which will be prepended before the adapter's input, but after the `functionSelector` in the transaction's data field.
 
 
 ## EthUint256
 
-- The adapter formats its input into an integer and then converts it into Solidity's `uint256` format.
+The adapter formats its input into an integer and then converts it into Solidity's `uint256` format.
 
 ### Parameters
 
@@ -90,7 +90,7 @@ The adapter parses the input into a float and then multiplies it by the `times` 
 
 ### Parameters
 
-- `times` is the number to multiply the input by.
+- `times`: the number to multiply the input by.
 
 
 ## NoOp
@@ -109,3 +109,11 @@ The adapter performs no operations, and marks its task run pending. Commonly use
 ### Parameters
 
 _None taken._
+
+## Sleep
+
+The adapter will pause the current task pipeline for the given duration. 
+
+### Parameters
+
+- `until`: the UNIX timestamp of when the job should stop sleeping and resume at the next task in the pipeline.
