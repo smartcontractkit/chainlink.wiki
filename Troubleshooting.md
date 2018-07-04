@@ -60,3 +60,20 @@ If you forked the ChainLink project to your own repository, cloned, then ran `de
 #### Solution
 
 In order for tests to correctly run for your local development, you'll need to clone our repository and set up your forked repository as a [remote](https://help.github.com/articles/adding-a-remote/).
+
+### Makefile:27: recipe for target 'godep' failed
+
+#### Problem
+
+Running `make install` produced errors similar to the example below:
+
+```
+dep ensure -vendor-only
+make: dep: Command not found
+Makefile:27: recipe for target 'godep' failed
+make: *** [godep] Error 127
+```
+
+#### Solution
+
+You will need to make sure that the dependency management program, [dep](https://github.com/golang/dep), is properly installed. If you run `which dep` and the result is "dep not found", then the `dep` binary is not in your path. Running `go get -u github.com/golang/dep/cmd/dep` will add dep to your `$GOPATH/bin` directory, but you may still need to [set up your paths](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#setting-up-paths) for Go binaries.
