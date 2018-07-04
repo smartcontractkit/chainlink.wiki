@@ -61,7 +61,7 @@ If you forked the ChainLink project to your own repository, cloned, then ran `de
 
 In order for tests to correctly run for your local development, you'll need to clone our repository and set up your forked repository as a [remote](https://help.github.com/articles/adding-a-remote/).
 
-### Makefile:27: recipe for target 'godep' failed
+### `Makefile:27: recipe for target 'godep' failed`
 
 #### Problem
 
@@ -77,3 +77,21 @@ make: *** [godep] Error 127
 #### Solution
 
 You will need to make sure that the dependency management program, [dep](https://github.com/golang/dep), is properly installed. If you run `which dep` and the result is "dep not found", then the `dep` binary is not in your path. Running `go get -u github.com/golang/dep/cmd/dep` will add dep to your `$GOPATH/bin` directory, but you may still need to [set up your paths](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#setting-up-paths) for Go binaries.
+
+### `Makefile:30: recipe for target 'yarndep' failed`
+
+#### Problem
+
+Running `make install` produces errors similar to the example below:
+
+```
+dep ensure -vendor-only
+yarn install
+make: yarn: Command not found
+Makefile:30: recipe for target 'yarndep' failed
+make: *** [yarndep] Error 127
+```
+
+#### Solution
+
+Either NodeJS isn't loaded with the [Yarn binary](https://www.npmjs.com/package/yarn), or [Yarn](https://yarnpkg.com/en/docs/install) isn't installed. Note that you will need [NodeJS](https://nodejs.org/en/download/package-manager/) in order for Yarn to work.
