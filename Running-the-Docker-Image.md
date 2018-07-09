@@ -1,5 +1,4 @@
-# Running the Docker Image
-
+- Get Docker-CE [here](https://docs.docker.com/install/).
 - If using the local Devnet, follow [these](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#local-development-quickstart) instructions to start that image.
 - If connecting to an Ethereum client, make sure that is running first with websockets enabled.
   - [Example for running Geth](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#geth)
@@ -39,5 +38,7 @@ docker run -p 6688:6688 \
            -it --env-file=/home/$USER/.env \
            smartcontract/chainlink n
 ```
+
+The first time running the image, it will ask you for a password. This is your keystore password and you will need to keep that safe, since it will hold Ethereum that the node will use to pay for gas fees. When you start the node again, it will ask for the password unless you supply it with a file containing the password (with the `-p` option).
 
 You can now connect to your Chainlink node's UI interface by navigating to http://localhost:6689.
