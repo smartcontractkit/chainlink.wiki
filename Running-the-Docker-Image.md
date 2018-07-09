@@ -22,7 +22,7 @@ And populate it with values. You will need to change the [ETH_CHAIN_ID](https://
 ```
 ROOT=/chainlink
 LOG_LEVEL=debug
-ETH_URL=ws://172.17.0.1:18546
+ETH_URL=ws://172.17.0.1:8546
 CLIENT_NODE_URL=http://localhost:6688
 ETH_CHAIN_ID=3
 TX_MIN_CONFIRMATIONS=2
