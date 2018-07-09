@@ -40,7 +40,4 @@ docker run -p 6688:6688 \
            smartcontract/chainlink n
 ```
 
-In a new window, you can interact with the Docker instance by using the command-line [API](https://github.com/smartcontractkit/chainlink/wiki/REST-API). For example:
-```bash
-docker run -it --env-file=/home/$USER/.env smartcontract/chainlink j
-```
+You can now connect to your Chainlink node's UI interface by navigating to http://localhost:6689.
