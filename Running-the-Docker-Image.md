@@ -23,7 +23,6 @@ And populate it with values. You will need to change the [ETH_CHAIN_ID](https://
 ROOT=/chainlink
 LOG_LEVEL=debug
 ETH_URL=ws://172.17.0.1:8546
-CLIENT_NODE_URL=http://localhost:6688
 ETH_CHAIN_ID=3
 TX_MIN_CONFIRMATIONS=2
 TASK_MIN_CONFIRMATIONS=0
@@ -33,7 +32,6 @@ LINK_CONTRACT_ADDRESS=0x20fe562d797a42dcb3399062ae9546cd06f63280
 Now you can run the Docker image:
 ```bash
 docker run -p 6688:6688 \
-           -p 6689:6689 \
            -v chainlink:/chainlink \
            -it --env-file=/home/$USER/.env \
            smartcontract/chainlink n
