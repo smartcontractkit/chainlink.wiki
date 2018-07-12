@@ -1,6 +1,6 @@
 ## Through the GUI
 
-Chainlink has a GUI interface that runs on http://localhost:6689 by default. When connecting, it will ask for authentication. This will be the `USERNAME` and `PASSWORD` values set when running the node. After authenticating, you will be presented with the node's dashboard.
+Chainlink has a GUI interface that runs on https://localhost:6688 by default. When connecting, it will ask for authentication. This will be the `USERNAME` and `PASSWORD` values set when running the node. After authenticating, you will be presented with the node's dashboard.
 
 ## Through the command line
 
