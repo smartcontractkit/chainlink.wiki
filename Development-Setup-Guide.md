@@ -82,6 +82,13 @@ cd $GOPATH/src/github.com/smartcontractkit/chainlink
 ./internal/bin/devnet
 ```
 
+#### Create a self-signed certificate
+
+```bash
+cd $GOPATH/src/github.com/smartcontractkit/chainlink
+./internal/bin/self-signed-certs
+```
+
 #### Start the Chainlink node for development (in a new window)
 
 ```bash
