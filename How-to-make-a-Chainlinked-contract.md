@@ -88,9 +88,9 @@ You will also need the `JobID` as bytes when invoking a new run. We have pre-mad
 | Type | Job ID | Required Params |
 | --- | --- | --- |
 | [Uint256](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256) | 5eadba6f077e4ca8ac88cc370eb66a5f | `url`(string),<br/>`path`(array of strings) |
-| [Uint256x100](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256x100) | d41a0bdf968a43aca8822cf81a2c1fa7 | `url`(string),<br/>`path`(array of strings) |
+| [Uint256x100](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256x100) | 0bdf244a39234ea6a416c9d37d66c701 | `url`(string),<br/>`path`(array of strings) |
 | [Bytes32](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethbytes32) | 2660763707434f35bb58a9db33ee1803 | `url`(string),<br/>`path`(array of strings) |
-| [Int256](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256) | cdda8f68cb3e4108a83977c9c600d3a7 | `url`(string),<br/>`path`(array of strings) |
+| [Int256](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256) | d107362cef564d35b02792d7733e1481 | `url`(string),<br/>`path`(array of strings) |
 | [Int256x100](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256x100) | 9a888d17f766458d99dfea62588c8280 | `url`(string),<br/>`path`(array of strings) |
 
 
