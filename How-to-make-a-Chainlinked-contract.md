@@ -44,25 +44,6 @@ function requestEthereumPrice(string _currency, bytes32 jobId) public onlyOwner 
   ...
 ```
 
-Additionally, you may create a request without a JobID by building the tasks in the contract. Take note of the `newSpec` function used below:
-
-```
-  function requestEthereumPrice(string _currency) public {
-    string[] memory tasks = new string[](4);
-    tasks[0] = "httpget";
-    tasks[1] = "jsonparse";
-    tasks[2] = "ethuint256";
-    tasks[3] = "ethtx";
-
-    ChainlinkLib.Spec memory spec = newSpec(tasks, this, "fulfill(bytes32,uint256)");
-    spec.add("url", "https://min-api.cryptocompare.com/data/price?fsym=ETH&tsyms=USD,EUR,JPY");
-    string[] memory path = new string[](1);
-    path[0] = _currency;
-    spec.addStringArray("path", path);
-    chainlinkRequest(spec, LINK(1));
-  }
-```
-
 ### Cancelling an unfilfilled request
 
 You may want the functionality to cancel a request, this is implemented through the deployed oracle contract:
@@ -100,7 +81,7 @@ You can view additional examples of how to create Chainlinked contracts [here](h
 
 ### Deploying to Ropsten
 
-In order for a contract to make use of the Ropsten network, you'll need to have the address of the deployed Ropsten LINK token, and our oracle contract. The Ropsten LINK token's address is `"0x20fE562d797A42Dcb3399062AE9546cd06f63280"` and the oracle contract's address is `"0xcec1b9Cf49d76ABf21206bDa4b2055bA149b28E6"`.
+In order for a contract to make use of the Ropsten network, you'll need to have the address of the deployed Ropsten LINK token, and our oracle contract. The Ropsten LINK token's address is `"0x20fE562d797A42Dcb3399062AE9546cd06f63280"` and the oracle contract's address is `"0x1b4b6b38926f8edf03e734e0c96e1f2e9caacc03"`.
 
 You will also need the `JobID` as bytes when invoking a new run. We have pre-made jobs available for you. Types with "x100" indicate that the value received from the given endpoint will be multiplied by 100 before being written to the blockchain. The string value of the JobIDs will need to be given to the Run as bytes.
 
