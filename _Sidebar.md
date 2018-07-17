@@ -14,6 +14,8 @@
 
 [Job Pipeline](https://github.com/smartcontractkit/chainlink/wiki/Job-Pipeline)
 
+[Protocol Information](https://github.com/smartcontractkit/chainlink/wiki/Protocol-Information)
+
 ## Developer Resources
 
 [Creating Chainlinked Contracts](https://github.com/smartcontractkit/chainlink/wiki/How-to-make-a-Chainlinked-contract)
