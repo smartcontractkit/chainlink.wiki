@@ -134,3 +134,26 @@ echo "export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin" >> ~/.bashrc
 ```
 
 Now when logging out and logging on, your Go binaries will automatically be available for you to run, and the $GOPATH environment variable will persist.
+
+## Ignoring Developer-Specific Files
+
+Instead of adding IDE-specific files to the `.gitignore` file in our repo, we ask that you add them to your own [global .gitignore](https://help.github.com/articles/ignoring-files/#create-a-global-gitignore) file.
+
+You can do this by running:
+
+```bash
+git config --global core.excludesfile '~/.gitignore'
+```
+
+Or on Windows:
+
+```ps
+git config --global core.excludesfile "%USERPROFILE%\.gitignore"
+```
+
+Then you'll add files that are specific to your development here. For example, if you use [Visual Studio Code](https://code.visualstudio.com/), you'll want to add:
+
+```
+.vscode\
+debug
+```
