@@ -32,6 +32,8 @@
 
 ## Node Operator Resources
 
+[Authenticating with the API](https://github.com/smartcontractkit/chainlink/wiki/Authenticating-with-the-API)
+
 [Command Line Options](https://github.com/smartcontractkit/chainlink/wiki/Command-Line-Options)
 
 [Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
