@@ -15,6 +15,10 @@ Core functionality offered by the node (see also, [external adapter](#external-a
 - NoOp
 - NoOpPend
 
+### Answer
+
+The result produced from an oracle service, after aggregation. 
+
 ### Assignment
 
 V1 spec of a [JobSpec](#jobspec) which was used by the [Ruby Node](https://github.com/smartcontractkit/chainlink-ruby).
@@ -23,9 +27,9 @@ V1 spec of a [JobSpec](#jobspec) which was used by the [Ruby Node](https://githu
 
 Bridge is the technical term for an [external adapter](#external-adapter) used within the node's API. When you add a "Bridge Type" to the node, you are adding a link to the external adapter.
 
-### Consuming Contract
+### Consumer
 
-A Smart Contract which uses the services of an oracle.
+A Smart Contract which uses the services of an oracle to receive an Answer.
 
 ### External Adapter
 
@@ -59,7 +63,7 @@ The [run](#run) of a job's execution, tracks multiple [TaskRuns](#taskrun).
 
 #### JobSpec
 
-The JobSpec is the definition for what [initiates](#initiator) a job and [tasks](#task) to perform.
+The JobSpec is the definition for what [initiates](#initiator) a job and [tasks](#task) to perform. The complete JobSpec includes parameters which determine off-chain actions (tasks), and on-chain requirements (deposit, payment, response time, etc.).
 
 ### Oracle 
 
