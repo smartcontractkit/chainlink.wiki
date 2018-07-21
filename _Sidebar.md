@@ -38,6 +38,8 @@
 
 [Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
 
+[Creating Self Signed Certificates](https://github.com/smartcontractkit/chainlink/wiki/Creating-Self-Signed-Certificates)
+
 [Importing Keys](https://github.com/smartcontractkit/chainlink/wiki/Importing-Keys)
 
 [Database Backups](https://github.com/smartcontractkit/chainlink/wiki/Database-Backups)
