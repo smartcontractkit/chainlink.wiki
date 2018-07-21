@@ -112,3 +112,13 @@ If the BoltDB database file is already in use, the Chainlink node will continuou
 - Default:"http://localhost:3000,http://localhost:6689"
 
 Specifies the addresses/URLs of allowed connections to the API on `CLIENT_NODE_URL`. Input may be a comma-separated (no spaces) list.
+
+## TLS_CERT_PATH
+- Default: _none_
+
+Location of the TLS certificate file. Example: `/home/$USER/.chainlink/tls/server.crt`
+
+## TLS_KEY_PATH
+- Default: _none_
+
+Location of the TLS private key file. Example: `/home/$USER/.chainlink/tls/server.key`
