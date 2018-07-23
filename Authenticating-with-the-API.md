@@ -10,7 +10,7 @@ The password does not need to be your email account's _actual_ password, but wil
 With the node running after successfully creating an API account, you should see a log similar to the one below:
 
 ```
-2018-07-21T11:14:23Z [INFO]  API exposed for user thomas@smartcontract.com      cmd/local_client.go:48
+2018-07-21T11:14:23Z [INFO]  API exposed for user myaccount@api.com      cmd/local_client.go:48
 ```
 
 You can now create a text file to store your API account information for automating the startup process of the node. The text file should be two lines, the first being the email address, and the second line being the password. For example:
