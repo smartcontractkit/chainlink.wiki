@@ -20,6 +20,14 @@ The adapter walks the `copyPath` specified and returns the value found at that r
 
 ### Solidity Example
 
+For the JSON object:
+
+```json
+{RAW: {ETH: {USD: {LASTMARKET: _someValue}}}}
+```
+
+You would use:
+
 ```js
 string[] memory path = new string[](4);
 path[0] = "RAW";
