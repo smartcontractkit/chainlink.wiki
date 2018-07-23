@@ -37,7 +37,7 @@ The second terminal hasn't been authenticated with the API, so you will need to 
 
 ```
 $ chainlink login
-Enter email: thomas@smartcontract.com
+Enter email: myaccount@api.com
 Enter password:
 $ chainlink a
 ╔ Account Balance
