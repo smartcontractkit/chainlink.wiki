@@ -18,35 +18,7 @@ This is the directory where the `db.bolt` and `log.jsonl` files and the `keys` d
 ## CHAINLINK_PORT
 - Default:"6688"
 
-Port used for the [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API).
-
-
-## GUI_PORT
-- Default:"6689"
-
-Port used for the node's GUI interface.
-
-## USERNAME
-- Default:"chainlink"
-
-The `USERNAME` environment variable, and subsequent `PASSWORD` variable are used for authentication to interact with the Chainlink node itself.
-
-For example, the command:
-```bash
-$ curl -u chainlink:twochains http://localhost:6688/v2/specs
-```
-
-Is the equivalent as:
-```bash
-$ export USERNAME=chainlink
-$ export PASSWORD=twochains
-$ chainlink j
-```
-
-## PASSWORD
-- Default:"twochains"
-
-Similar to `USERNAME` above, used for authentication to interact with the Chainlink node itself.
+Port used for the [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API) and GUI.
 
 ## ETH_URL
 - Default:"ws://localhost:8546"
