@@ -53,6 +53,8 @@ This is the websocket address of the Ethereum client that the Chainlink node wil
 
 The address of the LINK token contract. Used for displaying the node account's LINK balance.
 
+Ropsten: 0x20fE562d797A42Dcb3399062AE9546cd06f63280
+
 ## LOG_LEVEL                      
 - Default: "info"
 
