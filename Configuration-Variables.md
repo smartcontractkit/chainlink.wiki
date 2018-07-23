@@ -75,15 +75,20 @@ For jobs that require payment, this is the minimum payment amount in order for t
 
 The address of the oracle contract. The Chainlink node will listen to `SpecAndRun` requests from this address.
 
-## DATABASE_POLL_INTERVAL
+## DATABASE_TIMEOUT
 - Default:"500ms"
 
-If the BoltDB database file is already in use, the Chainlink node will continuously try to connect to the file based on this configured interval.
+If the BoltDB database file is already in use, the Chainlink node will wait the specified value (with a given time unit) for the database to become available.
 
 ## ALLOW_ORIGINS
 - Default:"http://localhost:3000,http://localhost:6689"
 
 Specifies the addresses/URLs of allowed connections to the API on `CLIENT_NODE_URL`. Input may be a comma-separated (no spaces) list.
+
+## CHAINLINK_DEV
+- Default:"false"
+
+Disables the HTTPS protocol, allowing for unencrypted HTTP connections. It is not recommended to change this setting for production use.
 
 ## TLS_CERT_PATH
 - Default: _none_
