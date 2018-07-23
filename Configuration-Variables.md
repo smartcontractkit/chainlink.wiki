@@ -21,7 +21,7 @@ This is the URL that you will use to interact with the node itself. For example,
 ## DATABASE_TIMEOUT
 - Default:"500ms"
 
-If the BoltDB database file is already in use, the Chainlink node will wait the specified value (with a given time unit) for the database to become available.
+If the database file is already in use, the Chainlink node will wait the specified value (with a given time unit) for the database to become available.
 
 ## ETH_CHAIN_ID
 - Default:"0"
