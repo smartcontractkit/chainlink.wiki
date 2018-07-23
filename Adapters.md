@@ -18,6 +18,16 @@ The adapter walks the `copyPath` specified and returns the value found at that r
 
 - `copyPath`: takes an array of strings, each string being the next key to parse out in the JSON object.
 
+### Solidity Example
+
+```js
+string[] memory path = new string[](4);
+path[0] = "RAW";
+path[1] = "ETH";
+path[2] = "USD";
+path[3] = "LASTMARKET";
+run.addStringArray("copyPath", path);
+```
 
 ## EthBytes32
 
@@ -37,7 +47,7 @@ _None taken._
 
 ## EthTx
 
-The adapter takes the input given as places it into the data field of the transaction. It then signs an Ethereum transaction and broadcasts it to the network. The task is only completed once the transaction's confirmations equal the [TX_MIN_CONFIRMATIONS](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables#tx_min_confirmations) amount.
+The adapter takes the input given and places it into the data field of the transaction. It then signs an Ethereum transaction and broadcasts it to the network. The task is only completed once the transaction's confirmations equal the [TX_MIN_CONFIRMATIONS](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables#tx_min_confirmations) amount.
 
 If the transaction does not confirm by the time [ETH_GAS_BUMP_THRESHOLD](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables#eth_gas_bump_threshold) number of blocks have passed since initially broadcasting, then it bumps the gas price of the transaction by [ETH_GAS_BUMP_WEI](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables#eth_gas_bump_wei).
 
@@ -59,21 +69,31 @@ _None taken._
 
 ## HttpGet
 
-The adapter will report the body of a successful `GET` request to the specified `url`, or return an error if the response status code is greater than or equal to 399.
+The adapter will report the body of a successful `GET` request to the specified `url`, or return an error if the response status code is greater than or equal to 400.
 
 ### Parameters
 
 - `url`: takes a string containing the URL to make a `GET` request to.
 
+### Solidity Example
+
+```js
+run.add("url", "http://example.com");
+```
 
 ## HttpPost
 
-The adapter will report the body of a successful `GET` request to the specified `url`, or return an error if the response status code is greater than or equal to 399.
+The adapter will report the body of a successful `POST` request to the specified `url`, or return an error if the response status code is greater than or equal to 400.
 
 ### Parameters
 
 - `url`: takes a string containing the URL to make a `POST` request to.
 
+### Solidity Example
+
+```js
+run.add("url", "http://post.example.com");
+```
 
 ## JsonParse
 
@@ -83,6 +103,16 @@ The adapter walks the `path` specified and returns the value found at that resul
 
 - `path`: takes an array of strings, each string being the next key to parse out in the JSON object.
 
+### Solidity Example
+
+```js
+string[] memory path = new string[](4);
+path[0] = "RAW";
+path[1] = "ETH";
+path[2] = "USD";
+path[3] = "LASTMARKET";
+run.addStringArray("path", path);
+```
 
 ## Multiply
 
@@ -92,6 +122,11 @@ The adapter parses the input into a float and then multiplies it by the `times` 
 
 - `times`: the number to multiply the input by.
 
+### Solidity Example
+
+```js
+run.addInt("times", 100);
+```
 
 ## NoOp
 
@@ -100,7 +135,6 @@ The adapter performs no operations, simply passing the input on as output. Commo
 ### Parameters
 
 _None taken._
-
 
 ## NoOpPend
 
@@ -117,3 +151,9 @@ The adapter will pause the current task pipeline for the given duration.
 ### Parameters
 
 - `until`: the UNIX timestamp of when the job should stop sleeping and resume at the next task in the pipeline.
+
+### Solidity Example
+
+```js
+run.addUint("until", now + 1 hours);
+```
