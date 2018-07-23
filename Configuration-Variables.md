@@ -1,5 +1,5 @@
 ## ALLOW_ORIGINS
-- Default:"http://localhost:3000,http://localhost:6689"
+- Default:"http://localhost:3000,http://localhost:6688"
 
 Specifies the addresses/URLs of allowed connections to the API on `CLIENT_NODE_URL`. Input may be a comma-separated (no spaces) list.
 
