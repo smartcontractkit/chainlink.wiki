@@ -1,49 +1,32 @@
-## LOG_LEVEL                      
-- Default: "info"
+## ALLOW_ORIGINS
+- Default:"http://localhost:3000,http://localhost:6689"
 
-The `LOG_LEVEL` environment variable determines both what is printed on the screen and what is written to the logfile, located at `$ROOT/log.jsonl`.
+Specifies the addresses/URLs of allowed connections to the API on `CLIENT_NODE_URL`. Input may be a comma-separated (no spaces) list.
 
-The available options are:
-- "debug"
-- "info"
-- "warn"
-- "error"
-- "panic"
+## CHAINLINK_DEV
+- Default:"false"
 
-## ROOT
-- Default:"~/.chainlink"
-
-This is the directory where the `db.bolt` and `log.jsonl` files and the `keys` directory reside. The `db.bolt` file is the database that the Chainlink node uses to keep track of JobSpecs, JobRuns, their status according to each interaction, and BridgeTypes (for external adapters). `log.jsonl` is the log as written by the Chainlink node, depending on the `LOG_LEVEL` specified by the environment variable's value. The `keys` directory is the keystore and contains the password-encrypted private keys stored as JSON files.
+Disables the HTTPS protocol, allowing for unencrypted HTTP connections. It is not recommended to change this setting for production use.
 
 ## CHAINLINK_PORT
 - Default:"6688"
 
 Port used for the [REST API](https://github.com/smartcontractkit/chainlink/wiki/REST-API) and GUI.
 
-## ETH_URL
-- Default:"ws://localhost:8546"
-
-This is the websocket address of the Ethereum client that the Chainlink node will connect to. All interaction with the Ethereum blockchain will occur through this connection.
-
-## ETH_CHAIN_ID
-- Default:"0"
-
-The Chain ID being 0 allows for the node to work on any available network.
-
 ## CLIENT_NODE_URL
 - Default:"http://localhost:6688"
 
 This is the URL that you will use to interact with the node itself. For example, tasks like adding JobSpecs, External Adapters, and starting jobs with a web initiator will use this URL.
 
-## MIN_INCOMING_CONFIRMATIONS
+## DATABASE_TIMEOUT
+- Default:"500ms"
+
+If the BoltDB database file is already in use, the Chainlink node will wait the specified value (with a given time unit) for the database to become available.
+
+## ETH_CHAIN_ID
 - Default:"0"
 
-The number of block confirmations to wait before beginning a task run.
-
-## MIN_OUTGOING_CONFIRMATIONS
-- Default:"12"
-
-The number of block confirmations to wait after a task run has been ran to regard it as "completed" in the node.
+The Chain ID being 0 allows for the node to work on any available network.
 
 ## ETH_GAS_BUMP_THRESHOLD
 - Default:"12"
@@ -60,10 +43,37 @@ The amount of wei to increase for the resubmitted transaction.
 
 The default gas price to use when submitting transactions to the blockchain.
 
+## ETH_URL
+- Default:"ws://localhost:8546"
+
+This is the websocket address of the Ethereum client that the Chainlink node will connect to. All interaction with the Ethereum blockchain will occur through this connection.
+
 ## LINK_CONTRACT_ADDRESS
 - Default:"0x514910771AF9Ca656af840dff83E8264EcF986CA"
 
 The address of the LINK token contract. Used for displaying the node account's LINK balance.
+
+## LOG_LEVEL                      
+- Default: "info"
+
+The `LOG_LEVEL` environment variable determines both what is printed on the screen and what is written to the logfile, located at `$ROOT/log.jsonl`.
+
+The available options are:
+- "debug"
+- "info"
+- "warn"
+- "error"
+- "panic"
+
+## MIN_INCOMING_CONFIRMATIONS
+- Default:"0"
+
+The number of block confirmations to wait before beginning a task run.
+
+## MIN_OUTGOING_CONFIRMATIONS
+- Default:"12"
+
+The number of block confirmations to wait after a task run has been ran to regard it as "completed" in the node.
 
 ## MINIMUM_CONTRACT_PAYMENT
 - Default:"1000000000000000000"
@@ -75,20 +85,10 @@ For jobs that require payment, this is the minimum payment amount in order for t
 
 The address of the oracle contract. The Chainlink node will listen to `SpecAndRun` requests from this address.
 
-## DATABASE_TIMEOUT
-- Default:"500ms"
+## ROOT
+- Default:"~/.chainlink"
 
-If the BoltDB database file is already in use, the Chainlink node will wait the specified value (with a given time unit) for the database to become available.
-
-## ALLOW_ORIGINS
-- Default:"http://localhost:3000,http://localhost:6689"
-
-Specifies the addresses/URLs of allowed connections to the API on `CLIENT_NODE_URL`. Input may be a comma-separated (no spaces) list.
-
-## CHAINLINK_DEV
-- Default:"false"
-
-Disables the HTTPS protocol, allowing for unencrypted HTTP connections. It is not recommended to change this setting for production use.
+This is the directory where the `db.bolt` and `log.jsonl` files and the `keys` directory reside. The `db.bolt` file is the database that the Chainlink node uses to keep track of JobSpecs, JobRuns, their status according to each interaction, and BridgeTypes (for external adapters). `log.jsonl` is the log as written by the Chainlink node, depending on the `LOG_LEVEL` specified by the environment variable's value. The `keys` directory is the keystore and contains the password-encrypted private keys stored as JSON files.
 
 ## TLS_CERT_PATH
 - Default: _none_
