@@ -34,7 +34,15 @@ Now you can run the Docker image:
 ```bash
 docker run -p 6688:6688 \
            -v chainlink:/chainlink \
-           -it --env-file=~/.env \
+           -it --env-file=/home/$USER/.env \
+           smartcontract/chainlink n
+```
+
+Or on a Mac:
+```bash
+docker run -p 6688:6688 \
+           -v chainlink:/chainlink \
+           -it --env-file=/Users/$USER/.env \
            smartcontract/chainlink n
 ```
 
