@@ -16,7 +16,7 @@ docker volume create --name chainlink
 
 Create an environment file and populate with your variables, for example:
 ```bash
-touch /home/$USER/.env
+touch ~/.env
 ```
 And populate it with values. You will need to change the [ETH_CHAIN_ID](https://ethereum.stackexchange.com/a/17101) to the network you're connecting to and the ETH_URL to the address of the machine running your Ethereum node.
 ```
@@ -34,7 +34,7 @@ Now you can run the Docker image:
 ```bash
 docker run -p 6688:6688 \
            -v chainlink:/chainlink \
-           -it --env-file=/home/$USER/.env \
+           -it --env-file=~/.env \
            smartcontract/chainlink n
 ```
 
