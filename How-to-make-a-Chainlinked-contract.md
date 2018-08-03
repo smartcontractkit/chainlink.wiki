@@ -82,7 +82,7 @@ You can view additional examples of how to create Chainlinked contracts [here](h
 
 ### Deploying to the blockchain
 
-In order for a contract to make use of the Chainlink network, you'll need to have the address of the LINK token contract, and our oracle contract. 
+In order for a contract to make use of the Chainlink network, you'll need to have the address of the LINK token contract and our oracle contract. 
 
 You will also need the `JobID` as bytes when invoking a new run. We have pre-made jobs available for you. Types with a Multiplier indicate that the value received from the given endpoint will be multiplied by the specified "times" value before being written to the blockchain. The string value of the JobIDs will need to be given to the Run as bytes.
 
