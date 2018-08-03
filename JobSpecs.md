@@ -5,7 +5,7 @@
     "initiators": [
         {
             "type": "runlog",
-            "address": "0x5be84B6381d45579Ed04A887B8473F76699E0389"
+            "address": "0xA39A4cC64C91267EC1376f6861aAC0622352de8F"
         }
     ],
     "tasks": [
@@ -24,7 +24,7 @@
     "initiators": [
         {
             "type": "runlog",
-            "address": "0x5be84B6381d45579Ed04A887B8473F76699E0389"
+            "address": "0xA39A4cC64C91267EC1376f6861aAC0622352de8F"
         }
     ],
     "tasks": [
@@ -36,20 +36,20 @@
 }
 ```
 
-## EthUint256x100
+## EthUint256 Multiplier
 
 ```json
 {
     "initiators": [
         {
             "type": "runlog",
-            "address": "0x5be84B6381d45579Ed04A887B8473F76699E0389"
+            "address": "0xA39A4cC64C91267EC1376f6861aAC0622352de8F"
         }
     ],
     "tasks": [
         { "type": "httpGet" },
         { "type": "jsonParse" },
-        { "type": "multiply", "times": 100 },
+        { "type": "multiply" },
         { "type": "ethuint256" },
         { "type": "ethtx" }
     ]
@@ -63,7 +63,7 @@
     "initiators": [
         {
             "type": "runlog",
-            "address": "0x5be84B6381d45579Ed04A887B8473F76699E0389"
+            "address": "0xA39A4cC64C91267EC1376f6861aAC0622352de8F"
         }
     ],
     "tasks": [
@@ -75,20 +75,20 @@
 }
 ```
 
-## EthInt256x100
+## EthInt256 Multiplier
 
 ```json
 {
     "initiators": [
         {
             "type": "runlog",
-            "address": "0x5be84B6381d45579Ed04A887B8473F76699E0389"
+            "address": "0xA39A4cC64C91267EC1376f6861aAC0622352de8F"
         }
     ],
     "tasks": [
         { "type": "httpGet" },
         { "type": "jsonParse" },
-        { "type": "multiply", "times": 100 },
+        { "type": "multiply" },
         { "type": "ethint256" },
         { "type": "ethtx" }
     ]
