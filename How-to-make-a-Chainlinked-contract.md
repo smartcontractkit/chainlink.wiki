@@ -87,10 +87,10 @@ You will also need the `JobID` as bytes when invoking a new run. We have pre-mad
 
 | Type | Job ID | Required Params |
 | --- | --- | --- |
-| [Uint256](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256) | 5eadba6f077e4ca8ac88cc370eb66a5f | `url`(string),<br/>`path`(array of strings) |
-| [Uint256x100](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256x100) | 0bdf244a39234ea6a416c9d37d66c701 | `url`(string),<br/>`path`(array of strings) |
-| [Bytes32](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethbytes32) | 2660763707434f35bb58a9db33ee1803 | `url`(string),<br/>`path`(array of strings) |
-| [Int256](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256) | d107362cef564d35b02792d7733e1481 | `url`(string),<br/>`path`(array of strings) |
-| [Int256x100](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256x100) | 9a888d17f766458d99dfea62588c8280 | `url`(string),<br/>`path`(array of strings) |
+| [Uint256](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256) | e584d6df5f7046b388009e47a0752ba6 | `url`(string),<br/>`path`(array of strings) |
+| [Uint256 Multiplier](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256x100) | d4a0d580aba44bc09e43a7601025d793 | `url`(string),<br/>`path`(array of strings), <br/>`times`(int) |
+| [Bytes32](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethbytes32) | 0de7b99e32564e1cadf77ec5914f1734 | `url`(string),<br/>`path`(array of strings) |
+| [Int256](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256) | 45f24e7f6da44657aaac1b92ab86cc82 | `url`(string),<br/>`path`(array of strings) |
+| [Int256 Multiplier](https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256x100) | aa07b77beabf42e596bd0f45a10aa1c7 | `url`(string),<br/>`path`(array of strings), <br/>`times`(int) |
 
 
