@@ -84,7 +84,7 @@ You can view additional examples of how to create Chainlinked contracts [here](h
 
 In order for a contract to make use of the Ropsten network, you'll need to have the address of the deployed Ropsten LINK token, and our oracle contract. The Ropsten LINK token's address is `"0x20fE562d797A42Dcb3399062AE9546cd06f63280"` and the oracle contract's address is `"0xA39A4cC64C91267EC1376f6861aAC0622352de8F"`.
 
-You will also need the `JobID` as bytes when invoking a new run. We have pre-made jobs available for you. Types with "x100" indicate that the value received from the given endpoint will be multiplied by 100 before being written to the blockchain. The string value of the JobIDs will need to be given to the Run as bytes.
+You will also need the `JobID` as bytes when invoking a new run. We have pre-made jobs available for you. Types with a Multiplier indicate that the value received from the given endpoint will be multiplied by the specified "times" value before being written to the blockchain. The string value of the JobIDs will need to be given to the Run as bytes.
 
 | Type | Job ID | Required Params |
 | --- | --- | --- |
