@@ -45,15 +45,15 @@ contract MyContract is Chainlinked {
 Here is an example of a Chainlink request from Solidity, called a `run`:
 
 ```
-  function requestEthereumPrice(string _currency) public onlyOwner {
-    ChainlinkLib.Run memory run = newRun(jobId, this, "requestedDataCallback(bytes32,uint256)");
-    run.add("url", "https://min-api.cryptocompare.com/data/price?fsym=ETH&tsyms=USD,EUR,JPY");
-    string[] memory path = new string[](1);
-    path[0] = _currency;
-    run.addStringArray("path", path);
-    run.addInt("times", 100);
-    requestId = chainlinkRequest(run, LINK(1));
-  }
+function requestEthereumPrice(string _currency) public onlyOwner {
+  ChainlinkLib.Run memory run = newRun(jobId, this, "requestedDataCallback(bytes32,uint256)");
+  run.add("url", "https://min-api.cryptocompare.com/data/price?fsym=ETH&tsyms=USD,EUR,JPY");
+  string[] memory path = new string[](1);
+  path[0] = _currency;
+  run.addStringArray("path", path);
+  run.addInt("times", 100);
+  requestId = chainlinkRequest(run, LINK(1));
+}
 ```
 
 For details on which parameters to specify, see our <a href="https://github.com/smartcontractkit/chainlink/wiki/Adapters" target="_blank">adapters</a> page.
@@ -64,11 +64,11 @@ In the example above `requestedDataCallback` is the callback method specified in
 
 Be sure to add the `checkChainlinkFulfillment` modifier to ensure that only Chainlink can call this method. This modifier is included with the Chainlinked contract.
 ```
-  function requestedDataCallback(bytes32 _requestId, uint256 _reportedPrice)
-    public checkChainlinkFulfillment(_requestId)
-  {
-    calculatePayout(_reportedPrice); // run your calculation with the reported data
-    ...
+function requestedDataCallback(bytes32 _requestId, uint256 _reportedPrice)
+  public checkChainlinkFulfillment(_requestId)
+{
+  calculatePayout(_reportedPrice); // run your calculation with the reported data
+  ...
 ```
 
 ### Deploying to the blockchain
