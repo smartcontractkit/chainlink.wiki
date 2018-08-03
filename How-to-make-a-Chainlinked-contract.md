@@ -1,6 +1,8 @@
 # Creating Chainlinked Contracts
 
-Making your contract "Chainlinked" allows the contract to request data from the Chainlink network. Feel free to ask us on [Gitter](https://gitter.im/smartcontractkit-chainlink/Lobby) if you have any questions!
+Developers wanting to add external data to their contracts will need to import the <a href="https://github.com/smartcontractkit/chainlink/blob/master/solidity/contracts/Chainlinked.sol" target="_blank">Chainlinked</a> contract into their project. The Chainlinked contract contains helper methods in order to simplify the process of making a Chainlink request on-chain for external data.
+
+If you have any questions, feel free to ask us on <a href="https://gitter.im/smartcontractkit-chainlink/Lobby" target="_blank">Gitter</a>!
 
 ### Adding Chainlink to your project
 
