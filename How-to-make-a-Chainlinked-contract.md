@@ -32,6 +32,7 @@ Here is an example of a Chainlink request, called a `run`:
     string[] memory path = new string[](1);
     path[0] = _currency;
     run.addStringArray("path", path);
+    run.addInt("times", 100);
     requestId = chainlinkRequest(run, LINK(1));
   }
 ```
