@@ -101,6 +101,7 @@ The following is a list of dependencies that need to be installed on the host ma
 ### Chainlink
 - Go
 - gcc (for secp256k1 in go-ethereum)
+- yarn (for GUI development)
 
 ### Devnet
 - Docker
