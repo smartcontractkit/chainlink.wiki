@@ -101,7 +101,7 @@ The following is a list of dependencies that need to be installed on the host ma
 ### Chainlink
 - Go
 - gcc (for secp256k1 in go-ethereum)
-- yarn (for GUI development)
+- yarn (for Node Operator UI development)
 
 ### Devnet
 - Docker
@@ -157,4 +157,24 @@ Then you'll add files that are specific to your development here. For example, i
 ```
 .vscode\
 debug
+```
+
+## Node Operator UI Development
+
+The operator UI is compiled as part of the node compilation. However this is not suitable for development, as each change requires the node to be recompiled via a restart which can several minutes depending on your machine. 
+
+To aid with the speed of development we recommend using `webpack-dev-server` which is available via the `yarn start` command. The watches your file system in `/gui` and recompiles when they change. It also supports [hot module replacement](https://webpack.js.org/concepts/hot-module-replacement/) so that the changes are visible without having to reload the page. We recommend running the command with the `CHAINLINK_PORT` environment variable so that API requests are sent to your local node. You can do this when running the command:
+
+```bash
+$ CHAINLINK_PORT=6688 yarn start
+```
+
+Or, if using [direnv](#direnv)
+
+```
+# .envrc
+export CHAINLINK_PORT=6688
+
+# bash
+$ yarn start
 ```
