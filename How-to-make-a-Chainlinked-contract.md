@@ -87,15 +87,15 @@ Oracle address: <a href="https://ropsten.etherscan.io/address/0xA39A4cC64C91267E
 
 LINK token address: <a href="https://rinkeby.etherscan.io/address/0x01BE23585060835E02B77ef475b0Cc51aA1e0709" target="_blank">"0x01BE23585060835E02B77ef475b0Cc51aA1e0709"</a>
 
-Oracle address: <a href="https://rinkeby.etherscan.io/address/0x32f5009789310dF4F971bf211E15a723269709C3" target="_blank">"0x32f5009789310dF4F971bf211E15a723269709C3"</a>
+Oracle address: <a href="https://rinkeby.etherscan.io/address/0x01BE23585060835E02B77ef475b0Cc51aA1e0709" target="_blank">"0x01BE23585060835E02B77ef475b0Cc51aA1e0709"</a>
 
 ### Job Specs
 
 | Type | Job ID | Required Params |
 | --- | --- | --- |
-| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethbytes32" target="_blank">Bytes32</a> | Ropsten: 0de7b99e32564e1cadf77ec5914f1734<br/>Rinkeby: 7f075add62e5455bb527025930ceb4f5 | `url`(string),<br/>`path`(array of strings) |
-| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256" target="_blank">Int256</a> | Ropsten: 45f24e7f6da44657aaac1b92ab86cc82<br/>Rinkeby: c8086213e8b9402c995fe37ee0f73043 | `url`(string),<br/>`path`(array of strings) |
-| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256-multiplier" target="_blank">Int256 Multiplier</a> | Ropsten: aa07b77beabf42e596bd0f45a10aa1c7<br/>Rinkeby: 80f21e24cdfb4e64be00a5408e316043 | `url`(string),<br/>`path`(array of strings), <br/>`times`(int) |
-| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256" target="_blank">Uint256</a> | Ropsten: e584d6df5f7046b388009e47a0752ba6<br/>Rinkeby: cbbbd1d623c249299773198d6629b81a | `url`(string),<br/>`path`(array of strings) |
-| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256-multiplier" target="_blank">Uint256 Multiplier</a> | Ropsten: d4a0d580aba44bc09e43a7601025d793<br/>Rinkeby: c3ac52b391df47ecab7bf9d4e37d8055 | `url`(string),<br/>`path`(array of strings), <br/>`times`(int) |
+| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethbytes32" target="_blank">Bytes32</a> | Ropsten: 0de7b99e32564e1cadf77ec5914f1734<br/>Rinkeby: 9152e6787fcb417abeb848369a6b206a | `url`(string),<br/>`path`(array of strings) |
+| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256" target="_blank">Int256</a> | Ropsten: 45f24e7f6da44657aaac1b92ab86cc82<br/>Rinkeby: 6da41cedf4de4b24b0b49e34d1f32371 | `url`(string),<br/>`path`(array of strings) |
+| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethint256-multiplier" target="_blank">Int256 Multiplier</a> | Ropsten: aa07b77beabf42e596bd0f45a10aa1c7<br/>Rinkeby: 2c95c513b0cb4c72b085740459d1951e | `url`(string),<br/>`path`(array of strings), <br/>`times`(int) |
+| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256" target="_blank">Uint256</a> | Ropsten: e584d6df5f7046b388009e47a0752ba6<br/>Rinkeby: 04ddb59dfe004f37b1ef4c8391bd957e | `url`(string),<br/>`path`(array of strings) |
+| <a href="https://github.com/smartcontractkit/chainlink/wiki/JobSpecs#ethuint256-multiplier" target="_blank">Uint256 Multiplier</a> | Ropsten: d4a0d580aba44bc09e43a7601025d793<br/>Rinkeby: b4eaae96efc041d78458960456872047 | `url`(string),<br/>`path`(array of strings), <br/>`times`(int) |
 
