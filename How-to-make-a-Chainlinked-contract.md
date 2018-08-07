@@ -87,7 +87,7 @@ Oracle address: <a href="https://ropsten.etherscan.io/address/0xA39A4cC64C91267E
 
 LINK token address: <a href="https://rinkeby.etherscan.io/address/0x01BE23585060835E02B77ef475b0Cc51aA1e0709" target="_blank">"0x01BE23585060835E02B77ef475b0Cc51aA1e0709"</a>
 
-Oracle address: <a href="https://rinkeby.etherscan.io/address/0x01BE23585060835E02B77ef475b0Cc51aA1e0709" target="_blank">"0x01BE23585060835E02B77ef475b0Cc51aA1e0709"</a>
+Oracle address: <a href="https://rinkeby.etherscan.io/address/0x1b12694E8651389c5BB3C094E8fb7e5609b663E7" target="_blank">"0x1b12694E8651389c5BB3C094E8fb7e5609b663E7"</a>
 
 ### Job Specs
 
