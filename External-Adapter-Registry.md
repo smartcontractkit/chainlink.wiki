@@ -1,5 +1,8 @@
 This page exists as a placeholder for what could be a listing of registered external adapters. If you would like to add your adapter or discuss additional uses, feel free to let us know on [Gitter](https://gitter.im/smartcontractkit-chainlink/Lobby).
 
+### API-Specific Adapters
+- [Alpha Vantage](https://github.com/linkpoolio/alpha-vantage-cl-ea)
+
 ### Blockchain Adapters
 - Bitcoin
 - [IOTA](https://github.com/linkpoolio/iota-cl-ea)
@@ -17,9 +20,6 @@ This page exists as a placeholder for what could be a listing of registered exte
 - Political/Voting results
 - Shipping/Package tracking
 - IoT/RFID/Sensor results
-
-### API-Specific Adapters
-- [Alpha Vantage](https://github.com/linkpoolio/alpha-vantage-cl-ea)
 
 ### Miscellaneous Adapters
 - Data manipulation
