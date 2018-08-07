@@ -18,6 +18,9 @@ This page exists as a placeholder for what could be a listing of registered exte
 - Shipping/Package tracking
 - IoT/RFID/Sensor results
 
+### API-Specific Adapters
+- [Alpha Vantage](https://github.com/linkpoolio/alpha-vantage-cl-ea)
+
 ### Miscellaneous Adapters
 - Data manipulation
   - [XML](https://github.com/linkpoolio/xml-cl-ea)
