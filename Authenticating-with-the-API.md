@@ -26,7 +26,9 @@ Then when running the node, you can specify the `-a` option with the path to the
 $ chainlink n -a /home/$USER/.chainlink/.api
 ```
 
-In another window and while the Chainlink node is running, you may receive the following error when trying to run `chainlink` commands, for example:
+## Authenticating through the command-line
+
+While the Chainlink node is running, you may receive the following error when trying to run `chainlink` commands, for example:
 
 ```
 $ chainlink a
