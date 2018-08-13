@@ -26,6 +26,25 @@ Then when running the node, you can specify the `-a` option with the path to the
 $ chainlink n -a /home/$USER/.chainlink/.api
 ```
 
+## Authenticating through the API
+
+When creating requests from the node directly through the API, you will receive HTTP 401 errors so long as you are not including the session cookie file. 
+
+Using an example with `curl` you can create a cookie file like so:
+
+```
+curl -c cookiefile -X POST \
+  -H 'Content-Type: application/json' \
+  -d '{"email":"test@example.com", "password":"my_password"}'
+   http://localhost:6688/sessions
+```
+
+You can then use the cookiefile created from the previous request to interact with the API:
+
+```
+curl -b cookiefile http://localhost:6688/v2/account_balance
+```
+
 ## Authenticating through the command-line
 
 While the Chainlink node is running, you may receive the following error when trying to run `chainlink` commands, for example:
@@ -49,3 +68,7 @@ $ chainlink a
 ║ 0xEABB718Fa7A688Fc28f40700551721114955ff64 ║ 0.000000000000000000 ║ 0.000000000000000000 ║
 ╬════════════════════════════════════════════╬══════════════════════╬══════════════════════╬
 ```
+
+## Authenticating through the GUI
+
+With the node running, you can navigate to http://localhost:6688/ to view the admin dashboard. The connection may need HTTP or HTTPS depending on the value of `CHAINLINK_DEV` (true or false). Upon connecting, you will be presented with a sign-in page. Your username and password will be what you set up with the node, and upon successful authentication, you will be brought to the admin dashboard.
