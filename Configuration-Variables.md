@@ -92,6 +92,11 @@ The address of the oracle contract. The Chainlink node will listen to `SpecAndRu
 
 This is the directory where the `db.bolt` and `log.jsonl` files and the `keys` directory reside. The `db.bolt` file is the database that the Chainlink node uses to keep track of JobSpecs, JobRuns, their status according to each interaction, and BridgeTypes (for external adapters). `log.jsonl` is the log as written by the Chainlink node, depending on the `LOG_LEVEL` specified by the environment variable's value. The `keys` directory is the keystore and contains the password-encrypted private keys stored as JSON files.
 
+## SESSION_TIMEOUT
+- Default:"15m"
+
+This value determines the amount of idle time to elapse before the GUI signs out users from their sessions.
+
 ## TLS_CERT_PATH
 - Default: _none_
 
