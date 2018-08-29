@@ -1,4 +1,4 @@
-External adapters are how ChainLink allows for easy integration of custom computations and specialized APIs. External adapters are adapters that run as services which the core of the ChainLink node communicates with via a simple API.
+External adapters are how Chainlink allows for easy integration of custom computations and specialized APIs. External adapters are adapters that run as services which the core of the Chainlink node communicates with via a simple API.
 
 ## Defining External Adapters
 
