@@ -1,3 +1,5 @@
+**This information is out of date! Please refer to our new documentation site, [here](https://docs.chain.link/docs/getting-started).**
+
 # Creating Chainlinked Contracts
 
 Developers wanting to add external data to their contracts will need to import the <a href="https://github.com/smartcontractkit/chainlink/blob/master/solidity/contracts/Chainlinked.sol" target="_blank">Chainlinked</a> contract into their project. The Chainlinked contract contains helper methods in order to simplify the process of making a Chainlink request on-chain for external data.
