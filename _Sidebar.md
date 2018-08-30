@@ -2,7 +2,7 @@
 
 ## Core Information
 
-[Adapters](https://github.com/smartcontractkit/chainlink/wiki/Adapters)
+[Adapters](https://docs.chain.link/v1.0/docs/adapters)
 
 [Architecture Overview](https://docs.chain.link/v1.0/docs/architecture-overview)
 
