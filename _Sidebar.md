@@ -8,7 +8,7 @@
 
 [External Adapters](https://docs.chain.link/v1.0/docs/external-adapters)
 
-[Glossary](https://github.com/smartcontractkit/chainlink/wiki/Glossary)
+[Glossary](https://docs.chain.link/v1.0/docs/glossary)
 
 [Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators)
 
@@ -48,17 +48,15 @@
 
 ## Github Repositories
 
-[Hello Chainlink](https://github.com/smartcontractkit/hello_chainlink)
-
 [Devnet](https://github.com/smartcontractkit/devnet)
 
 [Schemas](https://github.com/smartcontractkit/schemas)
 
 [LINK Token](https://github.com/smartcontractkit/LinkToken)
 
-[Ruby Implementation](https://github.com/smartcontractkit/chainlink-ruby)
-
 ## Official Resources
+
+[Chainlink](https://chain.link/)
 
 [SmartContract](https://www.smartcontract.com/)
 
