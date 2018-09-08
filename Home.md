@@ -4,7 +4,7 @@ The [Architecture Overview](https://github.com/smartcontractkit/chainlink/wiki/A
 
 Here are some additional important resources:
 
-### [Creating Chainlinked Contracts](https://github.com/smartcontractkit/chainlink/wiki/How-to-make-a-Chainlinked-contract)
+### [Creating Chainlinked Contracts](https://docs.chain.link/v1.0/docs/getting-started)
 
 Look here for instructions on how to give your contract the ability to obtain external data using Chainlink.
 
@@ -12,7 +12,7 @@ Look here for instructions on how to give your contract the ability to obtain ex
 
 If you would like to contribute to the project, please use this as a basis for understanding our workflow and requirements.
 
-### [Glossary](https://github.com/smartcontractkit/chainlink/wiki/Glossary)
+### [Glossary](https://docs.chain.link/v1.0/docs/glossary)
 
 We use a lot of new terms when referring to the Chainlink node. You can look up what those terms mean here.
 
