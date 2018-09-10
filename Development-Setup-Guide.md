@@ -72,7 +72,7 @@ go get -u github.com/golang/dep/cmd/dep
 ```bash
 go get -d github.com/smartcontractkit/chainlink
 cd $GOPATH/src/github.com/smartcontractkit/chainlink
-make dep
+make install
 ```
 
 #### Run the DevNet image (in a new window)
