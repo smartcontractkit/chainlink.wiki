@@ -43,7 +43,7 @@ sudo gpasswd -a $USER docker
 su $USER # Or log out and log back in
 ```
 
-#### Download [Go](https://golang.org/dl/) (1.10.4 supported)
+#### Download [Go](https://golang.org/dl/)
 
 ##### Setup paths
 
