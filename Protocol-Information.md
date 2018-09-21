@@ -1,3 +1,105 @@
+## Oracle Aggregation Coordination
+
+![protocol](https://i.imgur.com/RN9BETP.png)
+
+### Setup
+
+1. Oracle Nodes register themselves by putting down a LINK deposit in the Deposit Contract.
+    - Oracle Node calls Deposit on the Oracle Contract with:
+      - LINK amount
+
+### SA Creation
+
+![initiate](https://i.imgur.com/5UV2dbF.png)
+
+2. CreateServiceAgreement(proposed SA) - The Requester sends a proposed SA over to each of the Oracle Nodes it has selected to provide data to it. 
+    - Requester calls CreateServiceAgreement on each Oracle Node’s API:
+      - Full ServiceAgreement (see below)
+      - A signature covering the SAID (hash of the SA parameters)
+
+3. Each selected Oracle accepts the SA proposal. The oracle signs the hash of the encoded SA, aka the SAID, and returns their signature to the Requester. If the Oracle cannot perform the SA, or chooses not to (e.g. insufficient payment), then they send a NACK and the Requester starts again with a new set of Oracle Nodes.
+    - Oracle Nodes respond to the Requester with:
+      - A signature covering the SAID
+
+4. The Requester submits the SA with all of the Oracles’ signatures to the Oracle Contract. If all of the SA parameters are valid(see Encumbrance section for validity of each parameter) and the Oracle signatures are valid signatures covering the SAID and are ordered in the same order as the list of oracles, then the SA is recorded and each Oracle’s withdrawable deposit is decremented by the amount specified in the SA.
+    - Requester calls the Oracle Contract’s InititiateServiceAgreement with:
+      - ABI encoded SA
+      - List of Oracle Node signatures, ordered as they are listed in the SA.
+    - Request Handler decrements each Oracle’s withdrawable deposit according to the SA.
+
+### Service Agreement Execution
+
+![execute](https://i.imgur.com/APlid7S.png)
+
+5. The Requester directs the Oracle nodes to create a Run of the Job Specification. (a) This request could be sent directly to the Oracle Contract, or be routed through the Consuming Contract. We believe going through the Consuming Contract will be more common, so that is how it’s represented here.
+    - Requester calls ExecuteServiceAgreement on the Consuming Contract with:
+      - SAID
+      - This Run Request’s parameters
+    - Consumer Contract calls RequestRun on the Oracle Contract with:
+      - SAID
+      - This Run Request’s parameters
+      - Callback address
+      - Callback function selector
+    - Oracle Contract issues a Run Log(a specific Solidity Event Log) containing:
+      - Request ID
+      - SAID
+      - This Run Request’s parameters
+
+6. The Oracle Nodes all report their answers and aggregate them together. In the happy path, all Oracle Nodes report before the expiration, and the last answer pays the gas fee of aggregating and closing out the deposits. If not all Oracle Nodes report answers by the Request Expiration, then any account can ping the Oracle Contract to close the request. Deposits are returned to the cooperative/responsive Oracle Nodes. Deposits of uncooperative Oracle Nodes are split between the requester and the account who sent the closing transaction(TBD: how to split the deposit). The Oracle Contract sends the final reported answer to the Consuming Contract.
+    - Each Oracle Node calls Fulfill on the Oracle Contract with:
+      - Request ID
+      - Their reported response
+    - The Oracle passes all of the responses on to its specified aggregation function. The Answer Aggregator determines all of the cooperative and uncooperative nodes.
+    - Answer aggregator reports cooperative/uncooperative nodes to the deposit handler for financial penalties.
+    - Answer Aggregator report cooperative/uncooperative nodes for reputation penalties.
+    - Answer Aggregator reports the final Answer to the consuming contract.
+
+### Service Agreement
+
+Specifies all of the details requested work. This is broken into two pieces, the off-chain Job Spec and the on-chain Encumbrance. The SA is the subset of the Job Spec’s parameters that can be enforced on-chain; e.g. payment amount, oracle deposit amount, oracle list, etc.
+
+In order to be referred to reliably, the SA can be sent in with any JSON but it is always normalized by the Oracle Node in order to create a deterministic JSON string to work with. Using a deterministic function allows the Oracle Nodes to agree to work with each other without communicating directly. Normalization handles JSON key ordering, character encoding, float representation, etc.
+
+In order for the SA to be enforced, and for all of the Oracle Nodes to have the guarantee that they are operating on the same data the Oracles commit to the SA by ABI encoding it and signing a hash of the ABI encoding. The hash of the ABI encoded SA is known as the SAID.
+
+
+### Job Spec
+
+The Job Spec is a series of steps for each Oracle Node to perform and report the result of; e.g. httpGet, jsonParse, ethTx. The Job Spec is a template for specific invocations of work, aka Job Runs, which can have unique parameters; e.g. URL, jsonPath, format.
+
+### Encumbrance
+
+The Encumbrance is all of the parts of the agreement that can be enforced on-chain.
+
+Current list of Encumbrance parameters:
+
+- Request Payment Amount: amount paid per request to each oracle
+- Oracle Staked Amount: amount expected per Oracle to be submitted
+- Submitted By: deadline for the SA to be confirmed on-chain
+- Request Expiration Time: amount of time an Oracle Node has to respond after a Run Request is submitted
+- Aggregating Function: specifies the type of data expected back
+- End At: the deadline to submit a Run Request
+- Oracle Addresses: list of all Oracle Nodes participating in Job Spec
+- Requester: verified by signing the SAID, checked by the oracles before signing and on-chain. This field prevents unintentional collisions between SAIDs.
+- Hash of Service Agreement Body: Hash of normalized Service Agreement JSON. Provides the Oracle Nodes a guarantee that they are all operating on the same data.
+
+### S.A.I.D.
+
+```
+hash(abi.encode(encumberanceParams... requester, hash(normalized(JobSpecJSON))))
+```
+
+The full encoding is submitted to the Oracle Contract. The Oracle Contract checks the validity of all of the parameters(see the Encumbrance definition for validity definitions for each parameter), then hashes them to get the Spec ID. It then checks all of the signatures of the Oracle Nodes to make sure that all of the oracles listed in the SA have actually agreed to the SA.
+
+### Deposit Contract
+
+The Deposit Contract has a corresponding managing contract, in our case it’s the Oracle Contract. The Deposit Contract keeps track of the Withdrawable Balance for any account. Any account can call `Deposit()` with LINK, and that amount of LINK is credited to the account’s withdrawable balance. When that account calls `Withdraw(n)` they can withdraw any amount up to their Withdrawable Balance. The managing contract can increment and decrement the withdrawable balance.
+
+In the simplest case, when a request is accepted by an oracle its withdrawable balance is decremented. When the request is fulfilled it is incremented. Further rewards and punishments can be added on in the future.
+
+For simplicity’s sake, the diagram above shows a locking up of deposits per request. Additionally, to incentivize Oracles to stick around for the entire lifetime of a Job Spec, we will likely add an additional deposit locking round for the opening and closing of a Job Spec.
+
+
 ## Penalty Deposits
 
 From the [white paper](https://link.smartcontract.com/whitepaper):
