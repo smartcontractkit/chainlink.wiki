@@ -1,6 +1,6 @@
 ## Oracle Aggregation Coordination
 
-![protocol](https://i.imgur.com/RN9BETP.png)
+![protocol](https://i.imgur.com/53LXw5R.png)
 
 ### Setup
 
@@ -10,7 +10,7 @@
 
 ### SA Creation
 
-![initiate](https://i.imgur.com/5UV2dbF.png)
+![initiate](https://i.imgur.com/qDJonmT.png)
 
 2. CreateServiceAgreement(proposed SA) - The Requester sends a proposed SA over to each of the Oracle Nodes it has selected to provide data to it. 
     - Requester calls CreateServiceAgreement on each Oracle Node’s API:
@@ -29,7 +29,7 @@
 
 ### Service Agreement Execution
 
-![execute](https://i.imgur.com/APlid7S.png)
+![execute](https://i.imgur.com/GBxhtOe.png)
 
 5. The Requester directs the Oracle nodes to create a Run of the Job Specification. (a) This request could be sent directly to the Oracle Contract, or be routed through the Consuming Contract. We believe going through the Consuming Contract will be more common, so that is how it’s represented here.
     - Requester calls ExecuteServiceAgreement on the Consuming Contract with:
