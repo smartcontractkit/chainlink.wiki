@@ -50,6 +50,7 @@
       - Request ID
       - Their reported response
     - The Oracle passes all of the responses on to its specified aggregation function. The Answer Aggregator determines all of the cooperative and uncooperative nodes.
+      - If not enough nodes have responded, the cooperative nodes receive their payment and the uncooperative nodes lose part of their deposits along with reputation penalties.
     - Answer aggregator reports cooperative/uncooperative nodes to the deposit handler for financial penalties.
     - Answer Aggregator report cooperative/uncooperative nodes for reputation penalties.
     - Answer Aggregator reports the final Answer to the consuming contract.
@@ -75,6 +76,7 @@ Current list of Encumbrance parameters:
 
 - Request Payment Amount: amount paid per request to each oracle
 - Oracle Staked Amount: amount expected per Oracle to be submitted
+- Minimum responses: number of nodes that must respond in order for the answer to return to the consuming contract
 - Submitted By: deadline for the SA to be confirmed on-chain
 - Request Expiration Time: amount of time an Oracle Node has to respond after a Run Request is submitted
 - Aggregating Function: specifies the type of data expected back
