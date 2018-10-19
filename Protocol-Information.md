@@ -88,7 +88,7 @@ Current list of Encumbrance parameters:
 ### S.A.I.D.
 
 ```
-hash(abi.encode(encumberanceParams... requester, hash(normalized(JobSpecJSON))))
+hash(abi.encode(encumbranceParams... requester, hash(normalized(JobSpecJSON))))
 ```
 
 The full encoding is submitted to the Oracle Contract. The Oracle Contract checks the validity of all of the parameters(see the Encumbrance definition for validity definitions for each parameter), then hashes them to get the Spec ID. It then checks all of the signatures of the Oracle Nodes to make sure that all of the oracles listed in the SA have actually agreed to the SA.
