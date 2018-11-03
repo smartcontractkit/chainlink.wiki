@@ -36,7 +36,7 @@
 
 [Command Line Options](https://github.com/smartcontractkit/chainlink/wiki/Command-Line-Options)
 
-[Configuration Variables](https://github.com/smartcontractkit/chainlink/wiki/Configuration-Variables)
+[Configuration Variables](https://docs.chain.link/v1.0/docs/configuration-variables)
 
 [Creating Self Signed Certificates](https://github.com/smartcontractkit/chainlink/wiki/Creating-Self-Signed-Certificates)
 
