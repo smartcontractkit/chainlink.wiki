@@ -1,4 +1,4 @@
-## Oracle Aggregation Coordination
+## Service Agreements
 
 ![protocol](https://i.imgur.com/53LXw5R.png)
 
