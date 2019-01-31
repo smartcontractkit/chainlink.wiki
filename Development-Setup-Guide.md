@@ -77,7 +77,7 @@ cd $GOPATH/src/github.com/smartcontractkit/chainlink
 ./internal/bin/devnet
 ```
 
-#### Create a self-signed certificate and key (in a new window)
+#### Create a self-signed certificate and key
 
 ```bash
 cd $GOPATH/src/github.com/smartcontractkit/chainlink
@@ -92,7 +92,7 @@ cd $GOPATH/src/github.com/smartcontractkit/chainlink
 
 Now you can navigate to the [interacting with the Chainlink node](https://github.com/smartcontractkit/chainlink/wiki/Interacting-With-the-Chainlink-Node) page.
 
-#### Working with contracts
+#### Working with contracts (in a new window)
 
 ```bash
 cd $GOPATH/src/github.com/smartcontractkit/chainlink
