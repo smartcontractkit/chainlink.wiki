@@ -92,25 +92,10 @@ cd $GOPATH/src/github.com/smartcontractkit/chainlink
 
 Now you can navigate to the [interacting with the Chainlink node](https://github.com/smartcontractkit/chainlink/wiki/Interacting-With-the-Chainlink-Node) page.
 
-#### Deploy the contracts
+#### Working with contracts
 
 ```bash
 cd $GOPATH/src/github.com/smartcontractkit/chainlink
 yarn install
-cd solidity
-truffle migrate --network development
-```
-
-#### (_Optional_) Connect to the local Devnet blockchain
-
-```bash
-truffle console --network development
-```
-
-You can use the Truffle Console to interact with the deployed contracts:
-
-```bash
-GetterSetter.deployed().then(con => con.getUint256())
-GetterSetter.deployed().then(con => con.setUint256(45))
-GetterSetter.deployed().then(con => con.getUint256())
+./internal/ci/truffle_test
 ```
