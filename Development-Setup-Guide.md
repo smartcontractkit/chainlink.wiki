@@ -43,7 +43,7 @@ sudo gpasswd -a $USER docker
 su $USER # Or log out and log back in
 ```
 
-#### Download [Go](https://golang.org/dl/)
+#### Download [Go](https://golang.org/dl/) (if not previously installed)
 
 ##### Setup paths
 
@@ -51,11 +51,6 @@ su $USER # Or log out and log back in
 mkdir ~/go
 export GOPATH=~/go
 export PATH=$PATH:/usr/local/go/bin:~/go/bin
-```
-
-##### Optionally save these paths to your profile
-
-```bash
 echo "GOPATH=$GOPATH" >> ~/.bashrc
 echo "PATH=$PATH" >> ~/.bashrc
 source ~/.bashrc
