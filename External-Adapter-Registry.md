@@ -1,3 +1,5 @@
+A community-maintained list of external adapters is [here](https://chainlinkadapters.com/).
+
 This page exists as a placeholder for what could be a listing of registered external adapters. If you would like to add your adapter or discuss additional uses, feel free to let us know on [Gitter](https://gitter.im/smartcontractkit-chainlink/Lobby).
 
 ### API-Specific Adapters
