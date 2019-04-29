@@ -43,14 +43,6 @@ A new run created by a `RunLog` is automatically given the parameters needed for
 
 `RunLog` initiators take an optional `address` parameter. The `address` parameter is optional, and takes an Ethereum address. By adding the `address` parameter, you make the event filter of the RunLog initiator more restrictive, only listening for events from that address, instead of any address.
 
-## SpecAndRun
-
-The `SpecAndRun` initiator gives the node tasks to carry out from the blockchain, without needing to add a JobSpec before-hand. 
-
-### SpecAndRun Parameters
-
-`SpecAndRun` currently takes no parameters.
-
 ## Web
 
 The `Web` initiator enables jobs to be triggered via web requests, specifically `POST`s to `/jobs/:jobID/runs`. Requests coming in to create new job runs must be authenticated.
