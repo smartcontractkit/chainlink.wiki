@@ -8,7 +8,7 @@ In order to make it easy to develop locally with Ethereum, we have packaged up a
 
 In order to use [devnet](https://github.com/smartcontractkit/devnet):
 1. [Install Docker](https://docs.docker.com/install/)
-2. Add `tools/bin` to your path [via direnv](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) (Optional, alternatively prefix all `{devnet,cldev}` commands with `./tools/bin`)
+2. Add the chainlink repo's subdirectory `tools/bin` to your path [via direnv](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips#direnv) (If you don't want to install `direnv` prefix all `{devnet,cldev}` commands with `./tools/bin/`)
 3. Open a new window and start the network:
 ```bash
 devnet
