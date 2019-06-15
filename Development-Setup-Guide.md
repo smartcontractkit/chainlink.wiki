@@ -70,10 +70,10 @@ Once complete, you can run `chainlink -h` to check that the binary was created.
 
 For local development, tools are available in the `tools/bin/` directory:
 - `cldev`: sets environment variables and runs the source of the node directly
-- `gethnet`: (requires Geth to be installed) runs a local Geth Ethereum instance
-- `devnet`: (requires Docker to be installed) runs a local Parity Ethereum instance
+- `gethnet`: (requires [Geth](https://github.com/ethereum/go-ethereum#building-the-source) to be installed) runs a local Geth Ethereum instance
+- `devnet`: (requires [Docker](https://docs.docker.com/install/) to be installed) runs a local Parity Ethereum instance
 
-#### Working with contracts (in a new window)
+#### Working with contracts
 
 ```bash
 cd $GOPATH/src/github.com/smartcontractkit/chainlink/evm
