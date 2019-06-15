@@ -5,14 +5,14 @@
 Debian-based Linux (Ubuntu, Mint, etc.)
 
 ```bash
-sudo apt install -y git build-essential python curl golang-go
+sudo apt install -y git build-essential python curl
 ```
 
 Red Hat-based Linux (CentOS, Fedora, etc.)
 
 ```bash
 sudo yum groupinstall -y 'C Development Tools and Libraries' 
-sudo yum install -y git python curl golang-go
+sudo yum install -y git python curl
 ```
 
 Mac OSX
@@ -25,27 +25,20 @@ Windows-based environments can follow the instructions [here](https://github.com
 
 _After this point, instructions should be general for any *nix flavored operating system._
 
-#### Install [Node.JS](https://nodejs.org/en/download/package-manager/)
+#### Install [Node.JS](https://nodejs.org/en/download/package-manager/) v10.15
 
 #### Install Yarn & Truffle with `npm`
 
 ```bash
-sudo npm install -g truffle
-sudo npm install -g yarn
-```
-
-#### Install [Docker for Mac](https://www.docker.com/docker-mac) or [Docker CE](https://docs.docker.com/install/#server) (follow instructions on site)
-
-##### Linux: Add your `$USER` to the `docker` group
-
-```bash
-sudo gpasswd -a $USER docker
-su $USER # Or log out and log back in
+npm install -g truffle
+npm install -g yarn
 ```
 
 #### Download [Go](https://golang.org/dl/) (if not previously installed)
 
 ##### Setup paths
+
+If needed, adjust the location of your Go installation and `.bashrc` to your setup.
 
 ```bash
 mkdir ~/go
@@ -66,36 +59,24 @@ go get -u github.com/golang/dep/cmd/dep
 
 ```bash
 go get -d github.com/smartcontractkit/chainlink
+# Output will say no Go files, this is fine
 cd $GOPATH/src/github.com/smartcontractkit/chainlink
 make install
 ```
 
-#### Run the DevNet image (in a new window)
+The first time running `make install` will take a while to finish.
 
-```bash
-cd $GOPATH/src/github.com/smartcontractkit/chainlink
-./internal/bin/devnet
-```
+Once complete, you can run `chainlink -h` to check that the binary was created.
 
-#### Create a self-signed certificate and key
-
-```bash
-cd $GOPATH/src/github.com/smartcontractkit/chainlink
-./internal/bin/self-signed-certs
-```
-
-#### Start the Chainlink node for development
-
-```bash
-./internal/bin/cldev
-```
-
-Now you can navigate to the [interacting with the Chainlink node](https://github.com/smartcontractkit/chainlink/wiki/Interacting-With-the-Chainlink-Node) page.
+For local development, tools are available in the `tools/bin/` directory:
+- `cldev`: sets environment variables and runs the source of the node directly
+- `gethnet`: (requires Geth to be installed) runs a local Geth Ethereum instance
+- `devnet`: (requires Docker to be installed) runs a local Parity Ethereum instance
 
 #### Working with contracts (in a new window)
 
 ```bash
-cd $GOPATH/src/github.com/smartcontractkit/chainlink
+cd $GOPATH/src/github.com/smartcontractkit/chainlink/evm
 yarn install
-./internal/ci/truffle_test
+yarn test
 ```
