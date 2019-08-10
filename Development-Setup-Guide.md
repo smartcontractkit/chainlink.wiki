@@ -27,10 +27,9 @@ _After this point, instructions should be general for any *nix flavored operatin
 
 #### Install [Node.JS](https://nodejs.org/en/download/package-manager/) v10.15
 
-#### Install Yarn & Truffle with `npm`
+#### Install Yarn
 
 ```bash
-npm install -g truffle
 npm install -g yarn
 ```
 
@@ -49,18 +48,11 @@ echo "PATH=$PATH" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-#### Install Dep
-
-```bash
-go get -u github.com/golang/dep/cmd/dep
-```
-
 #### Download Chainlink and install dependencies
 
 ```bash
-go get -d github.com/smartcontractkit/chainlink
-# Output will say no Go files, this is fine
-cd $GOPATH/src/github.com/smartcontractkit/chainlink
+git clone git@github.com:smartcontractkit/chainlink.git
+cd chainlink
 make install
 ```
 
@@ -76,7 +68,7 @@ For local development, tools are available in the `tools/bin/` directory:
 #### Working with contracts
 
 ```bash
-cd $GOPATH/src/github.com/smartcontractkit/chainlink/evm
+cd evm
 yarn install
 yarn test
 ```
