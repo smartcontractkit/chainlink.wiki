@@ -72,3 +72,7 @@ cd evm
 yarn install
 yarn test
 ```
+
+### More
+
+See our [Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips) for more information on the tools we've set up to make developing Chainlink easier.
