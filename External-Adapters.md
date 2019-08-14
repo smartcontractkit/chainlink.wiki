@@ -127,3 +127,36 @@ An example of the response data can look like:
 ```
 
 You'll also notice some additional fields: `status`, `error`, and `pending`. An external adapter may mark the JobRun as pending if the answer needs to be returned at a specified time, or when a desired result is found. The `pending` field should also be set to `true` if this is the case. When the external adapter calls back to the node to update the JobRun, this should be done with an HTTP PATCH request, see the [REST API documentation](https://github.com/smartcontractkit/chainlink/wiki/REST-API) page for details.
+
+# Minimal External Adapter
+
+### Base
+
+Write in `app.js`:
+```javascript
+const express = require('express')
+const bodyParser = require('body-parser')
+
+const app = express()
+app.use(bodyParser.json())
+
+app.post('/', (req, res) => {
+  console.log('POST Data: ', req)
+  res.status(200).json({
+    jobRunID: req.body.id,
+    data: { result: "Hi, Mom!" },
+    error: null
+  })
+})
+
+const port = process.env.EA_PORT || 3000
+app.listen(port, () => console.log(`Listening on port ${port}!`))
+```
+
+### Run It
+
+`$ node app.js`
+
+### Customize It
+
+The main part to customize is what gets written into the `data` field, although you can also fill in `error` if something goes wrong.
