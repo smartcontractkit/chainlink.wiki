@@ -1,16 +1,16 @@
-A [Job Specification](https://docs.chain.link/docs/job-specifications) is primarily made up of two parts: [Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators) and [Tasks](https://github.com/smartcontractkit/chainlink/wiki/Adapters). Tasks define *what* work is done and in what order. Initiators define *when* work should be done start.
+A [Job Specification](https://docs.chain.link/docs/job-specifications) is primarily made up of two parts: [Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators) and [Tasks](https://github.com/smartcontractkit/chainlink/wiki/Adapters). Tasks define *what* work is done and in what order. Initiators define *when* work should be start.
 
-A Chainlink node ships with a few built in core adapters and initiators. In order to make Chainlink easily extendable, it supports External Adapters and Remote Initiators. Find out more about [External Adapters here](https://docs.chain.link/docs/external-adapters).
+Chainlink nodes ship with built in core adapters and initiators. In order to make Chainlink easily extendable, it supports External Adapters and Remote Initiators. Find out more about [External Adapters here](https://docs.chain.link/docs/external-adapters).
 
-To decide when a Chainlink node should trigger Runs, users may want to act on all kinds of criteria. Each service a user may want to integrate has a different API, instead of expecting all of these services to meet Chainlink's API, the Chainlink node allows for a thin proxy to be defined to easily extend functionality. Maybe a user wants push notifications from an external service to execute a Run. Efficiently polling an external service is another great use case for a Remote Initiator. Another common use case is hooking up Chainlink to watch a blockchain that has not yet been integrated into the Chainlink Core node.
+To decide when a Chainlink node should trigger Job Runs, users may want to act on all kinds of criteria. Each service a user may want to integrate has a different API, instead of expecting all of these services to meet Chainlink's API, the Chainlink node allows for a thin proxy to be defined to easily extend functionality. Maybe a user wants push notifications from an external service to execute a Job Run. Efficiently polling an external service is another great use case for a Remote Initiator. Another common use case is hooking up Chainlink to watch a blockchain that has not yet been integrated into the Chainlink Core node.
 
 ![Full Remote Initiator Protocol](https://smartcontract.s3.amazonaws.com/off-app/RemoteInitiators-full.png)
 
 ### Communicating with the Remote Initiator
 
-Communication between with each Remote Initiators is handled by an Initiator Bridge. Initiator Bridges handle the authentication to and from the Remote Initiator and where to send the messages. When creating a Bridge two parameters are required: a Name and a URL. The Name is used in subsequent Job Specifications as an easy way to identify the Initiator that is triggering new Runs. The URL specifies where to send messages to the Remote Initiator.
+Communication between Remote Initiators is handled by the Initiator Bridge. Initiator Bridges handle the authentication to and from the Remote Initiator and where to send the messages. When creating a Bridge two parameters are required: a Name and a URL. The Name is used in subsequent Job Specifications as an easy way to identify the Initiator that is triggering new Runs. The URL specifies where to send messages to the Remote Initiator.
 
-When the Bridge is created it generates two sets of credentials: Outgoing and Incoming. The Outgoing Access Key and Secret are used to authenticate messages sent from the Core to the Remote Initiator. The Incoming Access Key and Secret are used to authenticate messages sent from the Remote Initiator to the Core.
+When the Bridge is created it generates two pairs of credentials: Outgoing and Incoming. The Outgoing Access Key and Secret are used to authenticate messages sent from the Core to the Remote Initiator. The Incoming Access Key and Secret are used to authenticate messages sent from the Remote Initiator to the Core.
 
 ### Protocol
 
