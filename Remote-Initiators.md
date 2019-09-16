@@ -1,6 +1,6 @@
 A [Job Specification](https://docs.chain.link/docs/job-specifications) is primarily made up of two parts: [Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators) and [Tasks](https://github.com/smartcontractkit/chainlink/wiki/Adapters). Tasks define *what* work is done and in which order. Initiators define *when* work should start.
 
-Chainlink nodes ship with built in core adapters and initiators. In order to make Chainlink easily extendable, it supports External Adapters and Remote Initiators. Find out more about [External Adapters here](https://docs.chain.link/docs/external-adapters).
+Chainlink nodes ship with built in core adapters and initiators. In order to make Chainlink easily extendable, it supports [External Adapters here](https://docs.chain.link/docs/external-adapters) and Remote Initiators.
 
 To decide when a Chainlink node should trigger Job Runs, users may want to act on all kinds of criteria. Each service a user may want to integrate has a different API, instead of expecting all of these services to meet Chainlink's API, the Chainlink node allows for a thin proxy to be defined to easily extend functionality. Maybe a user wants push notifications from an external service to execute a Job Run. Efficiently polling an external service is another great use case for a Remote Initiator. Another common use case is hooking up Chainlink to watch a blockchain that has not yet been integrated into the Chainlink Core node.
 
