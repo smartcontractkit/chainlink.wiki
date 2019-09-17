@@ -40,18 +40,18 @@ npm install -g yarn
 If needed, adjust the location of your Go installation and `.bashrc` to your setup.
 
 ```bash
-mkdir ~/go
+mkdir -p ~/go/bin
 export GOPATH=~/go
 export PATH=$PATH:/usr/local/go/bin:~/go/bin
-echo "GOPATH=$GOPATH" >> ~/.bashrc
-echo "PATH=$PATH" >> ~/.bashrc
+echo "export GOPATH=$GOPATH" >> ~/.bashrc
+echo "export PATH=$PATH" >> ~/.bashrc
 source ~/.bashrc
 ```
 
 #### Download Chainlink and install dependencies
 
 ```bash
-git clone git@github.com:smartcontractkit/chainlink.git
+git clone https://github.com/smartcontractkit/chainlink.git
 cd chainlink
 make install
 ```
