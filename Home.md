@@ -8,7 +8,7 @@ Here are some additional important resources:
 
 Look here for instructions on how to use the Chainlink network.
 
-### [Contributing Guidelines](https://github.com/smartcontractkit/chainlink/blob/master/CONTRIBUTING.md)
+### [Contributing Guidelines](https://github.com/smartcontractkit/chainlink/blob/develop/docs/CONTRIBUTING.md)
 
 If you would like to contribute to the project, please use this as a basis for understanding our workflow and requirements.
 
