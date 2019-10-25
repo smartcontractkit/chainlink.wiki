@@ -144,7 +144,7 @@ app.post('/', (req, res) => {
   console.log('POST Data: ', req)
   res.status(200).json({
     jobRunID: req.body.id,
-    data: { result: "Hi, Mom!" },
+    data: { result: 77777.77 },
     error: null
   })
 })
