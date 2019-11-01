@@ -144,7 +144,9 @@ app.post('/', (req, res) => {
   console.log('POST Data: ', req)
   res.status(200).json({
     jobRunID: req.body.id,
-    data: { result: 77777.77 },
+    data: {
+       result: 100.0 // Edit this field to change what the External Adapter reports
+    },
     error: null
   })
 })
