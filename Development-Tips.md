@@ -48,6 +48,25 @@ parity --ws-interface 127.0.0.1 --ws-port 8546 --ws-origins "all"
 
 For details on how to install, configure, and run Parity, please refer to their [documentation](https://wiki.parity.io/Configuring-Parity).
 
+## Postgres
+
+Postgres can optionally be used for Chainlinks database.  If you would like to quickly get setup, we suggest using
+Docker and follow the instructions below.
+
+```bash
+docker run -d \
+  -p 5432:5432 \
+  --name postgres \
+  -e POSTGRES_USER=chainlink \
+  -e POSTGRES_DB=chainlink \
+  postgres:11
+```
+You can now point chainlink at it on startup by setting an environment variable:
+
+```bash
+export DATABASE_URL="postgres://chainlink@localhost:5432/chainlink?sslmode=disable"
+```
+
 ## direnv
 
 We use [direnv](https://github.com/direnv/direnv/) to set up PATH and aliases 
