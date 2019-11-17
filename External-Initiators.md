@@ -42,7 +42,7 @@ When the Bridge is created it generates two pairs of credentials: Outgoing and I
 
 9. The External Initiator then does any cleanup necessary related to the Job.
 
-![External Initiator Protocol Run](https://smartcontract.s3.amazonaws.com/off-app/RemoteInitiator-4.png)
+![External Initiator Finish Job](https://smartcontract.s3.amazonaws.com/off-app/RemoteInitiator-4.png)
 
 ### Example
 
