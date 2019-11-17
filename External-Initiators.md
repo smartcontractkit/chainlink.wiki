@@ -36,6 +36,14 @@ When the Bridge is created it generates two pairs of credentials: Outgoing and I
 
 ![External Initiator Protocol Run](https://smartcontract.s3.amazonaws.com/off-app/RemoteInitiator-3.png)
 
+### Finishing a Job
+
+8. When a Job finishes, whether it hits its `endAt` deadline or it is archived, the Core sends a DELETE request to the External Initiator with the Job ID.
+
+9. The External Initiator then does any cleanup necessary related to the Job.
+
+![External Initiator Protocol Run](https://smartcontract.s3.amazonaws.com/off-app/RemoteInitiator-4.png)
+
 ### Example
 
 Imagine that Neil, the node operator, wants to offer a service where he will watch deposits to a Bitcoin address, and report those deposits on the Ethereum chain. Neil knows he can use the [Bitcoin ZeroMQ integration](https://github.com/bitcoin/bitcoin/blob/master/doc/zmq.md) to efficiently subscribe to push notifications from a Bitcoin node. Neil spins up an instance of a Bitcoin node with ZeroMQ and builds a External Initiator to efficiently trigger Runs on his node.
@@ -45,7 +53,7 @@ Imagine that Neil, the node operator, wants to offer a service where he will wat
 Carol, the contract creator, wants to receive notifications about her Bitcoin address on Ethereum. She finds out on the [Chainlink Market](https://market.link/) that Neil offers this service and asks Neil to send notifications about her address, 
 [1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa](https://www.blockchain.com/btc/address/1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa).
 
-**Step 2**: Neil creates a Job, whose Specification includes a External Initiator with parameters stating that it should listen to Carol's Bitcoin address for updates.
+**Step 2**: Neil creates a Job, with ID 789, whose Specification includes a External Initiator with parameters stating that it should listen to Carol's Bitcoin address for updates.
 
 **Step 3**: Upon Job creation, Neil's node notifies the External Initiator that it wants to listen for updates to Carol's address.
 
@@ -53,10 +61,14 @@ Carol, the contract creator, wants to receive notifications about her Bitcoin ad
 
 Now, for every payment that Carol receives to her Bitcoin address the following workflow is kicked off:
 
-**Step 5**: The Bitcoin Node sends a ZeroMQ message to the External Initiator, informing it of the amount paid to 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.
+**Step 5**: The Bitcoin Node sends a ZeroMQ message to the External Initiator, informing it of that 558 Sats (or 0.00000558 Bitcoin) was just paid to 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.
 
-**Step 6**: The External Initiator receives the ZeroMQ message and translates it into a Chainlink message, it sends a message to the Core with the number of Satoshis as a Run Request parameter.
+**Step 6**: The External Initiator receives the ZeroMQ message and translates it into a Chainlink message, it sends a message to the Core as a Run Request, with Job ID 789 and params `{"result": "558"}`.
 
-**Step 7**: The Chainlink Core receives the Run Request from the External Initiator and triggers a new Run for the specified Job. It takes the Run Request parameters, and sends them in an Ethereum transaction, indicating the number of Satoshis paid to 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.
+**Step 7**: The Chainlink Core receives the Run Request from the External Initiator, with Job ID 789, and triggers a new Run for the Job. It takes the Run Request parameters, and sends them in an Ethereum transaction, indicating the 558 Satoshis paid to 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.
+
+**Step 8**: The Chainlink Core reaches the end deadline for the Job and sends a DELETE request to the External Initiator with the Job ID 789.
+
+**Step 9**: The External Initiator closes its ZeroMQ subscription to the Bitcoin node for address 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.
 
 ![Full External Initiator Protocol](https://smartcontract.s3.amazonaws.com/off-app/RemoteInitiators-full.png)
