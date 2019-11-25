@@ -36,7 +36,7 @@ When the Bridge is created it generates two pairs of credentials: Outgoing and I
 
 ![External Initiator Protocol Run](https://smartcontract.s3.amazonaws.com/off-app/RemoteInitiator-3.png)
 
-### Finishing a Job
+### Removing a Job
 
 8. When a Job finishes, whether it hits its `endAt` deadline or it is archived, the Core sends a DELETE request to the External Initiator with the Job ID.
 
