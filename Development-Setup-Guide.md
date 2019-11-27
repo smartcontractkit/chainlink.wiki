@@ -68,8 +68,9 @@ For local development, tools are available in the `tools/bin/` directory:
 #### Working with contracts
 
 ```bash
+pip3 install --user -r requirements.txt
+yarn workspace chainlinkv0.5 setup
 cd evm
-yarn install
 yarn test
 ```
 
