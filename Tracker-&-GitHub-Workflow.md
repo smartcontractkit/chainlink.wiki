@@ -1,4 +1,4 @@
-### Development Workflow:
+### Feature and Bug Development Workflow:
 
 1. [Tracker] Check the top of the Backlog in [Tracker](https://www.pivotaltracker.com/n/projects/2129823).
 2. [Tracker] If the story has any Blockers listed, or someone else is listed as the Owner of the story, skip that story.
