@@ -30,7 +30,7 @@ When the Bridge is created it generates two pairs of credentials: Outgoing and I
 
 #### Triggering a Run (may happen repeatedly for a single Job)
 
-5. Whatever service/logic the External Initiator uses to decide whether to run notifies the Initiator that the conditions have been met.
+5. The External Initiator uses arbitrary services/criteria/logic to decide when to notify the Initiator that it should run the job.
 6. The External Initiator notifies the Core that it should run the Job. It sends the Job ID along with any Run Request parameters for initiating the Run, and authenticates with Incoming Credentials.
 7. The Core creates a new Run of the Job initiated with whatever Run Request parameters, kicking off a new Run and triggering any necessary side effects.
 
