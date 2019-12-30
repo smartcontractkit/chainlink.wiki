@@ -25,7 +25,7 @@ Windows-based environments can follow the instructions [here](https://github.com
 
 _After this point, instructions should be general for any *nix flavored operating system._
 
-#### Install [Node.JS](https://nodejs.org/en/download/package-manager/) v10.15
+#### Install [Node.JS](https://nodejs.org/en/download/package-manager/) v10.16
 
 #### Install Yarn
 
