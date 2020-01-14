@@ -158,7 +158,7 @@ The adapter will pause the current task pipeline for the given duration.
 
 ### Parameters
 
-- `until`: the UNIX timestamp of when the job should stop sleeping and resume at the next task in the pipeline.
+- `until`: the UNIX timestamp (in seconds) of when the job should stop sleeping and resume at the next task in the pipeline.
 
 ### Solidity Example
 
