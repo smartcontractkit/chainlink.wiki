@@ -12,7 +12,7 @@
 
 [Initiators](https://github.com/smartcontractkit/chainlink/wiki/Initiators)
 
-[Protocol Information](https://github.com/smartcontractkit/chainlink/wiki/Protocol-Information)
+[Service Agreements and Coordinator](https://github.com/smartcontractkit/chainlink/wiki/Service-Agreements-and-the-Coordinator-Contract)
 
 ## Core Developer Resources
 
