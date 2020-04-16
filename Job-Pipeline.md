@@ -1,4 +1,4 @@
-The core functionality of a single ChainLink node is to run a set of sequential processes, feeding the results of each process into the subsequent process, until a final result is reached. This is known as the "job pipeline."
+The core functionality of a single Chainlink node is to run a set of sequential processes, feeding the results of each process into the subsequent process, until a final result is reached. This is known as the "job pipeline."
 
 When creating a job specifcation, you must declare the job's Initiators and the job's Tasks.
 Initiators are the entry points for the job pipeline, and are covered in more detail [here](https://github.com/smartcontractkit/chainlink/wiki/Initiators).
@@ -7,7 +7,7 @@ Task specifications define the actual processes that will be run in order to pro
 
 The result of each Adapter's computation is passed on as the input to the next adapter, until the final adapter is reached and its result is the result of the entire Job Run.
 
-By using a modular pipeline of tasks and adapters, ChainLink creates a modular pipeline. This design makes it easy to leverage common logic across different computations. The full list of Adapters can be found on [the Adapters page](https://github.com/smartcontractkit/chainlink/wiki/Adapters). Details on plugging in custom computations can be found on [the External Adapters page](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters).
+By using a modular pipeline of tasks and adapters, Chainlink creates a modular pipeline. This design makes it easy to leverage common logic across different computations. The full list of Adapters can be found on [the Adapters page](https://github.com/smartcontractkit/chainlink/wiki/Adapters). Details on plugging in custom computations can be found on [the External Adapters page](https://github.com/smartcontractkit/chainlink/wiki/External-Adapters).
 
 ## Example
 
@@ -28,7 +28,7 @@ If you find the above description to be too abstract, it may help to look at a c
 }
 ```
 
-This job spec has a single initiator, `web`, which means new runs can be created via POST requests to the ChainLink node. Once a new run is created, it starts processing the job pipeline with the first task, in this case `HttpGet`.
+This job spec has a single initiator, `web`, which means new runs can be created via POST requests to the Chainlink node. Once a new run is created, it starts processing the job pipeline with the first task, in this case `HttpGet`.
 
 `HttpGet` performs a `GET` request to the `url` parameter, which may respond with `{"last":"11394.86","timestamp":"1519087731","volume": "12229.25870700"}`. That response becomes the result of the `HttpGet` adapter, which is passed on to the `JsonParse` adapter.
 
