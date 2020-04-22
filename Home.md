@@ -20,4 +20,4 @@ We use a lot of new terms when referring to the Chainlink node. You can look up 
 
 This is where we keep track of development tasks and plan for future iterations.
 
-If you have questions, feel free to open an issue or reach out to us on [Gitter](https://gitter.im/smartcontractkit-chainlink/Lobby).
+If you have questions, feel free to open an issue or reach out to us on [Discord](https://discordapp.com/invite/aSK4zew).
