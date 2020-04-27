@@ -1,5 +1,14 @@
 External adapters are how Chainlink allows for easy integration of custom computations and specialized APIs. External adapters are adapters that run as services which the core of the Chainlink node communicates with via a simple API.
 
+The most minimal response just has a `response` key/value nested in a `data` object:
+```javascript
+{
+      data: {
+               result: "42" // Edit this field to change what the External Adapter reports
+       }
+}
+```
+
 ## Defining External Adapters
 
 External adapters are added to the Chainlink node first by creating a bridge type. Bridges define the task type's name and URL of the external adapter which will run that task type. When a task type is received that is not one of the core adapters, the node will search for a bridge type with that name, creating a bridge to your external adapter. Task type names are case insensitive.
