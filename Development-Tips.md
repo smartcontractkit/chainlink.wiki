@@ -32,7 +32,7 @@ cd solidity && truffle console --network development
 
 Geth needs to be invoked with websockets enabled. An example of how to do this is:
 ```bash
-geth --ws --wsaddr 127.0.0.1 --wsport 8546 --wsorigins "*"
+geth --ws --ws.addr 127.0.0.1 --ws.port 8546 --ws.origins "*"
 ```
 
 This would make Geth listen on `ws://127.0.0.1:8546` and accept all incoming connections. Alternatively, you could change the `--wsorigins` parameter to `127.0.0.1` as well to only accept local connections.
@@ -67,9 +67,23 @@ You can now point chainlink at it on startup by setting an environment variable:
 export DATABASE_URL="postgres://chainlink@localhost:5432/chainlink?sslmode=disable"
 ```
 
+## Logging SQL queries
+
+Chainlink uses [gorm](http://gorm.io/index.html) to interface with Postgresql.
+While this simplifies some aspects of working with the database, it can also make
+it difficult to debug the queries. However, you can tell gorm to print all the
+queries it sends to Postgres by starting the chainlink node with the following
+environment variables:
+
+```
+LOG_LEVEL=debug
+LOG_SQL=true
+```
+
+
 ## direnv
 
-We use [direnv](https://github.com/direnv/direnv/) to set up PATH and aliases 
+We use [direnv](https://github.com/direnv/direnv/) to set up PATH and aliases
 for a friendlier developer experience. Here is an example `.envrc` that we use:
 
 ```bash
@@ -85,7 +99,7 @@ Direnv can be installed by running
 go get -u github.com/direnv/direnv
 ```
 
-Then [hooking direnv into your shell](https://github.com/direnv/direnv/#setup). 
+Then [hooking direnv into your shell](https://github.com/direnv/direnv/#setup).
 
 Environment variables that can be set in .envrc, along with default values that get used if no corresponding enviornment variable is found:
 
@@ -180,7 +194,7 @@ debug
 
 ## Node Operator UI Development
 
-The operator UI is compiled as part of node compilation. However, this is not suitable for development, as each change requires the node to be recompiled via a restart which can several minutes depending on your machine. 
+The operator UI is compiled as part of node compilation. However, this is not suitable for development, as each change requires the node to be recompiled via a restart which can several minutes depending on your machine.
 
 To aid with the speed of development we recommend using `webpack-dev-server` which is available via the `yarn start` command. This watches your file system in `/gui` and recompiles when there are changes. It also supports [hot module replacement](https://webpack.js.org/concepts/hot-module-replacement/) so that the changes are visible without having to reload the page. We recommend running the command with the `CHAINLINK_PORT` environment variable so that API requests are sent to your local node. You can do this when running the command:
 
