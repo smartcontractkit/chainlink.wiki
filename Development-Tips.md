@@ -50,7 +50,7 @@ For details on how to install, configure, and run Parity, please refer to their 
 
 ## Postgres
 
-Postgres can optionally be used for Chainlinks database.  If you would like to quickly get setup, we suggest using
+Postgres is used as a database for Chainlink nodes.  If you would like to quickly get setup, we suggest using
 Docker and follow the instructions below.
 
 ```bash
