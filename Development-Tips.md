@@ -80,6 +80,34 @@ LOG_LEVEL=debug
 LOG_SQL=true
 ```
 
+## Adding migrations
+
+To change the database schema you need to add a migration. As a prerequisite you need to get familiar with how [gormigrate](https://github.com/go-gormigrate/gormigrate) works. Then:
+
+1. create a new migration package with the current timestamp. Eg. `mkdir core/store/migrations/migration$(date +%s)`
+2. this package needs to export two methods `Migrate()` and `Rollback()`. This is a templates of what it may contain:
+  ```go
+  package migration12345
+
+  import (
+    "github.com/jinzhu/gorm"
+  )
+  const up = `
+  ... sql ...
+  `
+  const down = `
+  ... sql ...
+  `
+  func Migrate(tx *gorm.DB) error {
+    return tx.Exec(up).Error
+  }
+  func Rollback(tx *gorm.DB) error {
+    return tx.Exec(down).Error
+  }
+  ```
+3. import your migration package in `core/store/migrations/migrate.go` and add it to the list of migrations.
+4. if the changes in your migration are complex, consider adding a test in `core/store/migrations/migrate_test.go`
+5. consider whether your migration should be documented in the CHANGELOG
 
 ## direnv
 
