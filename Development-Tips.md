@@ -155,6 +155,21 @@ Environment variables that can be set in .envrc, along with default values that 
 
 Use grc to [colorize your test output](https://stackoverflow.com/a/40160711/2615087) and make it more readable.
 
+🚨**Warning**🚨 This can occasionally fail if the test output contains unicode characters that the colorizer could misread as color encoding. In this case, running your Go tests will give you a Python error similar to:
+```
+Traceback (most recent call last):
+  File "/usr/local/bin/grcat", line 180, in <module>
+    line = freadline()
+  File "/usr/local/Cellar/python@3.8/3.8.5/Frameworks/Python.framework/Versions/3.8/lib/python3.8/codecs.py", line 322, in decode
+    (result, consumed) = self._buffer_decode(data, self.errors, final)
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xb8 in position 1527: invalid start byte
+```
+
+In this case, to read the actual error you must unalias go:
+```
+unalias go && go test ./...
+```
+
 ## Development Dependencies
 
 The following is a list of dependencies that need to be installed on the host machine, categorized by role. A guide for installing each of these is located [here](https://github.com/smartcontractkit/chainlink/wiki/Development-Setup-Guide)
