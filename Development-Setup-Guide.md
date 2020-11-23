@@ -65,15 +65,6 @@ For local development, tools are available in the `tools/bin/` directory:
 - `gethnet`: (requires [Geth](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum) to be installed) runs a local Geth Ethereum instance
 - `devnet`: (requires [Docker](https://docs.docker.com/install/) to be installed) runs a local Parity Ethereum instance
 
-#### Working with contracts
-
-```bash
-pip3 install --user -r requirements.txt
-yarn workspace chainlinkv0.5 setup
-cd evm
-yarn test
-```
-
 ### More
 
 See our [Development Tips](https://github.com/smartcontractkit/chainlink/wiki/Development-Tips) for more information on the tools we've set up to make developing Chainlink easier.
