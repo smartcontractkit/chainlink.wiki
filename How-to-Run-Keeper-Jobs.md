@@ -46,8 +46,6 @@ fromAddress     = "0x0000000000000000000000000000000000000000"
 
 Call the `name` whatever you want; `contractAddress` is the address of the keeper registry; and `fromAddress` is your node's eth address.
 
-You can only create `toml` jobs in the operator UI.
-
 ### Running Keeper
 
 After adding your job, you should start seeing the keeper services synchronize the data from the rgistry and begin checking contracts for upkeep. You will only observe the keeper running by observing the logs. The UI has minimal support for keeper jobs right now.
