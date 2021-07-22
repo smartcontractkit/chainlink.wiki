@@ -9,9 +9,12 @@ First, you must have the latest version of the chainlink node installed and conf
 ### Env Vars
 
 The following environment variables configure keeper jobs. They are all optional.
+* `KEEPER_DEFAULT_TRANSACTION_QUEUE_DEPTH` - the number of keeper transactions of the same variety to keep in the queue at once - _default 1_
 * `KEEPER_REGISTRY_SYNC_INTERVAL` - interval in which to perform a full sync of the keeper registry - _default 30 min_
 * `KEEPER_MINIMUM_REQUIRED_CONFIRMATIONS` - minimum number of confirmations before processing keeper logs - _default 12_
 * `KEEPER_MAXIMUM_GRACE_PERIOD` - maximum number of blocks to wait after performing upkeep before resuming regular checks - _default 100_
+* `KEEPER_REGISTRY_CHECK_GAS_OVERHEAD` - the amount of extra gas to send for `checkUpkeep` calls - _default 200000_
+* `KEEPER_REGISTRY_PERFORM_GAS_OVERHEAD` - the amount of extra gas to send for `performUpkeep` transactions - _default 150000_
 
 ### Start the node
 
