@@ -41,7 +41,7 @@ Keeper jobs have the following spec format:
 
 ```toml
 type            = "keeper"
-schemaVersion   = 1
+schemaVersion   = 2
 name            = "example keeper spec"
 contractAddress = "0x0000000000000000000000000000000000000000"
 fromAddress     = "0x0000000000000000000000000000000000000000"
