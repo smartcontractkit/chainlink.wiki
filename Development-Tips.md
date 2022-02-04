@@ -30,18 +30,20 @@ docker volume create pgdata
 ```
 2. Run Postgres docker image with volume mounted:
 ```bash
+# replace $PASSWORD with password of choice
 docker run -d \
   -p 5432:5432 \
   --name postgres \
   -e POSTGRES_USER=chainlink \
   -e POSTGRES_DB=chainlink \
+  -e POSTGRES_PASSWORD=$PASSWORD
   -v pgdata:/var/lib/postgresql/data \
   postgres:11
 ```
 You can now point chainlink at it on startup by setting an environment variable:
 
 ```bash
-export DATABASE_URL="postgres://chainlink@localhost:5432/chainlink?sslmode=disable"
+export DATABASE_URL="postgres://chainlink:$PASSWORD@localhost:5432/chainlink?sslmode=disable"
 ```
 
 ## Logging SQL queries
