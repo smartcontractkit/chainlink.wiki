@@ -36,7 +36,7 @@ docker run -d \
   --name postgres \
   -e POSTGRES_USER=chainlink \
   -e POSTGRES_DB=chainlink \
-  -e POSTGRES_PASSWORD=$PASSWORD
+  -e POSTGRES_PASSWORD=$PASSWORD \
   -v pgdata:/var/lib/postgresql/data \
   postgres:11
 ```
