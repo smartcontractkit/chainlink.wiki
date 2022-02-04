@@ -23,12 +23,19 @@ For details on how to install, configure, and run Parity, please refer to their 
 Postgres is used as a database for Chainlink nodes.  If you would like to quickly get setup, we suggest using
 Docker and follow the instructions below.
 
+1.  Create a persistent volume for Postgres data path:
+```bash
+# this needs to be created once
+docker volume create pgdata
+```
+2. Run Postgres docker image with volume mounted:
 ```bash
 docker run -d \
   -p 5432:5432 \
   --name postgres \
   -e POSTGRES_USER=chainlink \
   -e POSTGRES_DB=chainlink \
+  -v pgdata:/var/lib/postgresql/data \
   postgres:11
 ```
 You can now point chainlink at it on startup by setting an environment variable:
