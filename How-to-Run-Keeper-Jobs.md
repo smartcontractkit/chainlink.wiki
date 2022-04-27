@@ -38,11 +38,11 @@ Your node's address must have already been added to the keeper registry contract
 
 ### Creating a keeper job
 
-Keeper jobs have the following spec format:
+Keeper jobs have the following spec format (v1.3.0):
 
 ```toml
 type            = "keeper"
-schemaVersion   = 2
+schemaVersion   = 3
 name            = "example keeper spec"
 contractAddress = "0x0000000000000000000000000000000000000000"
 fromAddress     = "0x0000000000000000000000000000000000000000"
@@ -55,6 +55,7 @@ encode_check_upkeep_tx   [type=ethabiencode
 check_upkeep_tx          [type=ethcall
                           failEarly=true
                           extractRevertReason=true
+                          evmChainID="$(jobSpec.evmChainID)"
                           contract="$(jobSpec.contractAddress)"
                           gas="$(jobSpec.checkUpkeepGasLimit)"
                           gasPrice="$(jobSpec.gasPrice)"
@@ -69,6 +70,8 @@ encode_perform_upkeep_tx [type=ethabiencode
 perform_upkeep_tx        [type=ethtx
                           minConfirmations=0
                           to="$(jobSpec.contractAddress)"
+                          from="[$(jobSpec.fromAddress)]"
+                          evmChainID="$(jobSpec.evmChainID)"
                           data="$(encode_perform_upkeep_tx)"
                           gasLimit="$(jobSpec.performUpkeepGasLimit)"
                           txMeta="{\\"jobID\\":$(jobSpec.jobID)}"]
