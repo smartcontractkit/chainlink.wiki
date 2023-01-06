@@ -33,6 +33,11 @@ _After this point, instructions should be general for any *nix flavored operatin
 npm install -g yarn
 ```
 
+#### Install PNPM
+```bash
+npm install -g pnpm
+```
+
 #### Download [Go](https://golang.org/dl/) (if not previously installed)
 
 ##### Setup paths
