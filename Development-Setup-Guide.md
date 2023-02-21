@@ -25,13 +25,7 @@ Windows-based environments can follow the instructions [here](https://github.com
 
 _After this point, instructions should be general for any *nix flavored operating system._
 
-#### Install [Node.JS](https://nodejs.org/en/download/package-manager/) v12.20
-
-#### Install Yarn
-
-```bash
-npm install -g yarn
-```
+#### Install [Node.JS](https://nodejs.org/en/download/package-manager/) v16
 
 #### Install PNPM
 ```bash
