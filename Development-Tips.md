@@ -46,19 +46,6 @@ You can now point chainlink at it on startup by setting an environment variable:
 export DATABASE_URL="postgres://chainlink:$PASSWORD@localhost:5432/chainlink?sslmode=disable"
 ```
 
-## Logging SQL queries
-
-Chainlink uses [gorm](http://gorm.io/index.html) to interface with Postgresql.
-While this simplifies some aspects of working with the database, it can also make
-it difficult to debug the queries. However, you can tell gorm to print all the
-queries it sends to Postgres by starting the chainlink node with the following
-environment variables:
-
-```
-LOG_LEVEL=debug
-LOG_SQL=true
-```
-
 ## Adding migrations
 
 To change the database schema you need to add a migration. As a prerequisite you need to get familiar with how [gormigrate](https://github.com/go-gormigrate/gormigrate) works. Then:
