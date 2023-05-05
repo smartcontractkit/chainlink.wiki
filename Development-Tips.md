@@ -43,7 +43,7 @@ docker run -d \
 You can now point chainlink at it on startup by setting an environment variable:
 
 ```bash
-export DATABASE_URL="postgres://chainlink:$PASSWORD@localhost:5432/chainlink?sslmode=disable"
+export CL_DATABASE_URL="postgres://chainlink:$PASSWORD@localhost:5432/chainlink?sslmode=disable"
 ```
 
 ## Adding migrations
