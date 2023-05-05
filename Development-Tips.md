@@ -116,7 +116,7 @@ Environment variables that can be set in .envrc, along with default values that 
     ORACLE_CONTRACT_ADDRESS      Default: ""
     DATABASE_POLL_INTERVAL       Default: "500ms"
 
-Note: v2 nodes are moving from environment based config to TOML configuration. Refer to https://docs.chain.link/chainlink-nodes/v1/node-config and https://docs.chain.link/chainlink-nodes/v1/running-a-chainlink-node for providing the node necessary inputs. 
+Note: v2 nodes are moving from environment variable configuration to TOML configuration. Refer to https://docs.chain.link/chainlink-nodes/v1/configuration/ for providing the necessary inputs. 
 
 ## Colorized Test Output
 
