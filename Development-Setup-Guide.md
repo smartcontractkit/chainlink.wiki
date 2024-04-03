@@ -57,7 +57,7 @@ make install
 
 The first time running `make install` will take a while to finish.
 
-Once complete, you can run `chainlink -h` to check that the binary was created.
+Once complete, you can run `chainlink -h` to check that the binary was created (note that the binary is placed in `~/go/bin`).
 
 For local development, tools are available in the `tools/bin/` directory:
 - `cldev`: sets environment variables and runs the source of the node directly
